@@ -2,11 +2,16 @@
   const catalog = document.querySelector('[data-catalog]');
   if (!catalog) return;
   const query = document.getElementById('search');
+  const searchPanel = document.getElementById('search-panel');
+  const searchClose = document.getElementById('search-close');
+  const tools = query.closest('.catalog-tools');
+  const searchToggles = [...document.querySelectorAll('[data-search-toggle]')];
   const category = document.getElementById('category');
   const sort = document.getElementById('sort');
   const reset = document.getElementById('reset');
   const count = document.getElementById('result-count');
   const title = document.getElementById('collection-title');
+  const defaultTitle = title.firstChild?.textContent || '全部装备';
   const empty = document.getElementById('empty-result');
   const sections = [...catalog.querySelectorAll('[data-category-section]')];
   const links = [...document.querySelectorAll('[data-category-link]')];
@@ -29,6 +34,24 @@
     return cards.sort((a, b) => Number(a.dataset.order) - Number(b.dataset.order));
   }
 
+  function setSearchOpen(open, moveFocus = true) {
+    searchPanel.hidden = !open;
+    tools.classList.toggle('search-open', open);
+    for (const toggle of searchToggles) toggle.setAttribute('aria-expanded', String(open));
+    if (!moveFocus) return;
+    if (open) {
+      requestAnimationFrame(() => {
+        catalog.scrollIntoView({block: 'start'});
+        query.focus({preventScroll: true});
+      });
+    } else {
+      const target = window.matchMedia('(min-width: 1181px)').matches
+        ? document.querySelector('.header-actions [data-search-toggle]')
+        : document.querySelector('#site-menu summary');
+      target?.focus();
+    }
+  }
+
   function render() {
     const term = query.value.trim().toLocaleLowerCase('zh-CN');
     let shown = 0;
@@ -48,7 +71,7 @@
       shown += sectionCount;
     }
     count.textContent = `显示 ${shown} / ${total} 件装备`;
-    title.textContent = category.value || '全部装备';
+    title.textContent = category.value || defaultTitle;
     const totalLabel = document.createElement('sup');
     totalLabel.textContent = String(shown);
     title.append(totalLabel);
@@ -61,6 +84,15 @@
     }
   }
 
+  for (const toggle of searchToggles) {
+    toggle.setAttribute('aria-controls', 'search-panel');
+    toggle.setAttribute('aria-expanded', 'false');
+    toggle.addEventListener('click', event => {
+      event.preventDefault();
+      setSearchOpen(searchPanel.hidden);
+    });
+  }
+  searchClose.addEventListener('click', () => setSearchOpen(false));
   query.addEventListener('input', render);
   category.addEventListener('change', render);
   sort.addEventListener('change', render);
@@ -82,12 +114,18 @@
     const tag = document.activeElement?.tagName;
     if (event.key === '/' && !['INPUT', 'TEXTAREA', 'SELECT'].includes(tag)) {
       event.preventDefault();
-      query.focus();
+      setSearchOpen(true);
     }
-    if (event.key === 'Escape' && document.activeElement === query && query.value) {
-      query.value = '';
-      render();
+    if (event.key === 'Escape' && !searchPanel.hidden) {
+      if (document.activeElement === query && query.value) {
+        query.value = '';
+        render();
+      } else {
+        event.preventDefault();
+        setSearchOpen(false);
+      }
     }
   });
+  if (window.location.hash === '#search') setSearchOpen(true);
   render();
 })();

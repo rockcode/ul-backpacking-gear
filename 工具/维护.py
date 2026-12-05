@@ -1,4 +1,5 @@
 from pathlib import Path
+import argparse
 import base64
 import copy
 import json
@@ -11,31 +12,41 @@ from 生成新版 import generate_site
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_FILE = ROOT / "装备数据.js"
+WISHLIST_FILE = ROOT / "心愿数据.js"
 PAGE_FILE = ROOT / "山行装备库.html"
 OUTPUT_FILE = ROOT / "输出" / "山行装备库-离线.html"
 ORIGINAL_DIR = ROOT / "图片" / "原图"
 THUMB_DIR = ROOT / "图片" / "缩略图"
 PREFIX = "window.inventory = "
+WISHLIST_PREFIX = "window.wishlist = "
 
 
-def load_data():
-    text = DATA_FILE.read_text().strip()
-    if not text.startswith(PREFIX):
-        raise ValueError("装备数据.js 必须以 window.inventory = 开头")
-    payload = text[len(PREFIX):]
+def load_data(path=DATA_FILE, prefix=PREFIX):
+    text = path.read_text().strip()
+    if not text.startswith(prefix):
+        raise ValueError(f"{path.name} 必须以 {prefix.strip()} 开头")
+    payload = text[len(prefix):]
     if payload.endswith(";"):
         payload = payload[:-1]
     data = json.loads(payload)
     if not isinstance(data, list):
-        raise ValueError("装备数据必须是数组")
+        raise ValueError(f"{path.name} 必须是数组")
     return data
 
 
-def save_data(data):
-    content = PREFIX + json.dumps(data, ensure_ascii=False, indent=2) + ";\n"
-    temporary = DATA_FILE.with_suffix(".js.tmp")
+def save_data(data, path=DATA_FILE, prefix=PREFIX):
+    content = prefix + json.dumps(data, ensure_ascii=False, indent=2) + ";\n"
+    temporary = path.with_suffix(".js.tmp")
     temporary.write_text(content)
-    temporary.replace(DATA_FILE)
+    temporary.replace(path)
+
+
+def load_wishlist():
+    return load_data(WISHLIST_FILE, WISHLIST_PREFIX)
+
+
+def save_wishlist(data):
+    save_data(data, WISHLIST_FILE, WISHLIST_PREFIX)
 
 
 def image_type(raw):
@@ -88,6 +99,11 @@ def normalize(data):
         if gear_id in seen:
             raise ValueError(f"装备 id 重复：{gear_id}")
         seen.add(gear_id)
+        gallery = item.get("gallery", [])
+        if not isinstance(gallery, list):
+            raise ValueError(f"装备 gallery 必须是数组：{gear_id}")
+        if gallery and not item.get("img"):
+            raise ValueError(f"多图装备必须先设置主图：{gear_id}")
         if not item.get("img"):
             if item.get("img") != "" or item.get("thumb") != "":
                 item["img"] = ""
@@ -112,9 +128,23 @@ def normalize(data):
         if item.get("thumb") != expected_thumb:
             item["thumb"] = expected_thumb
             changed = True
+        thumbnail_source = local_file(item["thumbSource"]) if item.get("thumbSource") else original
         if (original_is_data or thumb_is_data or not thumbnail.exists()
-                or thumbnail.stat().st_mtime < original.stat().st_mtime):
-            generate_thumbnail(original, thumbnail)
+                or thumbnail.stat().st_mtime < thumbnail_source.stat().st_mtime):
+            generate_thumbnail(thumbnail_source, thumbnail)
+        for photo_index, photo in enumerate(gallery, 2):
+            if not isinstance(photo, dict) or not photo.get("img"):
+                raise ValueError(f"装备第 {photo_index} 张图片缺少 img：{gear_id}")
+            original = local_file(photo["img"])
+            if not original.is_file():
+                raise FileNotFoundError(f"找不到画廊原图：{original}")
+            thumbnail = THUMB_DIR / f"{original.stem}.jpg"
+            expected_thumb = thumbnail.relative_to(ROOT).as_posix()
+            if photo.get("thumb") != expected_thumb:
+                photo["thumb"] = expected_thumb
+                changed = True
+            if not thumbnail.exists() or thumbnail.stat().st_mtime < original.stat().st_mtime:
+                generate_thumbnail(original, thumbnail)
     return changed
 
 
@@ -143,19 +173,29 @@ def export_offline(data):
     temporary.replace(OUTPUT_FILE)
 
 
-def main():
+def main(*, offline=False):
     data = load_data()
     changed = normalize(data)
     if changed:
         save_data(data)
-    export_offline(data)
-    site, products, categories = generate_site(data)
+    if offline:
+        export_offline(data)
+    wishlist = load_wishlist()
+    wishlist_changed = normalize(wishlist)
+    if wishlist_changed:
+        save_wishlist(wishlist)
+    site, products, categories = generate_site(data, wishlist)
     photos = sum(bool(item.get("img")) for item in data)
     print(f"维护完成：{len(data)} 件装备，{photos} 张原图与独立缩略图")
     print("装备数据已更新" if changed else "装备数据无需更新")
-    print(f"离线文件：{OUTPUT_FILE.relative_to(ROOT)}")
+    print(f"想入清单：{len(wishlist)} 件候选装备" + ("（数据已更新）" if wishlist_changed else ""))
+    if offline:
+        print(f"离线文件：{OUTPUT_FILE.relative_to(ROOT)}")
     print(f"新版网站：{site.relative_to(ROOT) / 'index.html'}（{products} 个详情页，{categories} 个分类）")
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser(description="维护装备数据并生成新版网站")
+    parser.add_argument("--offline", action="store_true", help="同时更新离线版")
+    args = parser.parse_args()
+    main(offline=args.offline)
