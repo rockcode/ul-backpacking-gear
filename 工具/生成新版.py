@@ -75,7 +75,7 @@ def header(data, categories, home_prefix, old_prefix, notes_prefix, wishlist_pre
     equipment = f'<details class="nav-group"><summary>装备库</summary><div class="nav-submenu">{navigation}<a href="{home_prefix}collection/index.html">Collection</a></div></details>'
     planning = f"""<details class="nav-group"><summary>装备筹备</summary><div class="nav-submenu">
     <a href="{wishlist_prefix}index.html">想入清单</a><a href="{home_prefix}装备缺口/index.html">装备缺口清单</a></div></details>"""
-    channels = f'{equipment}{planning}<a href="{home_prefix}行程/index.html">行程装备计划</a><a href="{notes_prefix}index.html">理念</a>'
+    channels = f'<a href="{notes_prefix}index.html">理念</a>{equipment}{planning}<a href="{home_prefix}行程/index.html">行程装备计划</a>'
     return f"""<div class="site-top"><div class="announcement">UL BACKPACKING · PERSONAL GEAR ARCHIVE</div>
 <header class="site-header">
   <a class="brand" href="{home_prefix}index.html" aria-label="GEAR System home"><strong>GEAR System</strong></a>
