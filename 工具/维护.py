@@ -122,13 +122,17 @@ def normalize(data):
             original = local_file(item["img"])
         if not original.is_file():
             raise FileNotFoundError(f"找不到原图：{original}")
+        thumbnail_source = local_file(item["thumbSource"]) if item.get("thumbSource") else original
         thumbnail = THUMB_DIR / f"{gear_id}.jpg"
+        if item.get("thumbSource") and thumbnail_source.stem.startswith(f"{gear_id}-"):
+            source_thumbnail = THUMB_DIR / f"{thumbnail_source.stem}.jpg"
+            if item.get("thumb") == source_thumbnail.relative_to(ROOT).as_posix():
+                thumbnail = source_thumbnail
         expected_thumb = thumbnail.relative_to(ROOT).as_posix()
         thumb_is_data = item.get("thumb", "").startswith("data:")
         if item.get("thumb") != expected_thumb:
             item["thumb"] = expected_thumb
             changed = True
-        thumbnail_source = local_file(item["thumbSource"]) if item.get("thumbSource") else original
         if (original_is_data or thumb_is_data or not thumbnail.exists()
                 or thumbnail.stat().st_mtime < thumbnail_source.stat().st_mtime):
             generate_thumbnail(thumbnail_source, thumbnail)

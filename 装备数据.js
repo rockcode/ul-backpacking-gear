@@ -121,10 +121,10 @@ window.inventory = [
   {
     "id": "gear-4b9b222d-6108-4d9e-a7dc-041bce484a38",
     "cat": "背负与庇护",
-    "name": "Black Diamond 黑钻 Alpine Carbon Cork 碳纤维伸缩登山杖 · 墨绿色",
+    "name": "Black Diamond Alpine Carbon Cork 登山杖",
     "qty": "1 对",
     "weight": "486",
-    "note": "2023 年购入。型号 BD112514，配色 Tundra。软木握把、三节碳纤维杖身、两道 FlickLock Pro 外锁。使用长度 100–130 cm，收起 61 cm，厂标 486 g／对。",
+    "note": "Black Diamond 黑钻 Alpine Carbon Cork 碳纤维伸缩登山杖 · 墨绿色。\n\n2023 年购入。型号 BD112514，配色 Tundra。软木握把、三节碳纤维杖身、两道 FlickLock Pro 外锁。使用长度 100–130 cm，收起 61 cm，厂标 486 g／对。",
     "source": "https://eu.blackdiamondequipment.com/products/alpine-carbon-cork-trekking-poles",
     "credit": "https://eu.blackdiamondequipment.com/products/alpine-carbon-cork-trekking-poles",
     "img": "图片/原图/gear-4b9b222d-6108-4d9e-a7dc-041bce484a38.jpg",
@@ -287,7 +287,7 @@ window.inventory = [
     "id": "gear-sea-to-summit-spark-spiv-2019",
     "cat": "睡眠",
     "productType": "睡袋",
-    "name": "Sea to Summit Spark SpIV · Regular · 2019 款",
+    "name": "Sea to Summit Spark SpIV",
     "weight": "880",
     "qty": "1 条",
     "note": "本人确认拥有与现有 Spark SpIII 同时期的 SpIV；按 2019 款 Regular 登记，实物尺码待核。Regular 厂标 880 g，羽绒填充 620 g，展开 212 × 83 cm，建议身高不超过 183 cm。EN13537 温标：舒适 −8 °C、下限 −15 °C、极限 −36 °C；极限温度仅为生存参考，不是日常使用温标。RDS 850+ Ultra-Dry 鹅绒，10D 尼龙外层、7D 内衬，YKK #3 拉链。全箱式隔层，胸部纵向隔层减少跑绒与冷点，带拉链挡风条和帽兜防风领，附 Ultra-Sil Nano 压缩袋。",
@@ -321,10 +321,10 @@ window.inventory = [
     "id": "gear-nordisk-selma-0-m",
     "cat": "睡眠",
     "productType": "睡袋",
-    "name": "Nordisk Selma 0° M 羽绒信封睡袋 · 矿物绿",
+    "name": "Nordisk Selma 0° 信封睡袋",
     "weight": "1430",
     "qty": "1 条",
-    "note": "M 码，Nordisk 2020 目录货号 110218L。官方配色 Mineral Green / Grey / Black。厂标本体 1430 g（不含收纳袋），实重待称。展开 205 × 78 cm，建议身高 175–185 cm，收纳约 24 × 45 cm。舒适 +4 °C、下限 0 °C、极限 −17 °C。填充 424 g Norguard S-DO 600-90 欧洲羽绒，H 型隔仓，30D 防撕裂聚酯外层、100% 磨毛棉内衬。帽兜可拆，全周拉链打开后可作被，也可与另一条拼接。",
+    "note": "Nordisk Selma 0° M 羽绒信封睡袋 · 矿物绿。\n\nM 码，Nordisk 2020 目录货号 110218L。官方配色 Mineral Green / Grey / Black。厂标本体 1430 g（不含收纳袋），实重待称。展开 205 × 78 cm，建议身高 175–185 cm，收纳约 24 × 45 cm。舒适 +4 °C、下限 0 °C、极限 −17 °C。填充 424 g Norguard S-DO 600-90 欧洲羽绒，H 型隔仓，30D 防撕裂聚酯外层、100% 磨毛棉内衬。帽兜可拆，全周拉链打开后可作被，也可与另一条拼接。",
     "source": "https://www.prosport.cz/wp-content/uploads/2020/01/NORDISK_WB_2020.pdf#page=106",
     "img": "图片/原图/gear-nordisk-selma-0-m.webp",
     "thumb": "图片/缩略图/gear-nordisk-selma-0-m.jpg",
@@ -403,8 +403,8 @@ window.inventory = [
     "name": "Pendleton Yakima Camp Throw · High Ridge 小毯",
     "cat": "睡眠",
     "qty": "1 条",
-    "weight": "",
-    "note": "花色 High Ridge（53764），日本 A&F 商品编号 19370008。尺寸 137 × 168 cm，86% 羊毛、14% 棉。重量待称。",
+    "weight": "1400",
+    "note": "High Ridge（53764），美版货号 ZA158-53764，日本 A&F 货号 19370008。尺寸 137 × 168 cm，86% 羊毛、14% 棉，美国制造，建议干洗。品牌特点：表面柔软，织物耐用保暖，纵向条纹。约 1,400 g 为同型号同尺寸其他花色的零售参考重量，High Ridge 实重待称。使用场景：车露或营地夜间坐在椅上盖腿、披肩取暖，帐内或车内加盖在睡袋上，也可作沙发毯。",
     "source": "https://pendleton.aandf.co.jp/detail/19370008",
     "credit": "https://s3-ap-northeast-1.amazonaws.com/aandfjp/pendleton/web/product/2015fw/1200/72266_6557_ALT1.jpg",
     "img": "图片/原图/gear-pendleton-yakima-camp-throw.jpg",
@@ -429,24 +429,27 @@ window.inventory = [
     "weight": "2041",
     "note": "Oxford 灰底彩条，Twin 尺寸 66 × 84 英寸（约 168 × 213 cm）。厂标约 4.5 磅，折合约 2.04 kg。初剪羊毛与棉混纺，美国制造，干洗。\n\nTwin 款式编号 ZA161，Oxford 配色代码 53956。Pendleton 早期产品目录列出该系列为 86% 羊毛、14% 棉，具体以实物洗标为准。品牌以美国太平洋西北地区早期牧羊人使用的营地毯为设计原型。可用作营地披毯、行军床盖毯或室内加盖层。",
     "source": "https://www.pendleton-usa.com/product/yakima-camp-blanket/70302-53956.html",
-    "credit": "https://www.walmart.com/ip/159196566",
-    "img": "图片/原图/gear-pendleton-yakima-oxford-twin.jpg",
+    "credit": "https://media.pendleton-usa.com/image/upload/f_jpg,q_auto,w_1400/prod/images/70302_53956",
+    "img": "图片/原图/gear-pendleton-yakima-oxford-twin-02.jpg",
     "thumb": "图片/缩略图/gear-pendleton-yakima-oxford-twin.jpg",
     "productType": "毛毯",
     "gallery": [
-      {
-        "img": "图片/原图/gear-pendleton-yakima-oxford-twin-02.jpg",
-        "thumb": "图片/缩略图/gear-pendleton-yakima-oxford-twin-02.jpg",
-        "caption": "Oxford 折叠状态 · 彩条、毛织纹理与品牌标",
-        "credit": "https://media.pendleton-usa.com/image/upload/f_jpg,q_auto,w_1400/prod/images/70302_53956"
-      },
       {
         "img": "图片/原图/gear-pendleton-yakima-oxford-twin-03.jpg",
         "thumb": "图片/缩略图/gear-pendleton-yakima-oxford-twin-03.jpg",
         "caption": "Oxford 展开全貌 · 两端横向彩条与翻角",
         "credit": "https://media.pendleton-usa.com/image/upload/f_jpg,q_auto,w_1400/prod/images/70302_53956_ALT1"
+      },
+      {
+        "img": "图片/原图/gear-pendleton-yakima-oxford-twin-04.jpg",
+        "thumb": "图片/缩略图/gear-pendleton-yakima-oxford-twin-04.jpg",
+        "caption": "Oxford Twin 室内铺床实拍 · 展示盖毯覆盖范围",
+        "credit": "https://www.bedbathandbeyond.com/Bedding-Bath/Pendleton-Yakima-Camo-Oxford-Twin-Blanket/32947423/product.html"
       }
-    ]
+    ],
+    "caption": "Oxford 折叠状态 · 彩条、毛织纹理与品牌标",
+    "thumbSource": "图片/原图/gear-pendleton-yakima-oxford-twin-card.png",
+    "thumbCredit": "https://media.pendleton-usa.com/image/upload/f_jpg,q_auto,w_1400/prod/images/70302_53956"
   },
   {
     "id": "gear-008",
@@ -486,81 +489,117 @@ window.inventory = [
     "credit": "https://cascadedesigns.com/products/neoair-xlite-nxt-max-sleeping-pad",
     "img": "图片/原图/gear-007.jpg",
     "thumb": "图片/缩略图/gear-007.jpg",
-    "productType": "睡垫"
+    "productType": "睡垫",
+    "gallery": [
+      {
+        "img": "图片/原图/gear-007-tent.jpg",
+        "thumb": "图片/缩略图/gear-007-tent.jpg",
+        "caption": "帐内铺设，矩形睡垫与旁边睡垫并排",
+        "credit": "https://www.outdoortest.info/wp-content/uploads/2023/09/therm-a-rest-neoAir-isomatte-1.jpg"
+      },
+      {
+        "img": "图片/原图/gear-007-sleep-system.jpg",
+        "thumb": "图片/缩略图/gear-007-sleep-system.jpg",
+        "caption": "草地上搭配睡袋，展示露出的矩形垫边",
+        "credit": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86cmVpLWluYw/a401384e-e750-5575-93df-98fafeeef991"
+      },
+      {
+        "img": "图片/原图/gear-007-roll.jpg",
+        "thumb": "图片/缩略图/gear-007-roll.jpg",
+        "caption": "帐内排气后卷起睡垫",
+        "credit": "https://www.outdoortest.info/wp-content/uploads/2023/09/therm-a-rest-neoAir-isomatte-4-rotated.jpg"
+      },
+      {
+        "img": "图片/原图/gear-007-packed.jpg",
+        "thumb": "图片/缩略图/gear-007-packed.jpg",
+        "caption": "装入收纳袋后的手持大小",
+        "credit": "https://www.outdoortest.info/wp-content/uploads/2023/09/therm-a-rest-neoAir-isomatte-5.jpg"
+      }
+    ]
   },
   {
     "id": "gear-helinox-cot-black",
-    "name": "Helinox 行军床 · 黑色",
-    "qty": "1 张",
+    "name": "Helinox 行军床",
+    "qty": "2 张（黑色、棕色 · Coyote Tan各 1）",
     "cat": "睡眠",
     "weight": "2275 g（候选型号本体）",
-    "note": "型号待核：暂按 Tactical Cot Convertible 配图及登记参考规格。展开 191 × 68 × 16.5 cm，收纳 56.5 × 16.5 × 16.5 cm，含袋 2455 g，承重 145 kg。",
+    "note": "型号待核：暂按 Tactical Cot Convertible 配图及登记参考规格。展开 191 × 68 × 16.5 cm，收纳 56.5 × 16.5 × 16.5 cm，含袋 2455 g，承重 145 kg。\n\n黑色、棕色 · Coyote Tan各 1 张，重量为单张参考值。卡片图由两款参考照合成。",
     "source": "https://helinox.co.jp/product/tactical/cot/detail/582/",
     "credit": "https://s3-ap-northeast-1.amazonaws.com/aandfjp/helinox/web/2016ss/1200/19755066001000.jpg",
     "img": "图片/原图/gear-helinox-cot-black.jpg",
-    "thumb": "图片/缩略图/gear-helinox-cot-black.jpg",
+    "thumb": "图片/缩略图/gear-helinox-cot-black-card.jpg",
     "productType": "行军床",
     "gallery": [
       {
+        "img": "图片/原图/gear-helinox-cot-coyote.jpg",
+        "thumb": "图片/缩略图/gear-helinox-cot-coyote.jpg",
+        "credit": "https://s3-ap-northeast-1.amazonaws.com/aandfjp/helinox/web/2016ss/1200/19755066017000.jpg",
+        "caption": "棕色 · Coyote Tan款单品照"
+      },
+      {
         "img": "图片/原图/gear-helinox-cot-black-view-db6ad13180.jpg",
         "credit": "https://s3-ap-northeast-1.amazonaws.com/aandfjp/helinox/web/2016ss/1200/19755066001000_01.jpg",
-        "caption": "侧面与支脚",
+        "caption": "黑色 · 侧面与支脚",
         "thumb": "图片/缩略图/gear-helinox-cot-black-view-db6ad13180.jpg"
       },
       {
         "img": "图片/原图/gear-helinox-cot-black-view-d8957bfa0a.jpg",
         "credit": "https://s3-ap-northeast-1.amazonaws.com/aandfjp/helinox/web/2016ss/1200/19755066001000_06.jpg",
-        "caption": "支架锁定结构",
+        "caption": "黑色 · 支架锁定结构",
         "thumb": "图片/缩略图/gear-helinox-cot-black-view-d8957bfa0a.jpg"
       },
       {
         "img": "图片/原图/gear-helinox-cot-black-view-ddb974a9bc.jpg",
         "credit": "https://s3-ap-northeast-1.amazonaws.com/aandfjp/helinox/web/2016ss/1200/19755066001000_09.jpg",
-        "caption": "黑色收纳袋",
+        "caption": "黑色 · 黑色收纳袋",
         "thumb": "图片/缩略图/gear-helinox-cot-black-view-ddb974a9bc.jpg"
-      }
-    ]
-  },
-  {
-    "id": "gear-helinox-cot-coyote",
-    "name": "Helinox 行军床 · 棕色（Coyote Tan）",
-    "qty": "1 张",
-    "cat": "睡眠",
-    "weight": "2275 g（候选型号本体）",
-    "note": "型号待核：暂按 Tactical Cot Convertible 配图及登记参考规格。展开 191 × 68 × 16.5 cm，收纳 56.5 × 16.5 × 16.5 cm，含袋 2455 g，承重 145 kg。",
-    "source": "https://helinox.co.jp/product/tactical/cot/detail/583/",
-    "credit": "https://s3-ap-northeast-1.amazonaws.com/aandfjp/helinox/web/2016ss/1200/19755066017000.jpg",
-    "img": "图片/原图/gear-helinox-cot-coyote.jpg",
-    "thumb": "图片/缩略图/gear-helinox-cot-coyote.jpg",
-    "productType": "行军床",
-    "gallery": [
+      },
       {
         "img": "图片/原图/gear-helinox-cot-coyote-view-6c9d20600c.jpg",
         "credit": "https://s3-ap-northeast-1.amazonaws.com/aandfjp/helinox/web/2016ss/1200/19755066017000_01.jpg",
-        "caption": "侧面与支脚",
+        "caption": "棕色 · Coyote Tan · 侧面与支脚",
         "thumb": "图片/缩略图/gear-helinox-cot-coyote-view-6c9d20600c.jpg"
       },
       {
         "img": "图片/原图/gear-helinox-cot-coyote-view-1b090f1f1d.jpg",
         "credit": "https://s3-ap-northeast-1.amazonaws.com/aandfjp/helinox/web/2016ss/1200/19755066017000_06.jpg",
-        "caption": "支架锁定结构",
+        "caption": "棕色 · Coyote Tan · 支架锁定结构",
         "thumb": "图片/缩略图/gear-helinox-cot-coyote-view-1b090f1f1d.jpg"
       },
       {
         "img": "图片/原图/gear-helinox-cot-coyote-view-f05ad8e84b.jpg",
         "credit": "https://s3-ap-northeast-1.amazonaws.com/aandfjp/helinox/web/2016ss/1200/19755066017000_09.jpg",
-        "caption": "棕色收纳袋",
+        "caption": "棕色 · Coyote Tan · 棕色收纳袋",
         "thumb": "图片/缩略图/gear-helinox-cot-coyote-view-f05ad8e84b.jpg"
+      }
+    ],
+    "caption": "黑色款单品照",
+    "thumbSource": "图片/原图/gear-helinox-cot-black-card.png",
+    "collectionVariants": [
+      {
+        "id": "black",
+        "label": "黑色",
+        "stock": 1,
+        "weight": 2275,
+        "photo": "图片/原图/gear-helinox-cot-black.jpg"
+      },
+      {
+        "id": "coyote",
+        "label": "棕色 · Coyote Tan",
+        "stock": 1,
+        "weight": 2275,
+        "photo": "图片/原图/gear-helinox-cot-coyote.jpg",
+        "legacyId": "gear-helinox-cot-coyote"
       }
     ]
   },
   {
     "id": "gear-071",
     "cat": "睡眠",
-    "name": "Sea to Summit Aeros Down Pillow 羽绒枕 · 上一代",
+    "name": "Sea to Summit Aeros Down 羽绒枕",
     "weight": "",
     "qty": "1 个",
-    "note": "本人持有上一代，实际尺寸与配色待核；配图为旧款 Large／Grey。鸭绒表层（含量至少 90%）、TPU 气囊，附收纳袋和 PillowLock 贴片。旧款厂标净重：Regular 70 g、Large 95 g；展开尺寸分别为 34 × 24 × 12 cm、42 × 28 × 12 cm。",
+    "note": "Sea to Summit Aeros Down Pillow 羽绒枕 · 上一代。\n\n本人持有上一代，实际尺寸与配色待核；配图为旧款 Large／Grey。鸭绒表层（含量至少 90%）、TPU 气囊，附收纳袋和 PillowLock 贴片。旧款厂标净重：Regular 70 g、Large 95 g；展开尺寸分别为 34 × 24 × 12 cm、42 × 28 × 12 cm。",
     "source": "https://seatosummit.com/products/aeros-down-pillow-past-season",
     "credit": "https://seatosummit.com/products/aeros-down-pillow-past-season",
     "img": "图片/原图/gear-071.jpg",
@@ -608,11 +647,11 @@ window.inventory = [
   },
   {
     "id": "gear-helinox-ground-chair-coyote-tan",
-    "name": "Helinox Ground Chair 地椅 · 棕色（CTN）",
+    "name": "Helinox Ground Chair 地椅",
     "qty": "2 把",
     "cat": "营地家具",
     "weight": "654",
-    "note": "常规款 Coyote Tan（CTN），Helinox 型号 10503R1，mont-bell 品番 1822229。本体 637 g，含收纳袋 654 g。展开 52.5 × 50 × 49 cm，座面高 22 cm；收纳 30.5 × 11.5 × 11.5 cm。DAC 铝合金框架，方形底座可减少陷入软地面，承重 120 kg。",
+    "note": "Helinox Ground Chair 地椅 · 棕色（CTN）。\n\n常规款 Coyote Tan（CTN），Helinox 型号 10503R1，mont-bell 品番 1822229。本体 637 g，含收纳袋 654 g。展开 52.5 × 50 × 49 cm，座面高 22 cm；收纳 30.5 × 11.5 × 11.5 cm。DAC 铝合金框架，方形底座可减少陷入软地面，承重 120 kg。",
     "source": "https://webshop.montbell.jp/goods/disp.php?product_id=1822229",
     "credit": "https://webshop.montbell.jp/common/images/product/prod_k/k_1822229_ctn.jpg",
     "img": "图片/原图/gear-helinox-ground-chair-coyote-tan.jpg",
@@ -646,7 +685,7 @@ window.inventory = [
     "productType": "折叠椅",
     "qty": "1 把",
     "weight": "",
-    "note": "冈山棉帆布座面，铝合金折叠架。商品图标注酱黄色款座高约 20 cm。实物配色和重量待核。",
+    "note": "冈山棉帆布座面，铝合金折叠架。商品图标注酱黄色款座高约 20 cm。实物配色和重量待核。\n\n也可用作 DOD Jiminy Tank 10 L 饮水箱（WT3-863-BG）的营地底座，抬高水龙头方便接水。带水箱时建议一并携带。",
     "source": "https://item.taobao.com/item.htm?id=568643629277",
     "img": "图片/原图/gear-cicadahood-no906-stool.webp",
     "thumb": "图片/缩略图/gear-cicadahood-no906-stool.jpg",
@@ -683,8 +722,24 @@ window.inventory = [
     "source": "https://whowhylife.com/en/products/nordisk-chair-149012",
     "credit": "https://baseec-img-mng.akamaized.net/images/item/origin/3cb5c723cbf77ddfbd62fc4f08b4c3f6.jpg",
     "img": "图片/原图/gear-nordisk-helinox-chair.jpg",
-    "thumb": "图片/缩略图/gear-nordisk-helinox-chair.jpg",
-    "productType": "折叠椅"
+    "thumb": "图片/缩略图/gear-nordisk-helinox-chair-card.jpg",
+    "productType": "折叠椅",
+    "gallery": [
+      {
+        "img": "图片/原图/gear-nordisk-helinox-chair-forest.jpg",
+        "thumb": "图片/缩略图/gear-nordisk-helinox-chair-forest.jpg",
+        "caption": "林地休息场景 · 149012 低背椅与折叠边桌",
+        "credit": "https://whowhylife.com/en/products/nordisk-chair-149012"
+      },
+      {
+        "img": "图片/原图/gear-nordisk-helinox-chair-camp.jpg",
+        "thumb": "图片/缩略图/gear-nordisk-helinox-chair-camp.jpg",
+        "caption": "营地布置参考 · 低背联名椅搭配天幕、帐篷与高背椅",
+        "credit": "https://thailandoutdoorshop.com/collections/nordisk-furniture"
+      }
+    ],
+    "thumbSource": "图片/原图/gear-nordisk-helinox-chair-card.webp",
+    "thumbCredit": "https://www.tradeinn.com/trekkinn/es/nordisk-silla-x-helinox/137814230/p"
   },
   {
     "id": "gear-moon-chair-accessory-653053061889",
@@ -716,11 +771,11 @@ window.inventory = [
   },
   {
     "id": "gear-helinox-tactical-chair-two-black",
-    "name": "Helinox Tactical Chair Two 高背战术椅 · 黑色",
+    "name": "Helinox Tactical Chair Two",
     "cat": "营地家具",
     "qty": "1 把",
     "weight": "1092 g（本体）",
-    "note": "型号暂按 Chair Two 登记。官网参考规格：含收纳袋 1244 g，收纳 43.5 × 14 × 12 cm，承重 145 kg。",
+    "note": "Helinox Tactical Chair Two 高背战术椅 · 黑色。\n\n型号暂按 Chair Two 登记。官网参考规格：含收纳袋 1244 g，收纳 43.5 × 14 × 12 cm，承重 145 kg。",
     "source": "https://helinox.co.jp/product/tactical/chair/detail/545/",
     "credit": "https://s3-ap-northeast-1.amazonaws.com/aandfjp/helinox/web/2016ss/1200/Tac_Chair_Two_Black_2025_1.jpg",
     "img": "图片/原图/gear-helinox-tactical-chair-two-black.jpg",
@@ -749,29 +804,43 @@ window.inventory = [
   },
   {
     "id": "gear-kermit-classic-navy",
-    "name": "Kermit Chair 常规款 · 海军蓝",
+    "name": "Kermit Chair 常规款",
     "cat": "营地家具",
-    "qty": "1 把",
+    "qty": "2 把（海军蓝、卡其色各 1）",
     "weight": "2500",
-    "note": "标准椅，按橡木款配图及计重，单把约 2.5 kg，实物木材待核。",
+    "note": "标准椅，按橡木款配图及计重，单把约 2.5 kg，实物木材待核。\n\n海军蓝、卡其色各 1 把，重量为单把参考值。卡片图由两款参考照合成。",
     "source": "https://kermitchair.com/products/classic-oak?variant=49618122113336",
     "credit": "https://cdn.shopify.com/s/files/1/0923/6152/3512/files/KCC103_-_Classic_Oak_Navy_Revised.jpg?v=1752673626",
     "img": "图片/原图/gear-kermit-classic-navy.jpg",
-    "thumb": "图片/缩略图/gear-kermit-classic-navy.jpg",
-    "productType": "折叠椅"
-  },
-  {
-    "id": "gear-kermit-classic-tan",
-    "name": "Kermit Chair 常规款 · 卡其色",
-    "cat": "营地家具",
-    "qty": "1 把",
-    "weight": "2500",
-    "note": "标准椅，按橡木款配图及计重，单把约 2.5 kg，实物木材待核。",
-    "source": "https://kermitchair.com/products/classic-oak",
-    "credit": "https://cdn.shopify.com/s/files/1/0923/6152/3512/files/KCC106_-_Classic_Oak_Tan_Revised.jpg",
-    "img": "图片/原图/gear-kermit-classic-tan.jpg",
-    "thumb": "图片/缩略图/gear-kermit-classic-tan.jpg",
-    "productType": "折叠椅"
+    "thumb": "图片/缩略图/gear-kermit-classic-navy-card.jpg",
+    "productType": "折叠椅",
+    "caption": "海军蓝款单品照",
+    "thumbSource": "图片/原图/gear-kermit-classic-navy-card.png",
+    "collectionVariants": [
+      {
+        "id": "navy",
+        "label": "海军蓝",
+        "stock": 1,
+        "weight": 2500,
+        "photo": "图片/原图/gear-kermit-classic-navy.jpg"
+      },
+      {
+        "id": "tan",
+        "label": "卡其色",
+        "stock": 1,
+        "weight": 2500,
+        "photo": "图片/原图/gear-kermit-classic-tan.jpg",
+        "legacyId": "gear-kermit-classic-tan"
+      }
+    ],
+    "gallery": [
+      {
+        "img": "图片/原图/gear-kermit-classic-tan.jpg",
+        "thumb": "图片/缩略图/gear-kermit-classic-tan.jpg",
+        "credit": "https://cdn.shopify.com/s/files/1/0923/6152/3512/files/KCC106_-_Classic_Oak_Tan_Revised.jpg",
+        "caption": "卡其色款单品照"
+      }
+    ]
   },
   {
     "id": "gear-brown-low-back-camp-chair",
@@ -943,11 +1012,11 @@ window.inventory = [
   },
   {
     "id": "gear-cfa7c146-ff96-4a8e-bf54-cf6de6b570eb",
-    "name": "日本 asimocrafts × 38explore 大 A 桌 · a38grate 迷彩版",
+    "name": "asimocrafts × 38explore 大 A 桌",
     "cat": "营地家具",
     "weight": "1260",
     "qty": "1 张",
-    "note": "约 50 × 17 cm，不锈钢框架、白蜡木板，可装简易灯架。按 MC 迷彩收纳套配图，具体花纹待核，重量为系列参考值。\n\n与 SOTO ST-310 搭配时，使用另配的 38GT310 连接套件。图库以黑色 A38grate 展示炉具连接位置，另有林地炊煮实景和 MC 迷彩款拆分照片。\n\n可搭配马小路 MARSACE UT-26 三脚架，作为桌面的三脚支撑。",
+    "note": "日本 asimocrafts × 38explore 大 A 桌 · a38grate 迷彩版。\n\n约 50 × 17 cm，不锈钢框架、白蜡木板，可装简易灯架。按 MC 迷彩收纳套配图，具体花纹待核，重量为系列参考值。\n\n与 SOTO ST-310 搭配时，使用另配的 38GT310 连接套件。图库以黑色 A38grate 展示炉具连接位置，另有林地炊煮实景和 MC 迷彩款拆分照片。\n\n可搭配马小路 MARSACE UT-26 三脚架，作为桌面的三脚支撑。",
     "source": "https://www.poleestore.com/products/asimocrafts-38explore-聯名多功能鍋架-a38grate",
     "credit": "https://outdoorreuse.base.ec/items/138860175",
     "img": "图片/原图/gear-cfa7c146-ff96-4a8e-bf54-cf6de6b570eb.jpg",
@@ -983,11 +1052,11 @@ window.inventory = [
   },
   {
     "id": "gear-helinox-table-one-black",
-    "name": "Helinox Tactical Table M 战术折叠桌 · 纯黑",
+    "name": "Helinox Tactical Table M",
     "qty": "1 张",
     "cat": "营地家具",
     "weight": "800 g（本体）",
-    "note": "M 常规尺寸，黑色硬质拼板桌面与黑色桌架。展开约 57 × 40 × 38 cm。",
+    "note": "Helinox Tactical Table M 战术折叠桌 · 纯黑。\n\nM 常规尺寸，黑色硬质拼板桌面与黑色桌架。展开约 57 × 40 × 38 cm。",
     "source": "https://helinox.tokyo/products/tac-table-m-black",
     "credit": "https://helinox.tokyo/cdn/shop/files/Tac.TableM_Black.jpg?v=1693291731",
     "img": "图片/原图/gear-helinox-table-one-black.jpg",
@@ -996,11 +1065,11 @@ window.inventory = [
   },
   {
     "id": "gear-snowpeak-my-table-bamboo-lv-034tr",
-    "name": "Snow Peak My Table 竹折叠桌 · LV-034TR",
+    "name": "Snow Peak My Table 竹桌",
     "qty": "1 张",
     "cat": "营地家具",
     "weight": "1800",
-    "note": "LV-034TR，竹集成材桌面、阳极氧化铝合金支架，附聚酯收纳袋。展开 450 × 335 × 385 mm，桌面 450 × 300 × 12 mm；收纳 450 × 335 × 72 mm，官方重量 1.8 kg。",
+    "note": "Snow Peak My Table 竹折叠桌 · LV-034TR。\n\nLV-034TR，竹集成材桌面、阳极氧化铝合金支架，附聚酯收纳袋。展开 450 × 335 × 385 mm，桌面 450 × 300 × 12 mm；收纳 450 × 335 × 72 mm，官方重量 1.8 kg。",
     "source": "https://ec.snowpeak.co.jp/item/SNP0119A0260?clr_id=101",
     "credit": "https://img.snowpeak.co.jp/img/item/SNP01/SNP0119A0260/SNP0119A0260_x_c101.jpg",
     "img": "图片/原图/gear-snowpeak-my-table-bamboo-lv-034tr.jpg",
@@ -1023,11 +1092,11 @@ window.inventory = [
   },
   {
     "id": "gear-snowpeak-takibi-my-table-lv-039",
-    "name": "Snow Peak TAKIBI My Table 不锈钢焚火桌 · LV-039",
+    "name": "Snow Peak TAKIBI My Table",
     "qty": "1 张",
     "cat": "营地家具",
     "weight": "2900",
-    "note": "LV-039，不锈钢桌面、铝合金支架，附聚酯收纳袋。展开 496 × 332 × 400 mm，收纳 450 × 332 × 78 mm，官方重量 2.9 kg。耐热桌面可放置高温炊具，侧边挂杆可悬挂雪拉杯等小物。",
+    "note": "Snow Peak TAKIBI My Table 不锈钢焚火桌 · LV-039。\n\nLV-039，不锈钢桌面、铝合金支架，附聚酯收纳袋。展开 496 × 332 × 400 mm，收纳 450 × 332 × 78 mm，官方重量 2.9 kg。耐热桌面可放置高温炊具，侧边挂杆可悬挂雪拉杯等小物。",
     "source": "https://ec.snowpeak.co.jp/item/SNP0118A0165?clr_id=101",
     "credit": "https://img.snowpeak.co.jp/img/item/SNP01/SNP0118A0165/SNP0118A0165_x_c101.jpg",
     "img": "图片/原图/gear-snowpeak-takibi-my-table-lv-039.jpg",
@@ -1056,11 +1125,11 @@ window.inventory = [
   },
   {
     "id": "gear-snowpeak-one-action-low-table",
-    "name": "Snow Peak One Action Low Table 竹折叠矮桌 · LV-100TR",
+    "name": "Snow Peak One Action Low Table",
     "qty": "1 张",
     "cat": "营地家具",
     "weight": "5500",
-    "note": "展开 84.6 × 49.6 × 40 cm，收纳 84.6 × 24.8 × 5 cm。竹集成材桌面、阳极氧化铝合金桌架，附聚酯收纳袋。",
+    "note": "Snow Peak One Action Low Table 竹折叠矮桌 · LV-100TR。\n\n展开 84.6 × 49.6 × 40 cm，收纳 84.6 × 24.8 × 5 cm。竹集成材桌面、阳极氧化铝合金桌架，附聚酯收纳袋。",
     "source": "https://ec.snowpeak.co.jp/item/SNP0119A0266?clr_id=101",
     "credit": "https://img.snowpeak.co.jp/img/item/SNP01/SNP0119A0266/SNP0119A0266_x_c101.jpg",
     "img": "图片/原图/gear-snowpeak-one-action-low-table.jpg",
@@ -1083,11 +1152,11 @@ window.inventory = [
   },
   {
     "id": "gear-snowpeak-igt-slim-ck-180",
-    "name": "Snow Peak IGT Slim 柚木折叠桌 · CK-180",
+    "name": "Snow Peak IGT Slim 折叠桌",
     "qty": "1 套",
     "cat": "营地家具",
     "weight": "7400",
-    "note": "含框架、6 块柚木桌板及收纳袋。展开 940 × 403 × 408 mm，收纳 852 × 403 × 80 mm。官网重量：框架 4.8 kg，含桌板完整配置 7.4 kg；本条目按完整配置记录。",
+    "note": "Snow Peak IGT Slim 柚木折叠桌 · CK-180。\n\n含框架、6 块柚木桌板及收纳袋。展开 940 × 403 × 408 mm，收纳 852 × 403 × 80 mm。官网重量：框架 4.8 kg，含桌板完整配置 7.4 kg；本条目按完整配置记录。",
     "source": "https://ec.snowpeak.co.jp/item/SNP0117A0019?clr_id=101",
     "credit": "https://img.snowpeak.co.jp/img/item/SNP01/SNP0117A0019/SNP0117A0019_x_c101.jpg",
     "img": "图片/原图/gear-snowpeak-igt-slim-ck-180.jpg",
@@ -1137,11 +1206,11 @@ window.inventory = [
   },
   {
     "id": "gear-snowpeak-stainless-tray-ck-085",
-    "name": "Snow Peak IGT 一单元不锈钢托盘 · CK-085",
+    "name": "Snow Peak IGT 不锈钢托盘",
     "qty": "1 个",
     "cat": "营地家具",
     "weight": "665",
-    "note": "不锈钢一单元托盘，尺寸 250 × 360 × 15 mm，官方重量 665 g。也可作为 CK-225 深型网篮的盖板。",
+    "note": "Snow Peak IGT 一单元不锈钢托盘 · CK-085。\n\n不锈钢一单元托盘，尺寸 250 × 360 × 15 mm，官方重量 665 g。也可作为 CK-225 深型网篮的盖板。",
     "source": "https://ec.snowpeak.co.jp/item/SNP0118A0029?clr_id=101",
     "credit": "https://img.snowpeak.co.jp/img/item/SNP01/SNP0118A0029/SNP0118A0029_x_c101.jpg",
     "img": "图片/原图/gear-snowpeak-stainless-tray-ck-085.jpg",
@@ -1158,11 +1227,11 @@ window.inventory = [
   },
   {
     "id": "gear-snowpeak-igt-small-box",
-    "name": "Snow Peak Shelf Container 25 小号层架收纳箱 · UG-025G",
+    "name": "Snow Peak Shelf Container 25",
     "qty": "3 个",
     "cat": "营地家具",
     "weight": "3600",
-    "note": "每个空箱重 3.6 kg，3 个合计 10.8 kg。外尺寸 52 × 32.5 × 21 cm，单箱最大载荷 20 kg。镀铝锌钢板箱体、竹制握把，可展开作层架，最多叠放 3 个。",
+    "note": "Snow Peak Shelf Container 25 小号层架收纳箱 · UG-025G。\n\n每个空箱重 3.6 kg，3 个合计 10.8 kg。外尺寸 52 × 32.5 × 21 cm，单箱最大载荷 20 kg。镀铝锌钢板箱体、竹制握把，可展开作层架，最多叠放 3 个。",
     "source": "https://ec.snowpeak.co.jp/item/SNP0112A0338?clr_id=101",
     "credit": "https://img.snowpeak.co.jp/img/item/SNP01/SNP0112A0338/SNP0112A0338_x_c101.jpg",
     "img": "图片/原图/gear-snowpeak-igt-small-box.jpg",
@@ -1251,6 +1320,34 @@ window.inventory = [
     "thumb": "图片/缩略图/gear-soto-st-310.jpg"
   },
   {
+    "id": "gear-vargo-titanium-bifold-grill",
+    "name": "Vargo BiFold 钛烤架",
+    "cat": "炊事与饮水",
+    "productType": "烤架",
+    "qty": "1 套",
+    "weight": "105",
+    "note": "Vargo Titanium BiFold Grill 折叠钛烤架。\n\n型号 T-488。钛制烤网和支脚均可折叠，附尼龙收纳袋。官网标称 105 g，含袋重量未单列。展开约 19.6 × 20.9 × 11.4 cm，折叠约 19.6 × 10.1 × 3.1 cm，烤网约 19 × 20.5 cm。",
+    "source": "https://vargooutdoors.com/products/titanium-bifold-grill",
+    "gallery": [
+      {
+        "img": "图片/原图/gear-vargo-titanium-bifold-grill-half-folded.jpg",
+        "credit": "https://vargooutdoors.com/cdn/shop/products/vargo-2019-08-090319.jpg?width=1445",
+        "caption": "烤网半折叠，展示中部铰接结构",
+        "thumb": "图片/缩略图/gear-vargo-titanium-bifold-grill-half-folded.jpg"
+      },
+      {
+        "img": "图片/原图/gear-vargo-titanium-bifold-grill-packed.jpg",
+        "credit": "https://vargooutdoors.com/cdn/shop/products/vargo-2019-08-090315.jpg?width=1445",
+        "caption": "烤网和支脚折平后的收纳状态",
+        "thumb": "图片/缩略图/gear-vargo-titanium-bifold-grill-packed.jpg"
+      }
+    ],
+    "img": "图片/原图/gear-vargo-titanium-bifold-grill.jpg",
+    "credit": "https://vargooutdoors.com/cdn/shop/products/vargo-2019-08-090313.jpg?width=1445",
+    "caption": "烤架和支脚完全展开",
+    "thumb": "图片/缩略图/gear-vargo-titanium-bifold-grill.jpg"
+  },
+  {
     "id": "gear-aff70a16-76cf-4819-bf49-9e48c30bc30c",
     "cat": "炊事与饮水",
     "name": "EVERNEW Ti 钛酒精炉 · EBY254",
@@ -1265,11 +1362,11 @@ window.inventory = [
   },
   {
     "id": "gear-3e2e42b4-6ad3-4390-a098-a27b6f8b8a81",
-    "name": "Trangia Stove 27-4 HA 暴风炉套装 · 小号带水壶",
+    "name": "Trangia 27-4 HA 暴风炉",
     "cat": "炊事与饮水",
     "weight": "860",
     "qty": "1 套",
-    "note": "按 27-4 HA（BF150274）登记，实物型号待确认。适合 1–2 人，收纳尺寸 Ø185 × 100 mm。上下风挡及两只汤锅为硬质阳极氧化铝（HA），煎盘为不粘涂层（NS）。整套重量不含燃料。",
+    "note": "Trangia Stove 27-4 HA 暴风炉套装 · 小号带水壶。\n\n按 27-4 HA（BF150274）登记，实物型号待确认。适合 1–2 人，收纳尺寸 Ø185 × 100 mm。上下风挡及两只汤锅为硬质阳极氧化铝（HA），煎盘为不粘涂层（NS）。整套重量不含燃料。\n\nCollection 可逐件选取。官网单件规格相加为 844 g，整套重量栏沿用原整套参考值，两种口径供分别参考。",
     "source": "https://trangia.se/en/shop/trangia-stove-27-4-ha/",
     "credit": "https://trangia.se/en/shop/trangia-stove-27-4-ha/",
     "img": "图片/原图/gear-3e2e42b4-6ad3-4390-a098-a27b6f8b8a81.webp",
@@ -1277,39 +1374,75 @@ window.inventory = [
     "parts": [
       {
         "name": "内锅 · 1 L HA",
-        "weight": "79"
+        "weight": "79",
+        "id": "inner",
+        "qty": "1 件",
+        "source": "https://trangia.se/en/shop/saucepan-1-l-inner/",
+        "photo": "图片/原图/gear-trangia-27-inner.jpg"
       },
       {
         "name": "外锅 · 1 L HA",
-        "weight": "81"
+        "weight": "81",
+        "id": "outer",
+        "qty": "1 件",
+        "source": "https://trangia.se/en/shop/saucepan-1-l-outer/",
+        "photo": "图片/原图/gear-trangia-27-outer.jpg"
       },
       {
         "name": "不粘煎盘 · 18 cm",
-        "weight": "119"
+        "weight": "119",
+        "id": "frypan",
+        "qty": "1 件",
+        "source": "https://trangia.se/en/shop/frypan-27/",
+        "photo": "图片/原图/gear-trangia-27-frypan.jpg"
       },
       {
         "name": "水壶 · 0.6 L",
-        "weight": "127"
+        "weight": "127",
+        "id": "kettle",
+        "qty": "1 件",
+        "source": "https://trangia.se/en/shop/kettle-27-small-0-6-l/",
+        "photo": "图片/原图/gear-trangia-27-kettle.jpg"
       },
       {
         "name": "B25 酒精炉头（空炉）",
-        "weight": "110"
+        "weight": "110",
+        "id": "burner",
+        "qty": "1 件",
+        "source": "https://trangia.se/en/shop/spirit-burner-b25/",
+        "photo": "图片/原图/gear-trangia-27-burner.jpg"
       },
       {
         "name": "上风挡",
-        "weight": ""
+        "weight": "167",
+        "id": "upper",
+        "qty": "1 件",
+        "source": "https://trangia.se/en/shop/windshield-upper-27/",
+        "photo": "图片/原图/gear-trangia-27-upper.jpg"
       },
       {
         "name": "下风挡",
-        "weight": ""
+        "weight": "93",
+        "id": "lower",
+        "qty": "1 件",
+        "source": "https://trangia.se/en/shop/windshield-lower-27/",
+        "photo": "图片/原图/gear-trangia-27-lower.jpg"
       },
       {
         "name": "锅夹",
-        "weight": ""
+        "weight": "48",
+        "id": "handle",
+        "qty": "1 件",
+        "source": "https://trangia.se/en/shop/handle-th25/",
+        "photo": "图片/原图/gear-trangia-27-handle.jpg"
       },
       {
-        "name": "绑带",
-        "weight": ""
+        "name": "绑带 · 61 cm",
+        "weight": "20",
+        "id": "strap",
+        "qty": "1 件",
+        "source": "https://trangia.se/en/shop/strap/",
+        "photo": "图片/原图/gear-trangia-27-strap.jpg"
       }
     ],
     "productType": "炉具",
@@ -1319,16 +1452,70 @@ window.inventory = [
         "credit": "https://trangia.se/wp-content/uploads/2021/09/HA-marks.jpg",
         "caption": "HA 硬质阳极氧化锅具表面与套叠细节",
         "thumb": "图片/缩略图/gear-3e2e42b4-6ad3-4390-a098-a27b6f8b8a81-view-8589cfe7b4.jpg"
+      },
+      {
+        "img": "图片/原图/gear-trangia-27-inner.jpg",
+        "thumb": "图片/缩略图/gear-trangia-27-inner.jpg",
+        "caption": "内锅 · 1 L HA · Trangia 官方配件参考图",
+        "credit": "https://trangia.se/wp-content/uploads/2021/07/652713-1080x826.jpg"
+      },
+      {
+        "img": "图片/原图/gear-trangia-27-outer.jpg",
+        "thumb": "图片/缩略图/gear-trangia-27-outer.jpg",
+        "caption": "外锅 · 1 L HA · Trangia 官方配件参考图",
+        "credit": "https://trangia.se/wp-content/uploads/2021/07/652712-1080x793.jpg"
+      },
+      {
+        "img": "图片/原图/gear-trangia-27-frypan.jpg",
+        "thumb": "图片/缩略图/gear-trangia-27-frypan.jpg",
+        "caption": "不粘煎盘 · 18 cm · Trangia 官方配件参考图",
+        "credit": "https://trangia.se/wp-content/uploads/2021/07/642701-1080x548.jpg"
+      },
+      {
+        "img": "图片/原图/gear-trangia-27-kettle.jpg",
+        "thumb": "图片/缩略图/gear-trangia-27-kettle.jpg",
+        "caption": "水壶 · 0.6 L · Trangia 官方配件参考图",
+        "credit": "https://trangia.se/wp-content/uploads/2021/07/200325-2.jpg"
+      },
+      {
+        "img": "图片/原图/gear-trangia-27-burner.jpg",
+        "thumb": "图片/缩略图/gear-trangia-27-burner.jpg",
+        "caption": "B25 酒精炉头（空炉） · Trangia 官方配件参考图",
+        "credit": "https://trangia.se/wp-content/uploads/2021/07/602500.jpg"
+      },
+      {
+        "img": "图片/原图/gear-trangia-27-upper.jpg",
+        "thumb": "图片/缩略图/gear-trangia-27-upper.jpg",
+        "caption": "上风挡 · Trangia 官方配件参考图",
+        "credit": "https://trangia.se/wp-content/uploads/2021/06/652703-1080x967.jpg"
+      },
+      {
+        "img": "图片/原图/gear-trangia-27-lower.jpg",
+        "thumb": "图片/缩略图/gear-trangia-27-lower.jpg",
+        "caption": "下风挡 · Trangia 官方配件参考图",
+        "credit": "https://trangia.se/wp-content/uploads/2021/06/652704-1080x730.jpg"
+      },
+      {
+        "img": "图片/原图/gear-trangia-27-handle.jpg",
+        "thumb": "图片/缩略图/gear-trangia-27-handle.jpg",
+        "caption": "锅夹 · Trangia 官方配件参考图",
+        "credit": "https://trangia.se/wp-content/uploads/2021/06/602510.jpg"
+      },
+      {
+        "img": "图片/原图/gear-trangia-27-strap.jpg",
+        "thumb": "图片/缩略图/gear-trangia-27-strap.jpg",
+        "caption": "绑带 · 61 cm · Trangia 官方配件参考图",
+        "credit": "https://trangia.se/wp-content/uploads/2021/06/606100.jpg"
       }
     ]
   },
   {
     "id": "gear-82507736-028c-4a9e-8ac5-ab6472a52345",
-    "name": "Trangia Stove 25-4 UL 暴风炉套装 · 大号带水壶（深盘）",
+    "name": "Trangia 25-4 UL 暴风炉",
     "cat": "炊事与饮水",
     "weight": "1104",
     "qty": "1 套",
-    "note": "3–4 人用，超轻铝风挡，配 1.5 L 内锅、1.75 L 外锅、0.9 L 水壶和 B25 酒精炉头。实物已将原配 22 cm 不粘煎盘换为深盘；替换件 Sauté pan 25 为 190 g 不粘深盘。整套参考重量按原厂 1075 g 减原盘 161 g 加深盘 190 g 核算，未计燃料。配图为原厂标准配置。所见标价 90.32 EUR。",
+    "note": "Trangia Stove 25-4 UL 暴风炉套装 · 大号带水壶（深盘）。\n\n3–4 人用，超轻铝风挡，配 1.5 L 内锅、1.75 L 外锅、0.9 L 水壶和 B25 酒精炉头。实物已将原配 22 cm 不粘煎盘换为深盘；替换件 Sauté pan 25 为 190 g 不粘深盘。整套参考重量按原厂 1075 g 减原盘 161 g 加深盘 190 g 核算，未计燃料。配图为原厂标准配置。所见标价 90.32 EUR。\n\nCollection 可逐件选取。官网单件规格相加为 1093 g，整套重量栏沿用原整套参考值，两种口径供分别参考。",
     "source": "https://trangia.se/en/shop/trangia-stove-25-4-ul/",
     "credit": "https://trangia.se/en/shop/trangia-stove-25-4-ul/",
     "img": "图片/原图/gear-82507736-028c-4a9e-8ac5-ab6472a52345.jpg",
@@ -1336,39 +1523,75 @@ window.inventory = [
     "parts": [
       {
         "name": "内锅 · 1.5 L",
-        "weight": "112"
+        "weight": "112",
+        "id": "inner",
+        "qty": "1 件",
+        "source": "https://trangia.se/en/shop/saucepan-1-50-l/",
+        "photo": "图片/原图/gear-trangia-25-inner.jpg"
       },
       {
         "name": "外锅 · 1.75 L",
-        "weight": "116"
+        "weight": "116",
+        "id": "outer",
+        "qty": "1 件",
+        "source": "https://trangia.se/en/shop/saucepan-1-75-l/",
+        "photo": "图片/原图/gear-trangia-25-outer.jpg"
       },
       {
         "name": "Sauté pan 25 不粘深盘",
-        "weight": "190"
+        "weight": "190",
+        "id": "frypan",
+        "qty": "1 件",
+        "source": "https://trangia.se/en/shop/saute-stekpanna-25/",
+        "photo": "图片/原图/gear-trangia-25-frypan.jpg"
       },
       {
         "name": "水壶 · 0.9 L",
-        "weight": "175"
+        "weight": "175",
+        "id": "kettle",
+        "qty": "1 件",
+        "source": "https://trangia.se/en/shop/kettle-25-large-0-9-l/",
+        "photo": "图片/原图/gear-trangia-25-kettle.jpg"
       },
       {
         "name": "B25 酒精炉头（空炉）",
-        "weight": "110"
+        "weight": "110",
+        "id": "burner",
+        "qty": "1 件",
+        "source": "https://trangia.se/en/shop/spirit-burner-b25/",
+        "photo": "图片/原图/gear-trangia-25-burner.jpg"
       },
       {
         "name": "上风挡",
-        "weight": ""
+        "weight": "202",
+        "id": "upper",
+        "qty": "1 件",
+        "source": "https://trangia.se/en/shop/windshield-upper-25/",
+        "photo": "图片/原图/gear-trangia-25-upper.jpg"
       },
       {
         "name": "下风挡",
-        "weight": ""
+        "weight": "120",
+        "id": "lower",
+        "qty": "1 件",
+        "source": "https://trangia.se/en/shop/windshield-lower-25/",
+        "photo": "图片/原图/gear-trangia-25-lower.jpg"
       },
       {
         "name": "锅夹",
-        "weight": ""
+        "weight": "48",
+        "id": "handle",
+        "qty": "1 件",
+        "source": "https://trangia.se/en/shop/handle-th25/",
+        "photo": "图片/原图/gear-trangia-25-handle.jpg"
       },
       {
-        "name": "绑带",
-        "weight": ""
+        "name": "绑带 · 68 cm",
+        "weight": "20",
+        "id": "strap",
+        "qty": "1 件",
+        "source": "https://trangia.se/en/shop/strap/",
+        "photo": "图片/原图/gear-trangia-25-strap.jpg"
       }
     ],
     "productType": "炉具",
@@ -1384,6 +1607,60 @@ window.inventory = [
         "credit": "https://trangia.se/wp-content/uploads/2021/09/Trangia-stovespirit-burner.jpg",
         "caption": "25 系列炉头与风挡的安装示意",
         "thumb": "图片/缩略图/gear-82507736-028c-4a9e-8ac5-ab6472a52345-view-f02361a917.jpg"
+      },
+      {
+        "img": "图片/原图/gear-trangia-25-inner.jpg",
+        "thumb": "图片/缩略图/gear-trangia-25-inner.jpg",
+        "caption": "内锅 · 1.5 L · Trangia 官方配件参考图",
+        "credit": "https://trangia.se/wp-content/uploads/2021/07/642512-1080x805.jpg"
+      },
+      {
+        "img": "图片/原图/gear-trangia-25-outer.jpg",
+        "thumb": "图片/缩略图/gear-trangia-25-outer.jpg",
+        "caption": "外锅 · 1.75 L · Trangia 官方配件参考图",
+        "credit": "https://trangia.se/wp-content/uploads/2021/07/642513-1080x786.jpg"
+      },
+      {
+        "img": "图片/原图/gear-trangia-25-frypan.jpg",
+        "thumb": "图片/缩略图/gear-trangia-25-frypan.jpg",
+        "caption": "Sauté pan 25 不粘深盘 · Trangia 官方配件参考图",
+        "credit": "https://trangia.se/wp-content/uploads/2021/12/642502-e1640108946290.jpg"
+      },
+      {
+        "img": "图片/原图/gear-trangia-25-kettle.jpg",
+        "thumb": "图片/缩略图/gear-trangia-25-kettle.jpg",
+        "caption": "水壶 · 0.9 L · Trangia 官方配件参考图",
+        "credit": "https://trangia.se/wp-content/uploads/2021/07/200324-1.jpg"
+      },
+      {
+        "img": "图片/原图/gear-trangia-25-burner.jpg",
+        "thumb": "图片/缩略图/gear-trangia-25-burner.jpg",
+        "caption": "B25 酒精炉头（空炉） · Trangia 官方配件参考图",
+        "credit": "https://trangia.se/wp-content/uploads/2021/07/602500.jpg"
+      },
+      {
+        "img": "图片/原图/gear-trangia-25-upper.jpg",
+        "thumb": "图片/缩略图/gear-trangia-25-upper.jpg",
+        "caption": "上风挡 · Trangia 官方配件参考图",
+        "credit": "https://trangia.se/wp-content/uploads/2021/06/642503-1080x881.jpg"
+      },
+      {
+        "img": "图片/原图/gear-trangia-25-lower.jpg",
+        "thumb": "图片/缩略图/gear-trangia-25-lower.jpg",
+        "caption": "下风挡 · Trangia 官方配件参考图",
+        "credit": "https://trangia.se/wp-content/uploads/2021/06/642504-1080x720.jpg"
+      },
+      {
+        "img": "图片/原图/gear-trangia-25-handle.jpg",
+        "thumb": "图片/缩略图/gear-trangia-25-handle.jpg",
+        "caption": "锅夹 · Trangia 官方配件参考图",
+        "credit": "https://trangia.se/wp-content/uploads/2021/06/602510.jpg"
+      },
+      {
+        "img": "图片/原图/gear-trangia-25-strap.jpg",
+        "thumb": "图片/缩略图/gear-trangia-25-strap.jpg",
+        "caption": "绑带 · 68 cm · Trangia 官方配件参考图",
+        "credit": "https://trangia.se/wp-content/uploads/2021/06/606100.jpg"
       }
     ]
   },
@@ -1431,44 +1708,67 @@ window.inventory = [
   {
     "id": "gear-052",
     "cat": "炊事与饮水",
-    "name": "250 g 气罐",
-    "weight": "385",
-    "qty": "未注明",
-    "note": "行程选罐参考，按 SOTO Power Gas SOD-725T OD 螺纹气罐登记。燃料净重 230 g，满罐总重 385 g，尺寸 Ø110 × 90 mm。实际携带重量按出发前称重。 满罐烧水估算 约 12–15 L。按常规分次烧水、每升耗气约 15–20 g 粗算，实际随炉具、锅具、风力与起始水温变化。",
-    "source": "https://soto.shinfuji.co.jp/products/sod-725t/",
+    "name": "通用 OD 气罐",
+    "weight": "192–680",
+    "qty": "按行程选用",
+    "note": "OD 螺纹气罐，卡片重量为三种规格的单罐满重范围。以下依次为燃料净重、满罐重量和预计烧水量。\n\n105 小号（SOD-710T）：105 g／192 g／约 5–7 L。\n250 中号（SOD-725T）：230 g／385 g／约 12–15 L。\n500 大号（SOD-750T）：460 g／680 g／约 23–31 L。\n\n烧水量按 15–20 g/L 估算，携带重量按实际余量计。",
+    "source": "https://soto.shinfuji.co.jp/products/sod-710t/",
     "credit": "https://soto.shinfuji.co.jp/products/sod-725t/",
     "img": "图片/原图/gear-052.jpg",
     "thumb": "图片/缩略图/gear-052.jpg",
     "productType": "燃料与点火",
     "gallery": [
       {
+        "img": "图片/原图/gear-052-sod-710t.jpg",
+        "thumb": "图片/缩略图/gear-052-sod-710t.jpg",
+        "caption": "105 小号 · SOD-710T",
+        "credit": "https://soto.shinfuji.co.jp/wp-content/uploads/products/SOD-710T_01-1-550x413.jpg.pagespeed.ce.b0XGTR-Yjz.jpg"
+      },
+      {
+        "img": "图片/原图/gear-od-gas-500.jpg",
+        "thumb": "图片/缩略图/gear-od-gas-500.jpg",
+        "caption": "500 大号 · SOD-750T",
+        "credit": "https://soto.shinfuji.co.jp/products/sod-750t/"
+      },
+      {
         "img": "图片/原图/gear-052-view-650c533191.jpg",
         "credit": "https://soto.shinfuji.co.jp/wp-content/uploads/products/SOD-725T_ap01-550x526.jpg",
         "caption": "气罐接口与适配炉具示意",
         "thumb": "图片/缩略图/gear-052-view-650c533191.jpg"
       }
+    ],
+    "caption": "250 规格 · SOD-725T",
+    "collectionVariants": [
+      {
+        "id": "105",
+        "label": "105 小号",
+        "stock": null,
+        "weight": 192,
+        "photo": "图片/原图/gear-052-sod-710t.jpg"
+      },
+      {
+        "id": "250",
+        "label": "250 中号",
+        "stock": null,
+        "weight": 385,
+        "photo": "图片/原图/gear-052.jpg"
+      },
+      {
+        "id": "500",
+        "label": "500 大号",
+        "stock": null,
+        "weight": 680,
+        "photo": "图片/原图/gear-od-gas-500.jpg"
+      }
     ]
-  },
-  {
-    "id": "gear-od-gas-500",
-    "cat": "炊事与饮水",
-    "name": "500 g 气罐",
-    "weight": "680",
-    "qty": "未注明",
-    "note": "行程选罐参考，按 SOTO Power Gas SOD-750T OD 螺纹气罐登记。燃料净重 460 g，满罐总重 680 g，尺寸 Ø110 × 150 mm。实际携带重量按出发前称重。 满罐烧水估算 约 23–31 L。按常规分次烧水、每升耗气约 15–20 g 粗算，实际随炉具、锅具、风力与起始水温变化。",
-    "source": "https://soto.shinfuji.co.jp/products/sod-750t/",
-    "credit": "https://soto.shinfuji.co.jp/products/sod-750t/",
-    "img": "图片/原图/gear-od-gas-500.jpg",
-    "thumb": "图片/缩略图/gear-od-gas-500.jpg",
-    "productType": "燃料与点火"
   },
   {
     "id": "gear-medical-ethanol-75",
     "cat": "炊事与饮水",
-    "name": "75% 医用酒精 · 烧水耗量参考",
+    "name": "75% 医用酒精",
     "weight": "",
     "qty": "按行程",
-    "note": "以 75%（体积分数）乙醇水溶液估算。参考 Trangia 酒精炉每烧开 1 L 水约用 50 mL 酒精燃料，将高浓度乙醇按浓度粗略折算后，行程计量暂按约 65 mL/L，即 100 mL 约烧开 1.5 L 水。此为规划估算，实际随炉具、锅具、风力及起始水温变化，实测后可更新。",
+    "note": "75% 医用酒精 · 烧水耗量参考。\n\n以 75%（体积分数）乙醇水溶液估算。参考 Trangia 酒精炉每烧开 1 L 水约用 50 mL 酒精燃料，将高浓度乙醇按浓度粗略折算后，行程计量暂按约 65 mL/L，即 100 mL 约烧开 1.5 L 水。此为规划估算，实际随炉具、锅具、风力及起始水温变化，实测后可更新。",
     "source": "https://trangia.se/wp-content/uploads/2024/11/602500_Spirit-burner.pdf#page=2",
     "credit": "https://www.zjnbyongshun.com/goods.php?id=5157",
     "img": "图片/原图/gear-medical-ethanol-75.jpg",
@@ -1479,28 +1779,40 @@ window.inventory = [
   {
     "id": "gear-55f8c703-9572-453e-90f0-32e4850a3e1b",
     "cat": "炊事与饮水",
-    "name": "EVERNEW ALC. Bottle w / Cup 酒精瓶 · 30 mL · EBY650",
-    "qty": "1 个",
-    "weight": "10",
-    "note": "带量杯，10 mL 分度。34 × 33 × 81 mm，空重 10 g。",
+    "name": "EVERNEW ALC. 酒精瓶",
+    "qty": "30 mL、60 mL 各 1 个",
+    "weight": "10–15",
+    "note": "EVERNEW ALC. Bottle w / Cup 酒精瓶。\n\n两个规格均带量杯。\n\n30 mL（EBY650）：带量杯，10 mL 分度。34 × 33 × 81 mm，空重 10 g。\n\n60 mL（EBY651）：带量杯，20 mL 分度。34 × 46 × 97 mm，空重 15 g。\n\n两瓶空重合计 25 g。",
     "source": "https://www.evernew.co.jp/catalog/book/Outdoor_Equipment/original.pdf#page=52",
     "credit": "https://evernew-global.com/products/watercarry/EBY650.html",
     "img": "图片/原图/gear-55f8c703-9572-453e-90f0-32e4850a3e1b.webp",
     "thumb": "图片/缩略图/gear-55f8c703-9572-453e-90f0-32e4850a3e1b.jpg",
-    "productType": "燃料与点火"
-  },
-  {
-    "id": "gear-50f2a154-cff1-43ae-8bf5-911edb9b84d6",
-    "cat": "炊事与饮水",
-    "name": "EVERNEW ALC. Bottle w / Cup 酒精瓶 · 60 mL · EBY651",
-    "qty": "1 个",
-    "weight": "15",
-    "note": "带量杯，20 mL 分度。34 × 46 × 97 mm，空重 15 g。",
-    "source": "https://www.evernew.co.jp/catalog/book/Outdoor_Equipment/original.pdf#page=52",
-    "credit": "https://evernew-global.com/products/watercarry/EBY651.html",
-    "img": "图片/原图/gear-50f2a154-cff1-43ae-8bf5-911edb9b84d6.webp",
-    "thumb": "图片/缩略图/gear-50f2a154-cff1-43ae-8bf5-911edb9b84d6.jpg",
-    "productType": "燃料与点火"
+    "productType": "燃料与点火",
+    "caption": "30 mL · EBY650",
+    "gallery": [
+      {
+        "img": "图片/原图/gear-50f2a154-cff1-43ae-8bf5-911edb9b84d6.webp",
+        "thumb": "图片/缩略图/gear-50f2a154-cff1-43ae-8bf5-911edb9b84d6.jpg",
+        "credit": "https://evernew-global.com/products/watercarry/EBY651.html",
+        "caption": "60 mL · EBY651"
+      }
+    ],
+    "collectionVariants": [
+      {
+        "id": "30",
+        "label": "30 mL · EBY650",
+        "stock": 1,
+        "weight": 10,
+        "photo": "图片/原图/gear-55f8c703-9572-453e-90f0-32e4850a3e1b.webp"
+      },
+      {
+        "id": "60",
+        "label": "60 mL · EBY651",
+        "stock": 1,
+        "weight": 15,
+        "photo": "图片/原图/gear-50f2a154-cff1-43ae-8bf5-911edb9b84d6.webp"
+      }
+    ]
   },
   {
     "id": "gear-053",
@@ -1532,10 +1844,10 @@ window.inventory = [
     "id": "gear-msr-titan-kettle-850",
     "cat": "炊事与饮水",
     "productType": "锅具",
-    "name": "MSR Titan Kettle 钛锅杯 · 850 mL · 老款",
+    "name": "MSR Titan Kettle · 850 mL",
     "weight": "118",
     "qty": "1 个",
-    "note": "型号 321158，钛制，含盖标称重量 118 g。红色折叠盖提柄，锅身配折叠侧把和导流口。可用于单人烧水、煮食或作饮杯。",
+    "note": "MSR Titan Kettle 钛锅杯 · 850 mL · 老款。\n\n型号 321158，钛制，含盖标称重量 118 g。红色折叠盖提柄，锅身配折叠侧把和导流口。可用于单人烧水、煮食或作饮杯。",
     "source": "https://www.trekitt.co.uk/equipment/pots-pans/msr-titan-kettle__6917",
     "credit": "https://www.outbackequipment.com.au/assets/full/F661_321158.webp?20250807135121",
     "img": "图片/原图/gear-msr-titan-kettle-850.jpg",
@@ -1545,10 +1857,10 @@ window.inventory = [
   {
     "id": "gear-010",
     "cat": "炊事与饮水",
-    "name": "Snow Peak Trek 900 钛单兵锅",
-    "weight": "175",
-    "qty": "1 套",
-    "note": "SCS-008T，主锅 900 mL，锅盖兼煎盘 250 mL。可套入 Trek 1400；单套厂标 175 g。 主锅 Ø120 × 107 mm，收纳 Ø130 × 140 mm。",
+    "name": "Snow Peak Trek 钛单兵锅",
+    "weight": "175–210",
+    "qty": "900、1400 各 1 套",
+    "note": "Trek 900（SCS-008T）：主锅 900 mL，锅盖兼煎盘 250 mL，厂标 175 g。主锅 Ø120 × 107 mm，收纳 Ø130 × 140 mm。\n\nTrek 1400（SCS-009T）：主锅 1,400 mL，锅盖兼煎盘 500 mL，厂标 210 g。主锅 Ø140 × 114 mm，收纳 Ø145 × 145 mm。\n\nTrek 900 可套入 Trek 1400，两套合计 385 g。原行程清单另记炊具 300 g，称重范围未明。",
     "source": "https://ec.snowpeak.co.jp/item/SNP0104A0214",
     "credit": "https://img.snowpeak.co.jp/img/item/SNP01/SNP0104A0214/SNP0104A0214_x_c101.jpg",
     "img": "图片/原图/gear-010.jpg",
@@ -1556,54 +1868,62 @@ window.inventory = [
     "productType": "锅具",
     "gallery": [
       {
+        "img": "图片/原图/gear-011.jpg",
+        "thumb": "图片/缩略图/gear-011.jpg",
+        "credit": "https://img.snowpeak.co.jp/img/item/SNP01/SNP0104A0218/SNP0104A0218_x_c101.jpg",
+        "caption": "Trek 1400 · SCS-009T"
+      },
+      {
         "img": "图片/原图/gear-010-view-0c0a35de37.jpg",
         "credit": "https://img.snowpeak.co.jp/img/item/SNP01/SNP0104A0214/SNP0104A0214_x_a001.jpg",
-        "caption": "锅具收纳状态与网袋",
+        "caption": "Trek 900 · 锅具收纳状态与网袋",
         "thumb": "图片/缩略图/gear-010-view-0c0a35de37.jpg"
       },
       {
         "img": "图片/原图/gear-010-view-32beedda86.jpg",
         "credit": "https://img.snowpeak.co.jp/img/item/SNP01/SNP0104A0214/SNP0104A0214_x_a003.jpg",
-        "caption": "套叠收纳示意",
+        "caption": "Trek 900 · 套叠收纳示意",
         "thumb": "图片/缩略图/gear-010-view-32beedda86.jpg"
-      }
-    ]
-  },
-  {
-    "id": "gear-011",
-    "cat": "炊事与饮水",
-    "name": "Snow Peak Trek 1400 钛单兵锅",
-    "weight": "210",
-    "qty": "1 套",
-    "note": "SCS-009T，主锅 1,400 mL，锅盖兼煎盘 500 mL。可收纳 Trek 900，两套厂标合计 385 g。原清单炊具记 300 g，称重范围未明。 主锅 Ø140 × 114 mm，收纳 Ø145 × 145 mm。",
-    "source": "https://ec.snowpeak.co.jp/item/SNP0104A0218?clr_id=101",
-    "credit": "https://img.snowpeak.co.jp/img/item/SNP01/SNP0104A0218/SNP0104A0218_x_c101.jpg",
-    "img": "图片/原图/gear-011.jpg",
-    "thumb": "图片/缩略图/gear-011.jpg",
-    "productType": "锅具",
-    "gallery": [
+      },
       {
         "img": "图片/原图/gear-011-view-145e240d9a.jpg",
         "credit": "https://img.snowpeak.co.jp/img/item/SNP01/SNP0104A0218/SNP0104A0218_x_a001.jpg",
-        "caption": "锅具收纳状态与网袋",
+        "caption": "Trek 1400 · 锅具收纳状态与网袋",
         "thumb": "图片/缩略图/gear-011-view-145e240d9a.jpg"
       },
       {
         "img": "图片/原图/gear-011-view-db0697afbf.jpg",
         "credit": "https://img.snowpeak.co.jp/img/item/SNP01/SNP0104A0218/SNP0104A0218_x_a003.jpg",
-        "caption": "套叠收纳示意",
+        "caption": "Trek 1400 · 套叠收纳示意",
         "thumb": "图片/缩略图/gear-011-view-db0697afbf.jpg"
+      }
+    ],
+    "caption": "Trek 900 · SCS-008T",
+    "collectionVariants": [
+      {
+        "id": "900",
+        "label": "Trek 900",
+        "stock": 1,
+        "weight": 175,
+        "photo": "图片/原图/gear-010.jpg"
+      },
+      {
+        "id": "1400",
+        "label": "Trek 1400",
+        "stock": 1,
+        "weight": 210,
+        "photo": "图片/原图/gear-011.jpg"
       }
     ]
   },
   {
     "id": "gear-petromax-wrought-iron-pan-sp24",
-    "name": "Petromax 锻铁平底煎锅 · SP24 · 24 cm",
+    "name": "Petromax SP24 锻铁煎锅",
     "cat": "炊事与饮水",
     "productType": "煎锅",
     "weight": "1200",
     "qty": "1 个",
-    "note": "德国制造，官网规格为锅口直径 24 cm（并非 24 英寸）。厂标重量 1.2 kg，含长柄整体尺寸 24.8 × 45.8 × 12.6 cm。锻铁导热快、耐高温，长柄末端带挂钩。适用于多种炉灶及明火；首次使用前需开锅，随着使用形成的天然油膜可提升防粘性能，无人工不粘涂层。包装含煎锅与说明书。",
+    "note": "Petromax 锻铁平底煎锅 · SP24 · 24 cm。\n\n德国制造，官网规格为锅口直径 24 cm（并非 24 英寸）。厂标重量 1.2 kg，含长柄整体尺寸 24.8 × 45.8 × 12.6 cm。锻铁导热快、耐高温，长柄末端带挂钩。适用于多种炉灶及明火；首次使用前需开锅，随着使用形成的天然油膜可提升防粘性能，无人工不粘涂层。包装含煎锅与说明书。",
     "caption": "SP24 锻铁锅体、长柄与挂钩",
     "source": "https://petromax.com/products/wrought-iron-pan",
     "credit": "https://petromax.com/cdn/shop/files/schmiedeeiserne_pfanne_sp24.jpg?v=1773200121&width=1946",
@@ -1655,10 +1975,10 @@ window.inventory = [
     "id": "gear-trangia-mess-tin-210",
     "cat": "炊事与饮水",
     "productType": "锅具",
-    "name": "Trangia Mess Tin 经典铝饭盒 · 小号 210 · 黑柄",
+    "name": "Trangia Mess Tin · 小号",
     "qty": "1 个",
     "weight": "155",
-    "note": "暂按经典银色铝盒、黑色折叠柄的小号 210 登记，实际型号与实重待核。Trangia 官网货号 BF500210，容量 750 mL，尺寸 165 × 90 × 65 mm，厂标 155 g，瑞典制造。带盒盖，可用于装餐或煮食。",
+    "note": "Trangia Mess Tin 经典铝饭盒 · 小号 210 · 黑柄。\n\n暂按经典银色铝盒、黑色折叠柄的小号 210 登记，实际型号与实重待核。Trangia 官网货号 BF500210，容量 750 mL，尺寸 165 × 90 × 65 mm，厂标 155 g，瑞典制造。带盒盖，可用于装餐或煮食。",
     "source": "https://trangia.se/en/shop/mess-tin-small-210/",
     "img": "图片/原图/gear-trangia-mess-tin-210.jpg",
     "thumb": "图片/缩略图/gear-trangia-mess-tin-210.jpg",
@@ -1682,10 +2002,10 @@ window.inventory = [
   {
     "id": "gear-wildwill-cherry-board-small",
     "cat": "炊事与饮水",
-    "name": "WILDWILL 樱桃木水波纹砧板／餐盘 · 小号",
+    "name": "WILDWILL 樱桃木砧板",
     "weight": "90",
     "qty": "1 块",
-    "note": "购自淘宝「山也知道」。小号樱桃木水波纹两用板，可作为 Trangia 小号饭盒配件收纳于饭盒盖内，也可单独当小砧板或餐盘。重量约 90 g，实物尺寸待测。",
+    "note": "WILDWILL 樱桃木水波纹砧板／餐盘 · 小号。\n\n购自淘宝「山也知道」。小号樱桃木水波纹两用板，可作为 Trangia 小号饭盒配件收纳于饭盒盖内，也可单独当小砧板或餐盘。重量约 90 g，实物尺寸待测。",
     "source": "https://item.taobao.com/item.htm?id=662113363129&skuId=4772596465548",
     "credit": "https://img.alicdn.com/imgextra/i4/1753926162/O1CN01yvmKdq1vOFTreKx7v_!!1753926162.jpg",
     "img": "图片/原图/gear-wildwill-cherry-board-small.webp",
@@ -1750,83 +2070,105 @@ window.inventory = [
   {
     "id": "gear-012",
     "cat": "炊事与饮水",
-    "name": "Snow Peak 钛杯 · 220 mL",
-    "weight": "45",
-    "qty": "1 个",
-    "note": "按单层折叠柄 MG-141 厂标 45 g／个登记，杯壁结构待实物确认。配图为该容量单层款。 杯身尺寸 Ø67.2 × 79 mm（直径 × 高）。",
-    "source": "https://ec.snowpeak.co.jp/item/SNP0117A0183",
-    "credit": "https://img.snowpeak.co.jp/img/item/SNP01/SNP0117A0183/SNP0117A0183_x_c101.jpg",
-    "img": "图片/原图/gear-012.jpg",
-    "thumb": "图片/缩略图/gear-012.jpg",
+    "name": "Snow Peak 钛杯三件套",
+    "weight": "165",
+    "qty": "1 套",
+    "note": "Snow Peak 钛杯三件套 · 220／300／450 mL。\n\n三种容量各 1 个，按单层折叠柄款登记，杯壁结构待实物确认。165 g 为三杯厂标重量之和。单层款可由小到大套叠收纳。熊野清单原记 300 mL、50 g。",
+    "source": "https://www.snowpeak.co.jp/products/MG/",
+    "credit": "https://cdn.shopify.com/s/files/1/0828/9868/2160/files/MG-143-mix.jpg?v=1752912341",
+    "img": "图片/原图/gear-012-mug-stack.jpg",
+    "thumb": "图片/缩略图/gear-012-mug-stack.jpg",
     "productType": "饮水杯",
     "gallery": [
       {
+        "img": "图片/原图/gear-012-mug-lineup.jpg",
+        "thumb": "图片/缩略图/gear-012-mug-lineup.jpg",
+        "caption": "220、300、450 mL 并排对比",
+        "credit": "https://assets.media-platform.com/roomie/dist/images/2022/09/1-16.jpg"
+      },
+      {
+        "img": "图片/原图/gear-012-mug-220.jpg",
+        "thumb": "图片/缩略图/gear-012-mug-220.jpg",
+        "caption": "220 mL 单杯外观 · MG-141",
+        "credit": "https://img.snowpeak.co.jp/img/item/SNP01/SNP0117A0183/SNP0117A0183_x_c101.jpg"
+      },
+      {
         "img": "图片/原图/gear-012-view-dc95b3a6ec.jpg",
         "credit": "https://img.snowpeak.co.jp/img/item/SNP01/SNP0117A0183/SNP0117A0183_x_a002.jpg",
-        "caption": "杯柄折叠状态",
+        "caption": "220 mL · 杯柄折叠状态",
         "thumb": "图片/缩略图/gear-012-view-dc95b3a6ec.jpg"
       },
       {
         "img": "图片/原图/gear-012-view-2b208ff695.jpg",
         "credit": "https://img.snowpeak.co.jp/img/item/SNP01/SNP0117A0183/SNP0117A0183_x_a008.jpg",
-        "caption": "俯视杯口和杯柄",
+        "caption": "220 mL · 俯视杯口和杯柄",
         "thumb": "图片/缩略图/gear-012-view-2b208ff695.jpg"
-      }
-    ]
-  },
-  {
-    "id": "gear-013",
-    "cat": "炊事与饮水",
-    "name": "Snow Peak 钛杯 · 300 mL",
-    "weight": "50",
-    "qty": "1 个",
-    "note": "按单层折叠柄 MG-142 厂标 50 g／个登记，杯壁结构待实物确认。熊野清单原记 300 mL、50 g，与该规格吻合。 杯身尺寸 Ø76.2 × 82 mm（直径 × 高）。",
-    "source": "https://ec.snowpeak.co.jp/item/SNP0117A0184",
-    "credit": "https://img.snowpeak.co.jp/img/item/SNP01/SNP0117A0184/SNP0117A0184_x_c101.jpg",
-    "img": "图片/原图/gear-013.jpg",
-    "thumb": "图片/缩略图/gear-013.jpg",
-    "productType": "饮水杯",
-    "gallery": [
+      },
+      {
+        "img": "图片/原图/gear-013.jpg",
+        "thumb": "图片/缩略图/gear-013.jpg",
+        "caption": "300 mL 单杯外观 · MG-142",
+        "credit": "https://img.snowpeak.co.jp/img/item/SNP01/SNP0117A0184/SNP0117A0184_x_c101.jpg"
+      },
       {
         "img": "图片/原图/gear-013-view-69fbcad030.jpg",
         "credit": "https://img.snowpeak.co.jp/img/item/SNP01/SNP0117A0184/SNP0117A0184_x_a002.jpg",
-        "caption": "杯柄折叠状态",
+        "caption": "300 mL · 杯柄折叠状态",
         "thumb": "图片/缩略图/gear-013-view-69fbcad030.jpg"
       },
       {
         "img": "图片/原图/gear-013-view-f29cd5ca33.jpg",
         "credit": "https://img.snowpeak.co.jp/img/item/SNP01/SNP0117A0184/SNP0117A0184_x_a007.jpg",
-        "caption": "俯视杯口和杯柄",
+        "caption": "300 mL · 俯视杯口和杯柄",
         "thumb": "图片/缩略图/gear-013-view-f29cd5ca33.jpg"
-      }
-    ]
-  },
-  {
-    "id": "gear-014",
-    "cat": "炊事与饮水",
-    "name": "Snow Peak 钛杯 · 450 mL",
-    "weight": "70",
-    "qty": "1 个",
-    "note": "按单层折叠柄 MG-143 厂标 70 g／个登记，杯壁结构待实物确认。配图为该容量单层款。 杯身尺寸 Ø86.2 × 91.5 mm（直径 × 高）。",
-    "source": "https://ec.snowpeak.co.jp/item/SNP0117A0185",
-    "credit": "https://img.snowpeak.co.jp/img/item/SNP01/SNP0117A0185/SNP0117A0185_x_c101.jpg",
-    "img": "图片/原图/gear-014.jpg",
-    "thumb": "图片/缩略图/gear-014.jpg",
-    "productType": "饮水杯",
-    "gallery": [
+      },
+      {
+        "img": "图片/原图/gear-014.jpg",
+        "thumb": "图片/缩略图/gear-014.jpg",
+        "caption": "450 mL 单杯外观 · MG-143",
+        "credit": "https://img.snowpeak.co.jp/img/item/SNP01/SNP0117A0185/SNP0117A0185_x_c101.jpg"
+      },
       {
         "img": "图片/原图/gear-014-view-d49ae6aea6.jpg",
         "credit": "https://img.snowpeak.co.jp/img/item/SNP01/SNP0117A0185/SNP0117A0185_x_a002.jpg",
-        "caption": "杯柄折叠状态",
+        "caption": "450 mL · 杯柄折叠状态",
         "thumb": "图片/缩略图/gear-014-view-d49ae6aea6.jpg"
       },
       {
         "img": "图片/原图/gear-014-view-fe21f4c04a.jpg",
         "credit": "https://img.snowpeak.co.jp/img/item/SNP01/SNP0117A0185/SNP0117A0185_x_a007.jpg",
-        "caption": "俯视杯口和杯柄",
+        "caption": "450 mL · 俯视杯口和杯柄",
         "thumb": "图片/缩略图/gear-014-view-fe21f4c04a.jpg"
       }
-    ]
+    ],
+    "caption": "三杯叠放展示，自上而下为 220、300、450 mL",
+    "parts": [
+      {
+        "id": "gear-012",
+        "name": "220 mL · MG-141 · Ø67.2 × 79 mm",
+        "weight": "45",
+        "qty": "1 个",
+        "source": "https://ec.snowpeak.co.jp/item/SNP0117A0183",
+        "photo": "图片/原图/gear-012-mug-220.jpg"
+      },
+      {
+        "id": "gear-013",
+        "name": "300 mL · MG-142 · Ø76.2 × 82 mm",
+        "weight": "50",
+        "qty": "1 个",
+        "source": "https://ec.snowpeak.co.jp/item/SNP0117A0184",
+        "photo": "图片/原图/gear-013.jpg"
+      },
+      {
+        "id": "gear-014",
+        "name": "450 mL · MG-143 · Ø86.2 × 91.5 mm",
+        "weight": "70",
+        "qty": "1 个",
+        "source": "https://ec.snowpeak.co.jp/item/SNP0117A0185",
+        "photo": "图片/原图/gear-014.jpg"
+      }
+    ],
+    "thumbSource": "图片/原图/gear-012-mug-stack.jpg"
   },
   {
     "id": "gear-snowpeak-double-wall-mug-300-mg-152",
@@ -1888,38 +2230,78 @@ window.inventory = [
     "name": "EVERNEW GubiGubi 锤纹钛杯 · ECA621",
     "qty": "1 个",
     "weight": "34",
-    "note": "容量 220 mL，厂标 34 g。外径 80 mm，内径 75 mm，深 55 mm。日本制造，纯钛，无柄。",
+    "note": "容量 220 mL，单杯厂标 34 g。外径 80 mm、内径 75 mm、深 55 mm。日本制造，纯钛，无柄。GubiGubi 是 Ti Demitasse 220 NH 的锤纹版，延续 TibiTibi 的薄杯口与可叠放设计，杯身加大，户外喝饮品时可以少续几次。杯身的不规则纹路取材于日本燕市的传统锤纹铜器，光线下有明暗变化，握持时也能摸到起伏。品牌以山中小酌清酒为设计场景，220 mL 的杯量也适合咖啡和茶。",
     "source": "https://outdoor.evernew.co.jp/products/detail/5917",
     "credit": "https://store.portal.miyazaki.jp/cdn/shop/files/ECA621_2.jpg?v=1741328283",
     "img": "图片/原图/gear-2702a7c2-37d8-4328-856f-2880d57a6030.jpg",
     "thumb": "图片/缩略图/gear-2702a7c2-37d8-4328-856f-2880d57a6030.jpg",
-    "productType": "饮水杯"
+    "productType": "饮水杯",
+    "caption": "GubiGubi 无柄钛杯 · 白底产品图",
+    "gallery": [
+      {
+        "img": "图片/原图/gear-2702a7c2-37d8-4328-856f-2880d57a6030-pour.jpg",
+        "thumb": "图片/缩略图/gear-2702a7c2-37d8-4328-856f-2880d57a6030-pour.jpg",
+        "caption": "秋林中分杯倒酒，展示无柄杯的握持方式",
+        "credit": "https://item-shopping.c.yimg.jp/i/n/evernewonlineshop_eca621_3_d_20230608154050"
+      },
+      {
+        "img": "图片/原图/gear-2702a7c2-37d8-4328-856f-2880d57a6030-sip.jpg",
+        "thumb": "图片/缩略图/gear-2702a7c2-37d8-4328-856f-2880d57a6030-sip.jpg",
+        "caption": "户外饮用特写，可见薄杯口与杯壁锤纹",
+        "credit": "https://evernew-global.com/assets/images/titanium/img-Sake2.jpg"
+      }
+    ]
   },
   {
     "id": "gear-d86e4d9a-2cd1-4c87-b20b-d4a11df8b581",
     "cat": "炊事与饮水",
-    "name": "WILDO Fold-A-Cup 折叠杯 · 250 mL · 黄色",
+    "name": "WILDO Fold-A-Cup 折叠杯 · 250 mL",
     "weight": "25",
-    "qty": "1 个",
-    "note": "标准款，厂标空杯重 25 g。购买链接 https://item.taobao.com/item.htm?id=988278323332",
-    "source": "https://www.wildo.se/produktsida-mall/",
+    "qty": "2 个（黄色、正绿色各 1）",
+    "note": "标准款，单个空杯厂标 25 g，两只合计 50 g。黄色、正绿色各 1 个，正绿色配图采用 Sugarcane 绿色款作外观参考。购买链接 https://item.taobao.com/item.htm?id=988278323332",
+    "source": "https://www.wildo.se/fold-a-cup/",
     "credit": "https://www.trekitt.co.uk/equipment/cutlery-utensils/wildo-fold-a-cup-lemon__53734",
     "img": "图片/原图/gear-d86e4d9a-2cd1-4c87-b20b-d4a11df8b581.jpg",
     "thumb": "图片/缩略图/gear-d86e4d9a-2cd1-4c87-b20b-d4a11df8b581.jpg",
-    "productType": "饮水杯"
-  },
-  {
-    "id": "gear-91325a1c-f167-4fcd-a259-752fac1e443e",
-    "cat": "炊事与饮水",
-    "name": "WILDO Fold-A-Cup 折叠杯 · 250 mL · 正绿色",
-    "weight": "25",
-    "qty": "1 个",
-    "note": "实物颜色按本人描述登记，配图采用 Sugarcane 绿色款作参考。标准款，厂标空杯重 25 g。购买链接 https://item.taobao.com/item.htm?id=988278323332",
-    "source": "https://www.wildo.se/fold-a-cup/",
-    "credit": "https://www.wildo.se/wp-content/uploads/2022/06/WIL_FOLD_A_CUP_Sugarcane.jpg",
-    "img": "图片/原图/gear-91325a1c-f167-4fcd-a259-752fac1e443e.png",
-    "thumb": "图片/缩略图/gear-91325a1c-f167-4fcd-a259-752fac1e443e.jpg",
-    "productType": "饮水杯"
+    "productType": "饮水杯",
+    "caption": "黄色款 · 展开状态",
+    "gallery": [
+      {
+        "img": "图片/原图/gear-91325a1c-f167-4fcd-a259-752fac1e443e.png",
+        "thumb": "图片/缩略图/gear-91325a1c-f167-4fcd-a259-752fac1e443e.jpg",
+        "credit": "https://www.wildo.se/wp-content/uploads/2022/06/WIL_FOLD_A_CUP_Sugarcane.jpg",
+        "caption": "正绿色款 · Sugarcane 绿色示例"
+      },
+      {
+        "img": "图片/原图/gear-d86e4d9a-2cd1-4c87-b20b-d4a11df8b581-picnic.jpg",
+        "thumb": "图片/缩略图/gear-d86e4d9a-2cd1-4c87-b20b-d4a11df8b581-picnic.jpg",
+        "caption": "野餐实拍 · 黄色与绿色折叠杯盛装咖啡",
+        "credit": "https://store.shopping.yahoo.co.jp/upi-outdoorproducts/15000001.html"
+      },
+      {
+        "img": "图片/原图/gear-d86e4d9a-2cd1-4c87-b20b-d4a11df8b581-forest.jpg",
+        "thumb": "图片/缩略图/gear-d86e4d9a-2cd1-4c87-b20b-d4a11df8b581-forest.jpg",
+        "caption": "林地使用实拍 · 从壶中倒入折叠杯（蓝色示例）",
+        "credit": "https://store.upioutdoor.com/products/wildo-fold-a-cup"
+      }
+    ],
+    "thumbSource": "图片/原图/gear-d86e4d9a-2cd1-4c87-b20b-d4a11df8b581-card.png",
+    "collectionVariants": [
+      {
+        "id": "yellow",
+        "label": "黄色",
+        "stock": 1,
+        "weight": 25,
+        "photo": "图片/原图/gear-d86e4d9a-2cd1-4c87-b20b-d4a11df8b581.jpg"
+      },
+      {
+        "id": "green",
+        "label": "正绿色",
+        "stock": 1,
+        "weight": 25,
+        "photo": "图片/原图/gear-91325a1c-f167-4fcd-a259-752fac1e443e.png"
+      }
+    ]
   },
   {
     "id": "gear-snowpeak-silicone-lid-450-mgc-058",
@@ -1951,10 +2333,10 @@ window.inventory = [
   {
     "id": "gear-022",
     "cat": "炊事与饮水",
-    "name": "mont-bell Alpine Thermo Bottle · 0.5 L 不锈钢保温杯",
+    "name": "mont-bell Alpine 保温瓶 · 0.5 L",
     "weight": "237",
     "qty": "1 个",
-    "note": "#1134167，STNLS 原钢色，蓝色杯盖。外壁 SUS304、内壁 SUS316 不锈钢；内外盖为聚丙烯，密封圈为硅胶。直径 6.8 × 高 22.5 cm，容量 0.5 L，厂标 237 g。室温 20±2 °C，6 小时后热水由 95 °C 保持在 78 °C 以上，冷水由 4 °C 保持在 8 °C 以下。",
+    "note": "mont-bell Alpine Thermo Bottle · 0.5 L 不锈钢保温杯。\n\n#1134167，STNLS 原钢色，蓝色杯盖。外壁 SUS304、内壁 SUS316 不锈钢；内外盖为聚丙烯，密封圈为硅胶。直径 6.8 × 高 22.5 cm，容量 0.5 L，厂标 237 g。室温 20±2 °C，6 小时后热水由 95 °C 保持在 78 °C 以上，冷水由 4 °C 保持在 8 °C 以下。",
     "source": "https://webshop.montbell.jp/goods/disp.php?product_id=1134167",
     "credit": "https://webshop.montbell.jp/common/images/product/prod_k/k_1134167_stnls.jpg",
     "img": "图片/原图/gear-022.jpg",
@@ -1964,10 +2346,10 @@ window.inventory = [
   {
     "id": "gear-a6ed54d4-ff80-4894-9f3f-118f95deadd0",
     "cat": "炊事与饮水",
-    "name": "EVERNEW Water Carry 软水袋 · 900 mL · EBY206",
+    "name": "EVERNEW Water Carry · 900 mL",
     "qty": "1 个",
     "weight": "29",
-    "note": "空袋重 29 g，宽 150 mm，高 280 mm。",
+    "note": "EVERNEW Water Carry 软水袋 · 900 mL · EBY206。\n\n空袋重 29 g，宽 150 mm，高 280 mm。",
     "source": "https://www.evernew.co.jp/catalog/book/Outdoor_Equipment/original.pdf#page=51",
     "credit": "https://evernew-global.com/products/watercarry/EBY206.html",
     "img": "图片/原图/gear-a6ed54d4-ff80-4894-9f3f-118f95deadd0.webp",
@@ -1976,7 +2358,7 @@ window.inventory = [
   },
   {
     "id": "gear-woodsman-500",
-    "name": "Nalgene 32 oz Wide Mouth 宽口水瓶 · 1000 mL · 橄榄绿",
+    "name": "Nalgene 宽口水瓶 · 32 oz",
     "cat": "炊事与饮水",
     "productType": "储水与净水",
     "qty": "1 个",
@@ -1986,7 +2368,7 @@ window.inventory = [
     "credit": "https://www.bristolgeneralstore.com/cdn/shop/products/nalgene-1l-32oz-wide-mouth-sustain-water-bottle-olive-nalgene-166226.jpg?v=1685451750",
     "source": "https://nalgene.com/product/32oz-wide-mouth-bottle/?attribute_pa_color=olive",
     "caption": "橄榄绿 32 oz 宽口瓶正面与防丢连接环",
-    "note": "橄榄绿（Olive），1000 mL，Wide Mouth 宽口款。标称容量 1000 mL／32 oz（32 美制液量盎司约 946 mL，瓶身另有 1000 mL 刻度）。现售官方参数：空瓶 177.25 g（本表四舍五入记 177 g）、高 21 cm、瓶身直径 8.9 cm、瓶盖直径 6.3 cm。宽口螺旋盖附带防丢连接环，可放冰块并兼容多数滤水器；防漏、瓶身可洗碗机清洗，美国制造，不含 BPA、BPS 和邻苯二甲酸酯。旧版商品资料标 Tritan、约 178 g；现售官网为 Tritan Renew，本人实物版本与实重待核。"
+    "note": "Nalgene 32 oz Wide Mouth 宽口水瓶 · 1000 mL · 橄榄绿。\n\n橄榄绿（Olive），1000 mL，Wide Mouth 宽口款。标称容量 1000 mL／32 oz（32 美制液量盎司约 946 mL，瓶身另有 1000 mL 刻度）。现售官方参数：空瓶 177.25 g（本表四舍五入记 177 g）、高 21 cm、瓶身直径 8.9 cm、瓶盖直径 6.3 cm。宽口螺旋盖附带防丢连接环，可放冰块并兼容多数滤水器；防漏、瓶身可洗碗机清洗，美国制造，不含 BPA、BPS 和邻苯二甲酸酯。旧版商品资料标 Tritan、约 178 g；现售官网为 Tritan Renew，本人实物版本与实重待核。"
   },
   {
     "id": "gear-msr-dromlite-4l",
@@ -2132,41 +2514,62 @@ window.inventory = [
   {
     "id": "gear-016",
     "cat": "炊事与饮水",
-    "name": "Nordisk 折叠钛叉",
-    "weight": "14",
-    "qty": "1 把",
-    "note": "货号 119026，展开 15.5 cm，滑扣固定。重量为厂标。",
+    "name": "Nordisk 折叠钛餐具三件套",
+    "weight": "48",
+    "qty": "1 套",
+    "note": "钛叉、钛勺和钛餐刀各 1 把，折叠手柄用滑扣固定。48 g 为三件厂标重量之和。",
     "source": "https://nordisk.eu/products/titanium-foldable-fork-fork-onesize-matt-silver",
     "credit": "https://nordisk.eu/products/titanium-foldable-fork-fork-onesize-matt-silver",
-    "img": "图片/原图/gear-016.jpg",
+    "img": "图片/原图/gear-016-set.jpg",
     "thumb": "图片/缩略图/gear-016.jpg",
-    "productType": "餐具"
-  },
-  {
-    "id": "gear-017",
-    "cat": "炊事与饮水",
-    "name": "Nordisk 折叠钛勺",
-    "weight": "19",
-    "qty": "1 把",
-    "note": "货号 119027，展开 15.5 cm，滑扣固定。重量为厂标。",
-    "source": "https://nordisk.eu/products/titanium-foldable-spoon-spoon-onesize-matt-silver",
-    "credit": "https://www.asmc.com/products/nordisk-folding-spoon-titan",
-    "img": "图片/原图/gear-017.jpg",
-    "thumb": "图片/缩略图/gear-017.jpg",
-    "productType": "餐具"
-  },
-  {
-    "id": "gear-018",
-    "cat": "炊事与饮水",
-    "name": "Nordisk 折叠钛餐刀",
-    "weight": "15",
-    "qty": "1 把",
-    "note": "货号 119028，展开 17 cm，滑扣固定。重量为厂标。",
-    "source": "https://nordisk.eu/products/titanium-foldable-knife-knife-onesize-matt-silver",
-    "credit": "https://nordisk.eu/products/titanium-foldable-knife-knife-onesize-matt-silver",
-    "img": "图片/原图/gear-018.jpg",
-    "thumb": "图片/缩略图/gear-018.jpg",
-    "productType": "餐具"
+    "productType": "餐具",
+    "caption": "左起为折叠钛叉、折叠钛勺和折叠钛餐刀，三件均为展开状态",
+    "parts": [
+      {
+        "id": "gear-016",
+        "name": "折叠钛叉 · 119026 · 15.5 cm",
+        "weight": "14",
+        "qty": "1 把",
+        "source": "https://nordisk.eu/products/titanium-foldable-fork-fork-onesize-matt-silver",
+        "photo": "图片/原图/gear-016-fork.jpg"
+      },
+      {
+        "id": "gear-017",
+        "name": "折叠钛勺 · 119027 · 15.5 cm",
+        "weight": "19",
+        "qty": "1 把",
+        "source": "https://nordisk.eu/products/titanium-foldable-spoon-spoon-onesize-matt-silver",
+        "photo": "图片/原图/gear-017.jpg"
+      },
+      {
+        "id": "gear-018",
+        "name": "折叠钛餐刀 · 119028 · 17 cm",
+        "weight": "15",
+        "qty": "1 把",
+        "source": "https://nordisk.eu/products/titanium-foldable-knife-knife-onesize-matt-silver",
+        "photo": "图片/原图/gear-018.jpg"
+      }
+    ],
+    "gallery": [
+      {
+        "img": "图片/原图/gear-016-fork.jpg",
+        "thumb": "图片/缩略图/gear-016-fork.jpg",
+        "caption": "折叠钛叉展开状态 · 119026",
+        "credit": "https://nordisk.eu/products/titanium-foldable-fork-fork-onesize-matt-silver"
+      },
+      {
+        "img": "图片/原图/gear-017.jpg",
+        "thumb": "图片/缩略图/gear-017.jpg",
+        "caption": "折叠钛勺展开状态 · 119027",
+        "credit": "https://www.asmc.com/products/nordisk-folding-spoon-titan"
+      },
+      {
+        "img": "图片/原图/gear-018.jpg",
+        "thumb": "图片/缩略图/gear-018.jpg",
+        "caption": "折叠钛餐刀展开状态 · 119028",
+        "credit": "https://nordisk.eu/products/titanium-foldable-knife-knife-onesize-matt-silver"
+      }
+    ]
   },
   {
     "id": "gear-snowpeak-titanium-fork-spoon-sct-002",
@@ -2304,10 +2707,10 @@ window.inventory = [
   {
     "id": "gear-061",
     "cat": "衣物与鞋袜",
-    "name": "山之道 100% Light Merino Pocket T-shirt · 银色",
+    "name": "山之道 Light Merino Pocket T-shirt",
     "weight": "162",
     "qty": "1 件",
-    "note": "本人确认银色（Silver Cloud）。2026 款，100% 美利奴羊毛，150–160 g/m²，宽松剪裁。本人 M 码，厂标 162 g。",
+    "note": "山之道 100% Light Merino Pocket T-shirt · 银色。\n\n本人确认银色（Silver Cloud）。2026 款，100% 美利奴羊毛，150–160 g/m²，宽松剪裁。本人 M 码，厂标 162 g。",
     "source": "https://www.yamatomichi.com/products/100-light-merino-pocket-t-shirt",
     "credit": "https://shop.moderateweb.com/products/rc_it3zc22x39ox_7x7q",
     "img": "图片/原图/gear-061.jpg",
@@ -2629,10 +3032,10 @@ window.inventory = [
   {
     "id": "gear-029",
     "cat": "衣物与鞋袜",
-    "name": "Goldwin CORDURA Stretch Cargo Pants 弹力工装登山裤 · 灰色",
+    "name": "Goldwin CORDURA 工装裤",
     "weight": "300",
     "qty": "1 条",
-    "note": "M 码，1 条 300 g（个人清单记录）。已确认 Foliage Grey 灰色配图。CORDURA 弹力防撕裂面料：94% 尼龙、6% 氨纶；宽松锥形裤腿，内置可调织带腰带，两侧大腿各有一个工装袋。适合需要跨步、蹲起或沿途取用小物的徒步。2022 春夏目录同名款为 GM70354，实物货号待裤内洗标核对。",
+    "note": "Goldwin CORDURA Stretch Cargo Pants 弹力工装登山裤 · 灰色。\n\nM 码，1 条 300 g（个人清单记录）。已确认 Foliage Grey 灰色配图。CORDURA 弹力防撕裂面料：94% 尼龙、6% 氨纶；宽松锥形裤腿，内置可调织带腰带，两侧大腿各有一个工装袋。适合需要跨步、蹲起或沿途取用小物的徒步。2022 春夏目录同名款为 GM70354，实物货号待裤内洗标核对。",
     "source": "https://www.goldwin-global.com/jp/feature/eyec-ss22/detail6.html",
     "credit": "https://huckberry.com/store/goldwin/category/p/77433-cordura-stretch-cargo-pants",
     "img": "图片/原图/gear-029.jpg",
@@ -2682,10 +3085,10 @@ window.inventory = [
   {
     "id": "gear-031",
     "cat": "衣物与鞋袜",
-    "name": "Smartwool Merino Sport 150 Boxer Brief 四角内裤 · 中灰色",
+    "name": "Smartwool Merino Sport 150 内裤",
     "weight": "",
     "qty": "3 条",
-    "note": "本人确认灰色四角平口短裤、M 码，原表一穿、两条备用，不是三角 Brief。旧款盒装货号 SW016202，Medium Gray Heather；56% 美丽诺羊毛、44% 再生聚酯纤维，轻量、速干并抑制异味。旧款官方原图已下架，配图采用现款 Active Boxer Brief（SW016995）同灰色官方图作四角裤型参考，并非旧款实物图；现款内长 15 cm。",
+    "note": "Smartwool Merino Sport 150 Boxer Brief 四角内裤 · 中灰色。\n\n本人确认灰色四角平口短裤、M 码，原表一穿、两条备用，不是三角 Brief。旧款盒装货号 SW016202，Medium Gray Heather；56% 美丽诺羊毛、44% 再生聚酯纤维，轻量、速干并抑制异味。旧款官方原图已下架，配图采用现款 Active Boxer Brief（SW016995）同灰色官方图作四角裤型参考，并非旧款实物图；现款内长 15 cm。",
     "source": "https://www.rei.com/product/205451/smartwool-merino-sport-150-boxer-briefs-mens",
     "credit": "https://cdn.shopify.com/s/files/1/0910/5172/1073/files/SW016995084-ALT2.png?v=1774877680&width=2000",
     "img": "图片/原图/gear-031.jpg",
@@ -2710,10 +3113,10 @@ window.inventory = [
   {
     "id": "gear-032",
     "cat": "衣物与鞋袜",
-    "name": "Smartwool Hike Light Cushion Micro Stripe Crew · 棕色（Charcoal 炭灰色）",
-    "weight": "",
+    "name": "Smartwool Hike Micro Stripe 袜",
+    "weight": "62",
     "qty": "1 双",
-    "note": "依据本人订单截图：SW001616003，Charcoal 炭灰色，M 码（EU 38–41），订单标「3级厚度／Hike LC」。本人先前所称棕色即此款，袜身为炭黑、棕褐与灰色细条纹。Light Cushion 轻缓冲，54% 美丽诺羊毛、12% 尼龙、31% 再生尼龙、3% 弹性纤维，筒高约 8 英寸。",
+    "note": "Smartwool Hike Light Cushion Micro Stripe Crew · 棕色（Charcoal 炭灰色）。\n\n依据本人订单截图：SW001616003，Charcoal 炭灰色，M 码（EU 38–41），订单标「3级厚度／Hike LC」。本人先前所称棕色即此款，袜身为炭黑、棕褐与灰色细条纹。Light Cushion 轻缓冲，54% 美丽诺羊毛、12% 尼龙、31% 再生尼龙、3% 弹性纤维，筒高约 8 英寸。商家特点：全掌轻缓冲，Indestructawool 加强易磨区域，4 Degree Elite Fit 提供贴合支撑。分区网布透气，Virtually Seamless 平织袜头减少接缝凸起，舒适袜口有助于减少滑落。\n\n行程计重暂按约 62 g／双，参考 Basecamp Gear 标注的同系列 Hike Light Cushion Crew M 码一双重量，细条纹实物待称。",
     "source": "https://www.quarkshoes.com/products/smartwool-performance-hike-light-cushion-01616-003",
     "credit": "https://www.quarkshoes.com/cdn/shop/products/Smartwool-Apparel-Performance-Hike-Light-Cushion-Micro-Stripe-Crew-Charcoal-59010.jpg?v=1697144833&width=2000",
     "img": "图片/原图/gear-032.jpg",
@@ -2724,10 +3127,10 @@ window.inventory = [
   {
     "id": "gear-smartwool-hike-light-cushion-crew-olive",
     "cat": "衣物与鞋袜",
-    "name": "Smartwool Hike Light Cushion Striped Mid Crew · 深鼠尾草绿",
-    "weight": "",
+    "name": "Smartwool Hike Striped Mid Crew 袜",
+    "weight": "58",
     "qty": "1 双",
-    "note": "依据本人订单截图：SW001609G51，Dark Sage 深鼠尾草绿，M 码（EU 38–41），订单标「3级厚度／Hike LC」，即本人所称墨绿色。Light Cushion 轻缓冲，55% 美丽诺羊毛、12% 尼龙、30% 再生尼龙、3% 弹性纤维；条纹中筒款，与 Charcoal 细条纹款分开维护。",
+    "note": "Smartwool Hike Light Cushion Striped Mid Crew · 深鼠尾草绿。\n\n依据本人订单截图：SW001609G51，Dark Sage 深鼠尾草绿，M 码（EU 38–41），订单标「3级厚度／Hike LC」，即本人所称墨绿色。Light Cushion 轻缓冲，55% 美丽诺羊毛、12% 尼龙、30% 再生尼龙、3% 弹性纤维；条纹中筒款，与 Charcoal 细条纹款分开维护。商家特点：全掌轻缓冲，可搭配低帮徒步鞋。Indestructawool 加强易磨区域，4 Degree Elite Fit 提供贴合支撑，分区网布透气，Virtually Seamless 平织袜头减少接缝凸起，舒适袜口有助于减少滑落。\n\n行程计重暂按约 58 g／双，参考 Ultralight Outdoor Gear 标注的同系列 Hike Light Cushion Mid Crew M 码一双重量，深鼠尾草绿条纹实物待称。",
     "source": "https://takeitoutside.ca/products/mens-hike-light-cushion-striped-mid-crew-socks",
     "credit": "https://cdn.shopify.com/s/files/1/0910/5172/1073/files/SW001609G51-HERO.png?width=2000",
     "img": "图片/原图/gear-smartwool-hike-light-cushion-crew-olive.jpg",
@@ -2744,12 +3147,34 @@ window.inventory = [
     "productType": "袜子"
   },
   {
+    "id": "gear-smartwool-mountaineer-sw013300",
+    "name": "Smartwool Mountaineer 登山袜",
+    "cat": "衣物与鞋袜",
+    "productType": "袜子",
+    "qty": "1 双",
+    "weight": "158",
+    "note": "Smartwool Mountaineer Classic Edition 厚缓冲登山袜 · 炭灰色 · M。\n\nSW013300，Charcoal 炭灰色，M 码对应 EU 38–41。74% 美丽诺羊毛、25% 尼龙、1% 弹性纤维。官网特点：Maximum Cushion 全袜加厚缓冲，是品牌最厚、最暖的缓冲等级，适合长距离徒步和重装行走。弹性足弓带帮助袜身贴合，Virtually Seamless 平织袜头减少接缝凸起。零售资料给出的同款参考重量为 158 g，实重待称。",
+    "source": "https://www.smartwool.com/en-us/products/mountaineer-classic-edition-crew-socks-sw013300?variant=63206695600497",
+    "img": "图片/原图/gear-smartwool-mountaineer-sw013300.jpg",
+    "thumb": "图片/缩略图/gear-smartwool-mountaineer-sw013300.jpg",
+    "caption": "炭灰色款的正面、侧面和红灰织纹袜底",
+    "credit": "https://cdn.etrias.nl/media/cache/product_zoom/1/7/1714301smartwoolsw013300003101new-no-bg.png",
+    "gallery": [
+      {
+        "img": "图片/原图/gear-smartwool-mountaineer-sw013300-worn.jpg",
+        "thumb": "图片/缩略图/gear-smartwool-mountaineer-sw013300-worn.jpg",
+        "caption": "上脚展示中筒高度与脚跟包覆",
+        "credit": "https://www.smartwool.com/cdn/shop/files/SW013300003-ALT1.jpg?v=1774264519&width=1600"
+      }
+    ]
+  },
+  {
     "id": "gear-033",
     "cat": "衣物与鞋袜",
-    "name": "Smartwool Everyday Diamond Jim Crew · 月光灰",
-    "weight": "",
+    "name": "Smartwool Diamond Jim 袜",
+    "weight": "70",
     "qty": "1 双",
-    "note": "依据本人订单截图：SW0SW819E47，Lunar Gray 月光灰，M 码（EU 38–41），订单标「3级厚度」。Everyday Diamond Jim 中筒袜，Light Cushion 轻缓冲而非全缓冲；58% 美丽诺羊毛、40% 尼龙、2% 弹性纤维。灰色菱形花纹配金色线条，备用袜。",
+    "note": "Smartwool Everyday Diamond Jim Crew · 月光灰。\n\n依据本人订单截图：SW0SW819E47，Lunar Gray 月光灰，M 码（EU 38–41），订单标「3级厚度」。Everyday Diamond Jim 中筒袜，Light Cushion 轻缓冲而非全缓冲；58% 美丽诺羊毛、40% 尼龙、2% 弹性纤维。灰色菱形花纹配金色线条，备用袜。同款商家介绍了足弓与脚踝支撑、局部透气网布，以及袜底和胫前的羊毛缓冲。商家将缓冲标为中等，与现有轻缓冲记录有出入，实际厚度待核。\n\n行程计重暂按约 70 g／双。未找到 Diamond Jim 同款净重，按 Smartwool 同尺码 Crew 轻缓冲约 62 g／双、全缓冲约 76 g／双粗估，实物待称。",
     "source": "https://www.outdoorequipped.com/products/smartwool-mens-diamond-jim-crew-sock",
     "credit": "https://cdn.shopify.com/s/files/1/0910/5172/1073/files/SW0SW819E47-HERO.png?width=2000",
     "img": "图片/原图/gear-033.jpg",
@@ -2773,10 +3198,10 @@ window.inventory = [
   {
     "id": "gear-035",
     "cat": "衣物与鞋袜",
-    "name": "mont-bell Sock-On Sandals · BK 黑色 · L",
+    "name": "mont-bell Sock-On 凉鞋",
     "weight": "260",
     "qty": "1 双",
-    "note": "货号 1129715，BK 黑色，L 号（淘宝商品页标 EU 42–43）。260 g 为熊野清单一双的记录。厂标 M 码单只 122 g，L 码重量待核。可穿袜使用。",
+    "note": "mont-bell Sock-On Sandals · BK 黑色 · L。\n\n货号 1129715，BK 黑色，L 号（淘宝商品页标 EU 42–43）。260 g 为熊野清单一双的记录。厂标 M 码单只 122 g，L 码重量待核。可穿袜使用。",
     "source": "https://item.taobao.com/item.htm?id=785922851307&sku_properties=1627207%3A837398312",
     "credit": "https://webshop.montbell.jp/common/images/product/prod_k/k_1129715_bk.jpg",
     "img": "图片/原图/gear-035.jpg",
@@ -2828,10 +3253,10 @@ window.inventory = [
   {
     "id": "gear-61711016-2a96-43d7-97dc-ec3dd93176d8",
     "cat": "衣物与鞋袜",
-    "name": "Oakley Twenty20 墨镜 · 哑光黑框／红橙色反光镜片",
+    "name": "Oakley Twenty20 墨镜",
     "weight": "",
     "qty": "1 副",
-    "note": "本人确认哑光黑镜框，镜片从外侧看呈红橙色反光。现图仅供辨认镜框外形；图中为灰片。镜片官方色名、是否偏光、镜腿货号及重量待核。",
+    "note": "Oakley Twenty20 墨镜 · 哑光黑框／红橙色反光镜片。\n\n本人确认哑光黑镜框，镜片从外侧看呈红橙色反光。现图仅供辨认镜框外形；图中为灰片。镜片官方色名、是否偏光、镜腿货号及重量待核。",
     "source": "https://www.oakley.com/_ui/downloads/legal/Oakley_Sun-and-Eyeglasses_PatentOverview_8-06-2014.pdf",
     "credit": "https://img.alicdn.com/imgextra/i3/2215758114215/O1CN01RcSaP01h0WYAA6R6o_!!2215758114215.jpg",
     "img": "图片/原图/gear-61711016-2a96-43d7-97dc-ec3dd93176d8.jpg",
@@ -2922,10 +3347,10 @@ window.inventory = [
   {
     "id": "gear-036",
     "cat": "照明与配件",
-    "name": "Goal Zero Lighthouse Micro Flash 32005 · 黑色＋橙色灯罩",
+    "name": "Goal Zero Lighthouse Micro Flash",
     "weight": "68",
     "qty": "4 套",
-    "note": "每套含黑色 32005 灯体和定制 GZ 橙色灯罩，共 4 灯、4 罩。重量字段为单个灯体 68 g；单罩及含罩整套重量待称。USB 充电，手电模式 120 lm，IPX6。熊野清单曾记两灯合计 180 g，称重范围待核。",
+    "note": "Goal Zero Lighthouse Micro Flash 32005 · 黑色＋橙色灯罩。\n\n每套含黑色 32005 灯体和定制 GZ 橙色灯罩，共 4 灯、4 罩。重量字段为单个灯体 68 g；单罩及含罩整套重量待称。USB 充电，手电模式 120 lm，IPX6。熊野清单曾记两灯合计 180 g，称重范围待核。",
     "source": "https://item.taobao.com/item.htm?id=855186629538&skuId=5659545253591",
     "credit": "https://img.alicdn.com/imgextra/i1/2208999480382/O1CN01ZZ5MTd1Eh0JBkraCi_!!2208999480382.jpg",
     "img": "图片/原图/gear-036.jpg",
@@ -2950,10 +3375,10 @@ window.inventory = [
   {
     "id": "gear-a886b59c-84f9-4c48-8bb5-7d2432e230a9",
     "cat": "照明与配件",
-    "name": "5050 迷你手电筒／露营小灯 · 琥珀色外壳",
+    "name": "5050 迷你露营灯",
     "weight": "18.6",
     "qty": "1 盏",
-    "note": "规格为「5050-琥珀色」。商家规格图标重 18.6 g（商品参数栏取整为 19 g），总长 64.5 mm，材质为铝合金和 PC。USB-C 充电，商家标注使用时间 8 小时，未注明对应亮度档位。",
+    "note": "5050 迷你手电筒／露营小灯 · 琥珀色外壳。\n\n规格为「5050-琥珀色」。商家规格图标重 18.6 g（商品参数栏取整为 19 g），总长 64.5 mm，材质为铝合金和 PC。USB-C 充电，商家标注使用时间 8 小时，未注明对应亮度档位。",
     "source": "https://item.taobao.com/item.htm?id=892012765109",
     "credit": "https://img.alicdn.com/imgextra/i1/2890840123/O1CN01SG9kpq1CmNkg2Q8dH_!!2890840123.jpg",
     "img": "图片/原图/gear-a886b59c-84f9-4c48-8bb5-7d2432e230a9.jpg",
@@ -3025,7 +3450,33 @@ window.inventory = [
     "credit": "https://www.snowpeak.co.jp/img/item/1000x750/ES-090.jpg",
     "img": "图片/原图/gear-snowpeak-spot-hozuki.jpg",
     "thumb": "图片/缩略图/gear-snowpeak-spot-hozuki.jpg",
-    "productType": "营灯"
+    "productType": "营灯",
+    "gallery": [
+      {
+        "img": "图片/原图/gear-snowpeak-spot-hozuki-wall.png",
+        "thumb": "图片/缩略图/gear-snowpeak-spot-hozuki-wall.jpg",
+        "caption": "悬挂后向墙面投射暖色聚光",
+        "credit": "https://assets.st-note.com/production/uploads/images/31399207/picture_pc_2d8292bce789a705d3b91ddb7ea38fa3.png"
+      },
+      {
+        "img": "图片/原图/gear-snowpeak-spot-hozuki-table.png",
+        "thumb": "图片/缩略图/gear-snowpeak-spot-hozuki-table.jpg",
+        "caption": "灯体立放在桌面，展示定向摆放方式",
+        "credit": "https://assets.st-note.com/production/uploads/images/31398823/picture_pc_8c03677dd4c6e829327965b4756c4a17.png"
+      },
+      {
+        "img": "图片/原图/gear-snowpeak-spot-hozuki-aim.png",
+        "thumb": "图片/缩略图/gear-snowpeak-spot-hozuki-aim.jpg",
+        "caption": "店员手持演示灯头转向与点亮效果",
+        "credit": "https://assets.st-note.com/production/uploads/images/31399265/picture_pc_4742bfd965ab06ee948aaf30c6885fae.png"
+      },
+      {
+        "img": "图片/原图/gear-snowpeak-spot-hozuki-downlight.jpg",
+        "thumb": "图片/缩略图/gear-snowpeak-spot-hozuki-downlight.jpg",
+        "caption": "悬挂后斜向下照明，展示近距离光斑",
+        "credit": "https://yasupon88.com/wp-content/uploads/2021/01/ES-090_switch9_515Wx515H.jpg"
+      }
+    ]
   },
   {
     "id": "gear-037",
@@ -3045,8 +3496,8 @@ window.inventory = [
     "cat": "照明与配件",
     "name": "SHUWORKS 灯架",
     "weight": "85",
-    "qty": "1 个",
-    "note": "营地挂灯支架。配图为 SHU WORKS UL Lantern Stand；85 g 含收纳袋，商品页标称 70 g。",
+    "qty": "1 套",
+    "note": "SHU WORKS UL Lantern Stand。卡片 85 g 为原记录的灯架加收纳袋重量。灯架本体标称 70 g，含伸缩杆、挂钩和地插组件，各部件单独重量待称。收纳袋按差值估算约 15 g。另有原厂标准版桌面夹 1 个，标称 27.5 g，夹持板厚 1–18 mm。行程按实际携带的地插或桌面夹配置计重。",
     "source": "https://sokit.jp/shuworks/shu-ulls.html",
     "credit": "https://sokit.jp/shuworks/shu-ulls.html",
     "img": "图片/原图/gear-039.jpg",
@@ -3070,16 +3521,62 @@ window.inventory = [
         "credit": "https://sokit.jp/shuworks/img/shu-ulls__1.jpg",
         "caption": "灯架悬挂营灯",
         "thumb": "图片/缩略图/gear-039-view-9519a997cd.jpg"
+      },
+      {
+        "img": "图片/原图/gear-039-clip.jpg",
+        "thumb": "图片/缩略图/gear-039-clip.jpg",
+        "caption": "原厂标准版桌面夹单品",
+        "credit": "https://sokit.jp/shuworks/img/shu-tc-s.jpg"
+      },
+      {
+        "img": "图片/原图/gear-039-clip-mounted.jpg",
+        "thumb": "图片/缩略图/gear-039-clip-mounted.jpg",
+        "caption": "标准版桌面夹固定在木桌边，灯杆插入夹座",
+        "credit": "https://sokit.jp/shuworks/img/shu-tc-s__4.jpg"
+      },
+      {
+        "img": "图片/原图/gear-039-table-camp.jpg",
+        "thumb": "图片/缩略图/gear-039-table-camp.jpg",
+        "caption": "灯架夹在营地桌边的整套安装示例",
+        "credit": "https://i0.wp.com/ryucamp.com/wp-content/uploads/2023/05/IMG_7920.jpg"
+      },
+      {
+        "img": "图片/原图/gear-039-tent-side.jpg",
+        "thumb": "图片/缩略图/gear-039-tent-side.jpg",
+        "caption": "帐篷旁立起灯架，照明位置靠近营椅",
+        "credit": "https://sokit.jp/shuworks/img/shu-ulls__13.jpg"
+      },
+      {
+        "img": "图片/原图/gear-039-night.jpg",
+        "thumb": "图片/缩略图/gear-039-night.jpg",
+        "caption": "夜间照亮帐内桌椅区域",
+        "credit": "https://i0.wp.com/ryucamp.com/wp-content/uploads/2023/05/IMG_6710.jpg"
+      }
+    ],
+    "parts": [
+      {
+        "name": "灯架本体 · 含挂钩、伸缩杆和地插组件",
+        "weight": "70",
+        "source": "https://sokit.jp/shuworks/shu-ulls.html"
+      },
+      {
+        "name": "收纳袋 · 差值估算",
+        "weight": "15"
+      },
+      {
+        "name": "原厂桌面夹 · 标准版",
+        "weight": "27.5",
+        "source": "https://shop.arata-design.jp/en/products/lampshade-%E3%82%B3%E3%83%94%E3%83%BC"
       }
     ]
   },
   {
     "id": "gear-43a938df-3433-42f8-bae8-a1cfa474f8db",
     "cat": "照明与配件",
-    "name": "GZ 旋转底座 · 基础版 · Goal Zero 营灯配件",
+    "name": "GZ 营灯旋转底座",
     "weight": "",
     "qty": "1 个",
-    "note": "基础版，适配 Goal Zero Lighthouse Micro Flash。底部为 1/4 英寸螺纹孔，可接三脚架或灯杆。灯头方向可调约 160°，可将手电光束对准桌面或搭帐作业区。底座与灯具分开计重，底座重量待称。",
+    "note": "GZ 旋转底座 · 基础版 · Goal Zero 营灯配件。\n\n基础版，适配 Goal Zero Lighthouse Micro Flash。底部为 1/4 英寸螺纹孔，可接三脚架或灯杆。灯头方向可调约 160°，可将手电光束对准桌面或搭帐作业区。底座与灯具分开计重，底座重量待称。",
     "source": "https://item.taobao.com/item.htm?id=969974311676&skuId=6086982987682",
     "credit": "https://img.alicdn.com/imgextra/i1/69165677/O1CN01jQgURf1ro7ZgjfdVp_!!69165677.jpg",
     "img": "图片/原图/gear-43a938df-3433-42f8-bae8-a1cfa474f8db.jpg",
@@ -3110,10 +3607,10 @@ window.inventory = [
   {
     "id": "gear-shuworks-aluminum-lampshade",
     "cat": "照明与配件",
-    "name": "SHUWORKS Aluminum Lampshade · 铝合金版",
+    "name": "SHUWORKS 铝合金灯罩",
     "weight": "36",
     "qty": "1 个",
-    "note": "Goal Zero Lighthouse Micro 系列专用灯罩，A5052 铝合金，银色拉丝表面。36 g 为灯罩本体厂标重量；另附 16 g 氯丁橡胶收纳套，合计 52 g。商品不含灯具与灯架。",
+    "note": "SHUWORKS Aluminum Lampshade · 铝合金版。\n\nGoal Zero Lighthouse Micro 系列专用灯罩，A5052 铝合金，银色拉丝表面。36 g 为灯罩本体厂标重量；另附 16 g 氯丁橡胶收纳套，合计 52 g。商品不含灯具与灯架。",
     "caption": "铝合金灯罩正面与 SHUWORKS 标志",
     "source": "https://www.sokit.jp/shuworks/shu-als.html",
     "credit": "https://www.sokit.jp/shuworks/img/shu-als.jpg",
@@ -3156,49 +3653,80 @@ window.inventory = [
   {
     "id": "gear-040",
     "cat": "照明与配件",
-    "name": "ROOT.CO 小号伸缩拉绳挂钩 · 棕色",
-    "weight": "20",
-    "qty": "1 个",
-    "note": "按圆形 GRAVITY MAG REEL LITE 登记，单个参考重量约 20 g。绳长约 65 cm，建议悬挂物 ≤150 g。",
+    "name": "ROOT.CO 伸缩拉绳挂钩",
+    "weight": "20–41",
+    "qty": "3 个（小号 2 个、大号 1 个）",
+    "note": "小号 GRAVITY MAG REEL LITE：棕色、墨绿色各 1 个，单个约 20 g，拉绳约 65 cm，建议悬挂物不超过 150 g。\n\n大号 GRAVITY MAG REEL 360（GMR3-KH）：哑光墨绿色 1 个，约 41 g，拉绳约 85 cm，建议悬挂物不超过 300 g。\n\n三只合计约 81 g。卡片为三只挂钩的白底合成图。",
     "source": "https://item.rakuten.co.jp/rootco/gmrl/",
     "credit": "https://root-co.net/gravity/item/mag-reel-lite/",
     "img": "图片/原图/gear-040.jpg",
-    "thumb": "图片/缩略图/gear-040.jpg",
-    "productType": "伸缩挂钩"
-  },
-  {
-    "id": "gear-041",
-    "cat": "照明与配件",
-    "name": "ROOT.CO 小号伸缩拉绳挂钩 · 墨绿色",
-    "weight": "20",
-    "qty": "1 个",
-    "note": "按圆形 GRAVITY MAG REEL LITE 登记，单个参考重量约 20 g。绳长约 65 cm，建议悬挂物 ≤150 g。",
-    "source": "https://item.rakuten.co.jp/rootco/gmrl/",
-    "credit": "https://root-co.net/gravity/item/mag-reel-lite/",
-    "img": "图片/原图/gear-041.jpg",
-    "thumb": "图片/缩略图/gear-041.jpg",
-    "productType": "伸缩挂钩"
-  },
-  {
-    "id": "gear-1d25ef29-6aff-4ab9-8b91-b36909e76855",
-    "cat": "照明与配件",
-    "name": "ROOT.CO 大号伸缩拉绳挂钩 · 墨绿色",
-    "weight": "41",
-    "qty": "1 个",
-    "note": "按大号登记为 GRAVITY MAG REEL 360（GMR3-KH），官方配色 Khaki 哑光。绳长约 85 cm，建议悬挂物 ≤300 g。",
-    "source": "https://root-co.net/gravity/item/mag-reel-360/",
-    "credit": "https://www.rootco-shop.jp/c/item/accessory/carabiners/gmr3",
-    "img": "图片/原图/gear-1d25ef29-6aff-4ab9-8b91-b36909e76855.jpg",
-    "thumb": "图片/缩略图/gear-1d25ef29-6aff-4ab9-8b91-b36909e76855.jpg",
-    "productType": "伸缩挂钩"
+    "thumb": "图片/缩略图/gear-040-card.jpg",
+    "productType": "伸缩挂钩",
+    "caption": "小号 MAG REEL LITE · 棕色",
+    "thumbSource": "图片/原图/gear-040-card.png",
+    "gallery": [
+      {
+        "img": "图片/原图/gear-041.jpg",
+        "thumb": "图片/缩略图/gear-041.jpg",
+        "credit": "https://root-co.net/gravity/item/mag-reel-lite/",
+        "caption": "小号 MAG REEL LITE · 墨绿色"
+      },
+      {
+        "img": "图片/原图/gear-1d25ef29-6aff-4ab9-8b91-b36909e76855.jpg",
+        "thumb": "图片/缩略图/gear-1d25ef29-6aff-4ab9-8b91-b36909e76855.jpg",
+        "credit": "https://www.rootco-shop.jp/c/item/accessory/carabiners/gmr3",
+        "caption": "大号 MAG REEL 360 · 哑光墨绿色"
+      },
+      {
+        "img": "图片/原图/gear-040-lite.jpg",
+        "thumb": "图片/缩略图/gear-040-lite.jpg",
+        "caption": "小号 LITE 使用实拍 · 固定在背包织带上",
+        "credit": "https://www.beams.co.jp/item/bprbeams/wallet/33020236689/"
+      },
+      {
+        "img": "图片/原图/gear-040-large.jpg",
+        "thumb": "图片/缩略图/gear-040-large.jpg",
+        "caption": "大号 360 使用实拍 · 背包肩带悬挂手机（其他配色示例）",
+        "credit": "https://item.rakuten.co.jp/rootco/gmr3/"
+      },
+      {
+        "img": "图片/原图/gear-040-carry.jpg",
+        "thumb": "图片/缩略图/gear-040-carry.jpg",
+        "caption": "大号 360 户外使用 · 拉出伸缩绳取用手机（其他配色示例）",
+        "credit": "https://item.rakuten.co.jp/lumberyard/10000020/"
+      }
+    ],
+    "collectionVariants": [
+      {
+        "id": "lite-brown",
+        "label": "小号 · 棕色",
+        "stock": 1,
+        "weight": 20,
+        "photo": "图片/原图/gear-040.jpg"
+      },
+      {
+        "id": "lite-green",
+        "label": "小号 · 墨绿色",
+        "stock": 1,
+        "weight": 20,
+        "photo": "图片/原图/gear-041.jpg"
+      },
+      {
+        "id": "360-green",
+        "label": "大号 · 墨绿色",
+        "stock": 1,
+        "weight": 41,
+        "photo": "图片/原图/gear-1d25ef29-6aff-4ab9-8b91-b36909e76855.jpg"
+      }
+    ]
   },
   {
     "id": "gear-042",
     "cat": "数码与导航",
-    "name": "Ricoh GR III Diary Edition · 日记版",
+    "name": "Ricoh GR III 日记版",
     "weight": "290",
     "qty": "1 套",
-    "note": "本人持有 Diary Edition 限量版，金属暖灰机身、深棕色握柄与自然银色镜头环。专属负片影像控制、关机画面及拍摄数量／固件信息显示；其中部分功能也可通过标准版固件更新获得。24.2 MP APS-C 传感器，等效 28 mm F2.8 定焦，三轴防抖，DB-110 电池，工作温度 0–40 °C。官网机身含一块电池与 SD 卡重 257 g，裸机 227 g；原清单 290 g 按两块电池套装保留，尚未实测，配件实重待核。特别限定套装另有 GC-13 帆布收纳袋与 GS-4(AG) 真皮指带，本机实际配件待核。",
+    "note": "Ricoh GR III Diary Edition · 日记版。\n\n本人持有 Diary Edition 限量版，金属暖灰机身、深棕色握柄与自然银色镜头环。专属负片影像控制、关机画面及拍摄数量／固件信息显示；其中部分功能也可通过标准版固件更新获得。24.2 MP APS-C 传感器，等效 28 mm F2.8 定焦，三轴防抖，DB-110 电池，工作温度 0–40 °C。官网机身含一块电池与 SD 卡重 257 g，裸机 227 g；原清单 290 g 按两块电池套装保留，尚未实测，配件实重待核。特别限定套装另有 GC-13 帆布收纳袋与 GS-4(AG) 真皮指带，本机实际配件待核。",
     "caption": "Diary Edition 暖灰机身、深棕握柄与银色镜头环",
     "source": "https://www.ricoh-imaging.co.jp/english/products/gr-3/special/diary/",
     "credit": "https://ricohimagingstore.com/Contents/ProductImages/0/S0001247_LL.jpg",
@@ -3235,10 +3763,10 @@ window.inventory = [
   {
     "id": "gear-41d5fe87-70de-4854-93c9-6f20fe61e82b",
     "cat": "数码与导航",
-    "name": "徕卡 Leica M11 · 常规黑色",
+    "name": "徕卡 M11 · 黑色",
     "qty": "1 台",
     "weight": "530",
-    "note": "含电池机身约 530 g，未装镜头。全画幅数码旁轴，Leica M 卡口。 原厂 BP-SCL7 电池：1800 mAh（7.4 V）。机身工作温度 0–40 °C，电池充电温度 10–35 °C。",
+    "note": "徕卡 Leica M11 · 常规黑色。\n\n含电池机身约 530 g，未装镜头。全画幅数码旁轴，Leica M 卡口。 原厂 BP-SCL7 电池：1800 mAh（7.4 V）。机身工作温度 0–40 °C，电池充电温度 10–35 °C。",
     "source": "https://leica-camera.com/en-int/photography/cameras/m/m11-black/technical-specification",
     "credit": "https://leica-store-heidelberg.de/cdn/shop/products/Leica_M11_black_front.jpg",
     "img": "图片/原图/gear-41d5fe87-70de-4854-93c9-6f20fe61e82b.jpg",
@@ -3268,27 +3796,28 @@ window.inventory = [
   {
     "id": "gear-6b52cc71-d4b7-4104-92c7-2f7a84826508",
     "cat": "数码与导航",
-    "name": "徕卡 Summilux-M 35mm f/1.4 ASPH. FLE I · 11663 · 黑色（2010–2022）",
+    "name": "徕卡 Summilux-M 35mm f/1.4",
     "qty": "1 支",
     "weight": "320",
-    "note": "按上一代 FLE I（11663）登记。约 320 g，最近对焦 0.7 m，E46 滤镜。",
+    "note": "完整型号为徕卡 Summilux-M 35mm f/1.4 ASPH. FLE I，货号 11663，黑色，2010–2022 年版本。\n镜头约 320 g，最近对焦距离 0.7 m，滤镜口径 E46。\n\n光学特点\n这代采用 5 组 9 片设计，含非球面镜片。FLE 浮动镜组会随对焦独立移动，改善近距离成像，并减轻上一代收光圈时的焦点偏移。35 mm 视角能同时交代主体和环境，f/1.4 在营地暮色和室内弱光下也能保留较快的快门速度。\n\n实拍评价\n摄影师 Ming Thein 的实拍评测认为，全开时合焦面清晰，前后景由清晰过渡到虚化的速度很快，适合突出环境人像中的主体。Leica Rumors 的同款样张可见 f/1.4 暗角明显，收到 f/2.8 后大幅减轻。Diglloyd 的测试也指出，全开时边缘焦外可能偏杂，焦外高反差处可见紫绿边。手动对焦在 f/1.4 时更考验精度，0.7 m 的最近对焦距离也限制了小物件特写。",
     "source": "https://leica-camera.com/sites/default/files/pm-55342-180405_M-Sets_Download-PDF_us_rz_low.pdf",
     "credit": "https://www.leitz-auction.com/media/4d/1b/a7/1705151770/33127_2.jpg",
     "img": "图片/原图/gear-6b52cc71-d4b7-4104-92c7-2f7a84826508.jpg",
-    "thumb": "图片/缩略图/gear-6b52cc71-d4b7-4104-92c7-2f7a84826508.jpg",
-    "productType": "镜头"
+    "thumb": "图片/缩略图/gear-6b52cc71-d4b7-4104-92c7-2f7a84826508-card.jpg",
+    "productType": "镜头",
+    "thumbSource": "图片/原图/gear-6b52cc71-d4b7-4104-92c7-2f7a84826508-card.png"
   },
   {
     "id": "gear-82627279-5b51-479d-abe4-f72371cf3055",
     "cat": "数码与导航",
-    "name": "徕卡 Summilux 50mm f/1.4 V2 E43 · 11114 · 银铬（1961–1968）",
+    "name": "徕卡 Summilux 50mm f/1.4",
     "qty": "1 支",
     "weight": "301",
-    "note": "按已确认的银铬镜身外观及代际描述登记为第二代早期款。参考重约 301 g，最近对焦 1 m。年代为此版本生产期，实物年份须按序列号核对。",
+    "note": "按银铬外观及代际描述登记为 Summilux-M 50mm f/1.4 V2 早期 E43 款，货号 11114。1961–1968 年为该版本的生产期，实物年份须按序列号核对。镜头参考重约 301 g，最近对焦距离 1 m，滤镜口径 43 mm。\n\n光学特点\n光学结构为 5 组 7 片，均为球面镜片。第二代沿用首代的镜片数与分组，但重新计算光学结构，改善大光圈下的成像。50 mm 视角适合拍人物与营地细节，f/1.4 有利于弱光拍摄和分离背景。\n\n实拍评价\nKeith Wee 的实拍显示，准确合焦时，f/1.4 的画面中央已有良好的细节，焦外过渡柔和。Ken Rockwell 的评测显示，全开时离开中央的区域较软，收至 f/4–f/8 时较弱区域的清晰度明显改善。手动对焦行程较长，便于细调。1 m 的最近对焦距离会限制小物件特写。",
     "source": "https://www.kenrockwell.com/leica/50mm-f14.htm",
     "credit": "https://www.leitz-auction.com/en/Summilux-1.4-50mm-11114-chrome/A02626",
     "img": "图片/原图/gear-82627279-5b51-479d-abe4-f72371cf3055.webp",
-    "thumb": "图片/缩略图/gear-82627279-5b51-479d-abe4-f72371cf3055.jpg",
+    "thumb": "图片/缩略图/gear-82627279-5b51-479d-abe4-f72371cf3055-card.jpg",
     "productType": "镜头",
     "gallery": [
       {
@@ -3303,15 +3832,16 @@ window.inventory = [
         "caption": "后组镜片与卡口",
         "thumb": "图片/缩略图/gear-82627279-5b51-479d-abe4-f72371cf3055-view-8f79129931.jpg"
       }
-    ]
+    ],
+    "thumbSource": "图片/原图/gear-82627279-5b51-479d-abe4-f72371cf3055-card.png"
   },
   {
     "id": "gear-f66fdcb1-6585-4692-86e2-5937e60433e4",
     "cat": "数码与导航",
-    "name": "JOBY GripTight ONE GP Magnetic Impulse 磁吸三脚架 · JB01494",
+    "name": "JOBY GripTight 磁吸三脚架",
     "qty": "1 个",
     "weight": "96",
-    "note": "产品标重 96 g，收拢尺寸 16.5 × 5.2 × 3.4 cm。柔性关节脚可缠绕，磁吸脚端可固定在铁磁表面。手机夹适配宽 56–91 mm，采用 1/4″-20 接口。",
+    "note": "JOBY GripTight ONE GP Magnetic Impulse 磁吸三脚架 · JB01494。\n\n产品标重 96 g，收拢尺寸 16.5 × 5.2 × 3.4 cm。柔性关节脚可缠绕，磁吸脚端可固定在铁磁表面。手机夹适配宽 56–91 mm，采用 1/4″-20 接口。",
     "source": "https://store.shopping.yahoo.co.jp/etrend-y/1171502.html",
     "credit": "https://www.camforpro.com/joby-griptight-one-gpmagnetic-impulse-stativ-kit/",
     "img": "图片/原图/gear-f66fdcb1-6585-4692-86e2-5937e60433e4.jpg",
@@ -3334,10 +3864,10 @@ window.inventory = [
   {
     "id": "gear-043",
     "cat": "数码与导航",
-    "name": "NITECORE NB Air + 黄色 NLink10 充电线",
+    "name": "NITECORE NB Air 充电套装",
     "weight": "99",
     "qty": "1 套",
-    "note": "厂标合计约 99 g：主机 89 ± 5 g，黄色 NLink10 短线 10 g。带接头保护盖时线重 11 g，整套约 100 g。5,000 mAh（19.4 Wh），USB-C 最高 18 W，主机 IPX7。",
+    "note": "NITECORE NB Air + 黄色 NLink10 充电线。\n\n厂标合计约 99 g：主机 89 ± 5 g，黄色 NLink10 短线 10 g。带接头保护盖时线重 11 g，整套约 100 g。5,000 mAh（19.4 Wh），USB-C 最高 18 W，主机 IPX7。",
     "source": "https://www.nitecore.com/product/nbair",
     "credit": "https://www.nitecore.com/product/nlink10",
     "img": "图片/原图/gear-043.jpg",
@@ -3439,10 +3969,10 @@ window.inventory = [
   {
     "id": "gear-6b443b1f-6f6c-4f93-928e-6a0e479fc84c",
     "cat": "行程用品",
-    "name": "红狐狸 Silky PocketBoy Outback 折叠手锯 · 170 mm · 750-17",
+    "name": "Silky PocketBoy Outback 折叠锯",
     "qty": "1 把",
     "weight": "248",
-    "note": "170 mm 直锯刃，中齿（每 30 mm 有 10 齿），黑色镍锡涂层，棕色复合材料手柄。随附硬质收纳盒；厂商标重 248 g，官网未注明是否含盒。",
+    "note": "红狐狸 Silky PocketBoy Outback 折叠手锯 · 170 mm · 750-17。\n\n170 mm 直锯刃，中齿（每 30 mm 有 10 齿），黑色镍锡涂层，棕色复合材料手柄。随附硬质收纳盒；厂商标重 248 g，官网未注明是否含盒。",
     "source": "https://silkyoutback.com/pocketboy-170mm/",
     "credit": "https://silkyoutback.com/pocketboy-170mm/",
     "img": "图片/原图/gear-6b443b1f-6f6c-4f93-928e-6a0e479fc84c.jpg",
@@ -3466,12 +3996,12 @@ window.inventory = [
   },
   {
     "id": "gear-tiartisan-ta6701-gs",
-    "name": "钛工匠 Tiartisan 纯钛取土铲 · 小号 TA6701-GS",
+    "name": "Tiartisan 钛取土铲 · 小号",
     "cat": "行程用品",
     "productType": "取土铲",
     "qty": "1 把",
     "weight": "25",
-    "note": "商家标称净重约 25 g。长 175 mm、宽 66 mm、厚 0.6 mm。配挂扣和收纳袋，含配件携行重量待称。",
+    "note": "钛工匠 Tiartisan 纯钛取土铲 · 小号 TA6701-GS。\n\n商家标称净重约 25 g。长 175 mm、宽 66 mm、厚 0.6 mm。配挂扣和收纳袋，含配件携行重量待称。",
     "source": "https://detail.tmall.com/item.htm?id=662520448284",
     "credit": "https://img.alicdn.com/imgextra/i1/2212743030978/O1CN01z5hW711J5y6xIBt6y_!!2212743030978.jpg",
     "img": "图片/原图/gear-tiartisan-ta6701-gs.jpg",
@@ -3528,55 +4058,81 @@ window.inventory = [
   },
   {
     "id": "gear-8b1ad6a5-81a4-44d1-b51a-551d6a7081d2",
-    "name": "Ziploc 密保诺 · 零食袋",
+    "name": "Ziploc 密保诺密封袋",
     "cat": "行程用品",
     "qty": "按只取用",
-    "weight": "2",
-    "note": "组合装密封袋；同系列参考尺寸 16.5 × 14.9 cm。按行程选择只数，单只空袋参考重约 2 g，依据日版相近尺寸实测，个人这批尚未称量。配图为按尺寸匹配的美版官方包装，盒面数量仅供识别。",
+    "weight": "2–10",
+    "note": "三种规格按单只空袋计重，数量按行程取用。零食袋约 16.5 × 14.9 cm、2 g；密实中号约 17.7 × 18.8 cm、5 g；密实大号约 26.8 × 27.3 cm、10 g。重量为日版相近尺寸参考值，实物待称。包装与卡片合成图用于识别规格，库存数量未注明。",
     "source": "https://ul-compass.com/ziploc-comparison/",
     "credit": "https://ziploc.com/en-us/products/bags/sandwich-snack/sandwich-bag",
     "img": "图片/原图/gear-8b1ad6a5-81a4-44d1-b51a-551d6a7081d2.webp",
-    "thumb": "图片/缩略图/gear-8b1ad6a5-81a4-44d1-b51a-551d6a7081d2.jpg",
-    "productType": "收纳袋"
-  },
-  {
-    "id": "gear-664ccb51-8e24-496a-828c-6e8b0fa566ec",
-    "name": "Ziploc 密保诺 · 密实中号袋",
-    "cat": "行程用品",
-    "qty": "按只取用",
-    "weight": "5",
-    "note": "组合装密封袋；同系列参考尺寸 17.7 × 18.8 cm。按行程选择只数，单只空袋参考重约 5 g，依据日版相近尺寸实测，个人这批尚未称量。配图为按尺寸匹配的美版官方包装，盒面数量仅供识别。",
-    "source": "https://ul-compass.com/ziploc-comparison/",
-    "credit": "https://ziploc.com/en-us/products/bags/storage/medium",
-    "img": "图片/原图/gear-664ccb51-8e24-496a-828c-6e8b0fa566ec.webp",
-    "thumb": "图片/缩略图/gear-664ccb51-8e24-496a-828c-6e8b0fa566ec.jpg",
-    "productType": "收纳袋"
-  },
-  {
-    "id": "gear-11b69c8c-3b85-4070-99b0-a62a8356ef75",
-    "name": "Ziploc 密保诺 · 密实大号袋",
-    "cat": "行程用品",
-    "qty": "按只取用",
-    "weight": "10",
-    "note": "组合装密封袋；同系列参考尺寸 26.8 × 27.3 cm。按行程选择只数，单只空袋参考重约 10 g，依据日版相近尺寸实测，个人这批尚未称量。配图为按尺寸匹配的美版官方包装，盒面数量仅供识别。",
-    "source": "https://ul-compass.com/ziploc-comparison/",
-    "credit": "https://ziploc.com/en-us/products/bags/storage/large",
-    "img": "图片/原图/gear-11b69c8c-3b85-4070-99b0-a62a8356ef75.webp",
-    "thumb": "图片/缩略图/gear-11b69c8c-3b85-4070-99b0-a62a8356ef75.jpg",
-    "productType": "收纳袋"
+    "thumb": "图片/缩略图/gear-8b1ad6a5-81a4-44d1-b51a-551d6a7081d2-card.jpg",
+    "productType": "收纳袋",
+    "thumbSource": "图片/原图/gear-8b1ad6a5-81a4-44d1-b51a-551d6a7081d2-card.png",
+    "caption": "零食袋 · 商品参考图",
+    "collectionVariants": [
+      {
+        "id": "sandwich",
+        "label": "零食袋",
+        "stock": null,
+        "weight": 2,
+        "photo": "图片/原图/gear-8b1ad6a5-81a4-44d1-b51a-551d6a7081d2.webp"
+      },
+      {
+        "id": "medium",
+        "label": "密实中号袋",
+        "stock": null,
+        "weight": 5,
+        "photo": "图片/原图/gear-664ccb51-8e24-496a-828c-6e8b0fa566ec.webp",
+        "legacyId": "gear-664ccb51-8e24-496a-828c-6e8b0fa566ec"
+      },
+      {
+        "id": "large",
+        "label": "密实大号袋",
+        "stock": null,
+        "weight": 10,
+        "photo": "图片/原图/gear-11b69c8c-3b85-4070-99b0-a62a8356ef75.webp",
+        "legacyId": "gear-11b69c8c-3b85-4070-99b0-a62a8356ef75"
+      }
+    ],
+    "gallery": [
+      {
+        "img": "图片/原图/gear-664ccb51-8e24-496a-828c-6e8b0fa566ec.webp",
+        "thumb": "图片/缩略图/gear-664ccb51-8e24-496a-828c-6e8b0fa566ec.jpg",
+        "credit": "https://ziploc.com/en-us/products/bags/storage/medium",
+        "caption": "密实中号袋 · 商品参考图"
+      },
+      {
+        "img": "图片/原图/gear-11b69c8c-3b85-4070-99b0-a62a8356ef75.webp",
+        "thumb": "图片/缩略图/gear-11b69c8c-3b85-4070-99b0-a62a8356ef75.jpg",
+        "credit": "https://ziploc.com/en-us/products/bags/storage/large",
+        "caption": "密实大号袋 · 商品参考图"
+      }
+    ]
   },
   {
     "id": "gear-kraft-paper-trash-bag",
-    "name": "牛皮纸袋 · 休闲露营垃圾袋",
+    "name": "16# 淋膜防油牛皮纸袋",
     "qty": "1 个",
     "cat": "行程用品",
     "weight": "",
-    "note": "休闲露营时携带，作为垃圾袋使用。尺寸、承重与实重待补。",
-    "source": "",
-    "credit": "",
-    "img": "",
-    "thumb": "",
-    "productType": "垃圾袋"
+    "note": "不吹牛食品包装店，订单规格为 16# 淋膜防油款，25 个装。露营时作垃圾袋，按单个计。订单所列 85 克为纸材规格，单袋尺寸和实重待核。",
+    "source": "https://item.taobao.com/item.htm?id=528868648386",
+    "credit": "https://img.alicdn.com/imgextra/i4/66918302/O1CN01khd7fy2BCMo8d5OZi_!!66918302.jpg",
+    "img": "图片/原图/gear-kraft-paper-trash-bag.webp",
+    "thumb": "图片/缩略图/gear-kraft-paper-trash-bag.jpg",
+    "productType": "垃圾袋",
+    "caption": "纸袋撑开后的外观，现售同类款参考",
+    "gallery": [
+      {
+        "img": "图片/原图/gear-kraft-paper-trash-bag-fold.webp",
+        "thumb": "图片/缩略图/gear-kraft-paper-trash-bag-fold.jpg",
+        "caption": "纸袋折边与展开示意，现售同类款参考",
+        "credit": "https://img.alicdn.com/imgextra/i4/66918302/O1CN01RIcdIH2BCMoBzyAab_!!66918302.jpg"
+      }
+    ],
+    "thumbSource": "图片/原图/gear-kraft-paper-trash-bag-card.jpg",
+    "thumbCredit": "https://askoservering.no/vare/6274450"
   },
   {
     "id": "gear-054",
@@ -3656,10 +4212,10 @@ window.inventory = [
     "id": "gear-ora2-peach-toothpaste-40g",
     "cat": "医疗与杂项",
     "productType": "护理与放松",
-    "name": "Ora² 皓乐齿旅行牙膏 · 鲜桃薄荷 · 40 g",
+    "name": "Ora² 旅行牙膏",
     "weight": "",
     "qty": "2 支",
-    "note": "按天猫链接显示的鲜桃两支装登记，每支净含量 40 g。含管实重待称。",
+    "note": "Ora² 皓乐齿旅行牙膏 · 鲜桃薄荷 · 40 g。\n\n按天猫链接显示的鲜桃两支装登记，每支净含量 40 g。含管实重待称。",
     "source": "https://detail.tmall.com/item.htm?id=606092283821&skuId=4810951797909",
     "img": "图片/原图/gear-ora2-peach-toothpaste-40g.webp",
     "thumb": "图片/缩略图/gear-ora2-peach-toothpaste-40g.jpg",
@@ -3718,10 +4274,10 @@ window.inventory = [
   {
     "id": "gear-quansheng-uv-k1",
     "cat": "数码与导航",
-    "name": "泉盛 UV-K1 · 5 W 迷你小金刚对讲机",
+    "name": "泉盛 UV-K1 对讲机",
     "weight": "190",
     "qty": "未注明",
-    "note": "便携式手持对讲机，标称最大发射功率 5 W，支持 USB-C 充电。实物已确认是 1400 mAh 短电池版，行程按 UV-K1 规格表参考重量 190 g 计。实际携带重量待连同天线及配件称量。配图为黑色机型示例。",
+    "note": "泉盛 UV-K1 · 5 W 迷你小金刚对讲机。\n\n便携式手持对讲机，标称最大发射功率 5 W，支持 USB-C 充电。实物已确认是 1400 mAh 短电池版，行程按 UV-K1 规格表参考重量 190 g 计。实际携带重量待连同天线及配件称量。配图为黑色机型示例。续航待实测。暂未查到 1400 mAh 短电池版有明确测试条件的标称时长。",
     "source": "https://manuals.plus/ae/1005010279562400",
     "credit": "https://imgaz1.staticbg.com/thumb/large/oaupload/banggood/images/66/11/8498936e-c0f2-4a6d-bce8-7c6f67aa66bb.jpg.webp",
     "img": "图片/原图/gear-quansheng-uv-k1.jpg",
@@ -3736,7 +4292,7 @@ window.inventory = [
     "name": "八重洲 FT5DR 手台",
     "qty": "1 套",
     "weight": "282",
-    "note": "144/430 MHz 双频，支持 C4FM 数字和 FM 模拟，最大发射功率 5 W。配手咪和钻石 771 天线，天线暂按 SRH771 登记。厂标 282 g 含原厂电池和原配天线，整套携带重量待称。",
+    "note": "144/430 MHz 双频，支持 C4FM 数字和 FM 模拟，最大发射功率 5 W。厂标约 282 g，已含 SBR-14LI 电池和原厂短天线。原厂 SBR-14LI 2200 mAh 电池，5 W 续航约 9.3 小时。八重洲测试循环为发射 6 秒、接收 6 秒、待机 48 秒。\n\n可选配件：SSM-17A 手咪约 100 g（WiMo 与 Pihernz 零售规格）；钻石 SRH771 长天线约 38 g（Diamond 目录规格）。手咪和长天线的实物型号与重量待核。\n\nCollection 可分别选入主机、手咪和长天线。三件都带约 420 g。若以长天线替换原厂短天线且不携带短天线，实际组合重量应扣除原厂短天线重量，换装后整机待称。",
     "source": "https://yaesu.com.cn/chanpinzhongxin/110.html",
     "img": "图片/原图/gear-yaesu-ft5dr.jpg",
     "thumb": "图片/缩略图/gear-yaesu-ft5dr.jpg",
@@ -3761,35 +4317,73 @@ window.inventory = [
         "caption": "八重洲原厂 SSM-17A 手咪参考图，含卷线与直角插头",
         "credit": "https://shop.funk24.net/thumbnail/6d/69/22/1696063419/yaesu-ssm-17a-mikrofon_1920x1920.jpg?ts=1696063420"
       }
+    ],
+    "collectionVariants": [
+      {
+        "id": "radio",
+        "label": "主机 · 含原厂电池和短天线",
+        "stock": 1,
+        "weight": 282,
+        "weightNote": "约 282 g",
+        "photo": "图片/原图/gear-yaesu-ft5dr.jpg"
+      },
+      {
+        "id": "ssm-17a",
+        "label": "附属配件 · SSM-17A 手咪",
+        "stock": 1,
+        "weight": 100,
+        "weightNote": "约 100 g",
+        "photo": "图片/原图/gear-yaesu-ft5dr-ssm17a.jpg"
+      },
+      {
+        "id": "srh771",
+        "label": "附属配件 · SRH771 长天线",
+        "stock": 1,
+        "weight": 38,
+        "weightNote": "约 38 g",
+        "photo": "图片/原图/gear-yaesu-ft5dr-srh771.jpg"
+      }
     ]
   },
   {
     "id": "gear-psnake-dcf-pod-16-m",
     "cat": "行程用品",
-    "name": "psnake DCF 豆荚包 · 1/6 矮内衬 · 灰黑 M",
+    "name": "psnake DCF 豆荚包",
     "weight": "",
-    "qty": "1 个",
-    "note": "购自淘宝 psnake 的店。灰黑色 M 号，商家标注适配小型户外背包，可用于背包内分装。空袋实重待称。",
+    "qty": "2 个（1/6、1/4 各 1）",
+    "note": "购自淘宝 psnake 的店。两款均为灰黑色 M 号，商家标注适配小型户外背包，可用于背包内分装。1/6 与 1/4 矮内衬各 1 个，两款空袋实重待称。卡片图由两款商品照合成。",
     "source": "https://item.taobao.com/item.htm?id=655494213726",
     "credit": "https://img.alicdn.com/imgextra/i4/49059322/O1CN01xVArpq2IjX9l0SAe3_!!49059322.jpg",
     "img": "图片/原图/gear-psnake-dcf-pod-16-m.webp",
-    "thumb": "图片/缩略图/gear-psnake-dcf-pod-16-m.jpg",
+    "thumb": "图片/缩略图/gear-psnake-dcf-pod-16-m-card.jpg",
     "productType": "收纳袋",
-    "caption": "商家灰黑色产品图"
-  },
-  {
-    "id": "gear-psnake-dcf-pod-14-m",
-    "cat": "行程用品",
-    "name": "psnake DCF 豆荚包 · 1/4 矮内衬 · 灰黑 M",
-    "weight": "",
-    "qty": "1 个",
-    "note": "购自淘宝 psnake 的店。灰黑色 M 号，商家标注适配小型户外背包，可用于背包内分装。空袋实重待称。",
-    "source": "https://item.taobao.com/item.htm?id=531126447818",
-    "credit": "https://img.alicdn.com/imgextra/i4/49059322/O1CN01W42HvT2IjX9kvtP53_!!49059322.jpg",
-    "img": "图片/原图/gear-psnake-dcf-pod-14-m.webp",
-    "thumb": "图片/缩略图/gear-psnake-dcf-pod-14-m.jpg",
-    "productType": "收纳袋",
-    "caption": "商家灰黑色产品图"
+    "caption": "1/6 矮内衬 · 灰黑 M · 商品参考图",
+    "thumbSource": "图片/原图/gear-psnake-dcf-pod-16-m-card.png",
+    "collectionVariants": [
+      {
+        "id": "one-sixth",
+        "label": "1/6 矮内衬 · 灰黑 M",
+        "stock": 1,
+        "weight": null,
+        "photo": "图片/原图/gear-psnake-dcf-pod-16-m.webp"
+      },
+      {
+        "id": "one-quarter",
+        "label": "1/4 矮内衬 · 灰黑 M",
+        "stock": 1,
+        "weight": null,
+        "photo": "图片/原图/gear-psnake-dcf-pod-14-m.webp",
+        "legacyId": "gear-psnake-dcf-pod-14-m"
+      }
+    ],
+    "gallery": [
+      {
+        "img": "图片/原图/gear-psnake-dcf-pod-14-m.webp",
+        "thumb": "图片/缩略图/gear-psnake-dcf-pod-14-m.jpg",
+        "credit": "https://img.alicdn.com/imgextra/i4/49059322/O1CN01W42HvT2IjX9kvtP53_!!49059322.jpg",
+        "caption": "1/4 矮内衬 · 灰黑 M · 商品参考图"
+      }
+    ]
   },
   {
     "id": "gear-lhoka-701",
@@ -3808,10 +4402,10 @@ window.inventory = [
   {
     "id": "gear-dod-wt3-863-bg",
     "cat": "炊事与饮水",
-    "name": "DOD Jiminy Tank 便携饮水箱 · 10 L · 米色",
+    "name": "DOD Jiminy Tank 饮水箱 · 10 L",
     "weight": "850",
     "qty": "1 个",
-    "note": "型号 WT3-863-BG。额定容量约 10 L，尺寸约 13 × 31 × 34 cm（宽 × 深 × 高）。厂标空箱总重约 850 g，含盖、水龙头和密封垫。窄身聚乙烯箱体，带拨杆式水龙头，供存放饮用水。",
+    "note": "DOD Jiminy Tank 便携饮水箱 · 10 L · 米色。\n\n型号 WT3-863-BG。额定容量约 10 L，尺寸约 13 × 31 × 34 cm（宽 × 深 × 高）。厂标空箱总重约 850 g，含盖、水龙头和密封垫。窄身聚乙烯箱体，带拨杆式水龙头，供存放饮用水。\n\n打包时建议一并携带 CICADAHOOD No.906 冈山帆布折叠马扎，在营地作为水箱底座，抬高水龙头方便接水。",
     "source": "https://www.dod.camp/product/wt3_863_bg/",
     "credit": "https://www.dod.camp/file/2021/08/wt3_863_bg_product_img_01-min.png",
     "img": "图片/原图/gear-dod-wt3-863-bg-white.png",
@@ -3870,10 +4464,10 @@ window.inventory = [
   {
     "id": "gear-agt-drawstring-pouch",
     "cat": "行程用品",
-    "name": "AGT 超轻多用束口收纳袋 · 军绿／橘红",
+    "name": "AGT 超轻束口袋",
     "weight": "41",
     "qty": "2 个（军绿、橘红各 1）",
-    "note": "购自淘宝「山也知道」。同款军绿和橘红各 1 个，可用于分装纸巾、杂物或收纳水壶。单个空袋按 41 g 计。",
+    "note": "AGT 超轻多用束口收纳袋 · 军绿／橘红。\n\n购自淘宝「山也知道」。同款军绿和橘红各 1 个，可用于分装纸巾、杂物或收纳水壶。单个空袋按 41 g 计。",
     "source": "https://item.taobao.com/item.htm?id=647494556367",
     "productType": "收纳袋",
     "img": "图片/原图/gear-agt-drawstring-pouch.webp",
@@ -3887,15 +4481,31 @@ window.inventory = [
         "caption": "超轻多用束口袋 · 橘红款",
         "credit": "https://img.alicdn.com/imgextra/i4/1753926162/O1CN01iwxGtN1vOFaC4kUGx_!!1753926162.jpg"
       }
+    ],
+    "collectionVariants": [
+      {
+        "id": "green",
+        "label": "军绿",
+        "stock": 1,
+        "weight": 41,
+        "photo": "图片/原图/gear-agt-drawstring-pouch.webp"
+      },
+      {
+        "id": "orange",
+        "label": "橘红",
+        "stock": 1,
+        "weight": 41,
+        "photo": "图片/原图/gear-agt-drawstring-pouch-02.webp"
+      }
     ]
   },
   {
     "id": "gear-naturehike-nh20pj001",
     "cat": "照明与配件",
-    "name": "Naturehike 挪客轻鸿折叠灯杆套装 · 含地钉",
+    "name": "Naturehike 轻鸿灯杆套装",
     "weight": "345",
     "qty": "1 套",
-    "note": "货号 NH20PJ001。套装含银沙灰铝合金折叠灯杆 1 根及灯杆地钉 1 枚。商家标注灯杆展开尺寸 980 × 12 mm、收纳尺寸 312 × 12 mm，重约 220 g（不含收纳袋）。地钉尺寸 Ø1.8 × 27.5 cm，重约 125 g。灯杆与地钉合计约 345 g，收纳袋另计。",
+    "note": "Naturehike 挪客轻鸿折叠灯杆套装 · 含地钉。\n\n货号 NH20PJ001。套装含银沙灰铝合金折叠灯杆 1 根及灯杆地钉 1 枚。商家标注灯杆展开尺寸 980 × 12 mm、收纳尺寸 312 × 12 mm，重约 220 g（不含收纳袋）。地钉尺寸 Ø1.8 × 27.5 cm，重约 125 g。灯杆与地钉合计约 345 g，收纳袋另计。",
     "source": "https://detail.tmall.com/item.htm?id=619062858175&skuId=4459586889408",
     "productType": "照明配件",
     "gallery": [
@@ -3914,10 +4524,10 @@ window.inventory = [
   {
     "id": "gear-gogogo-folding-foam-pad",
     "cat": "睡眠",
-    "name": "Gogogo 折叠蛋槽泡沫睡垫 · 卡其色",
+    "name": "Gogogo 蛋槽睡垫",
     "weight": "",
     "qty": "1 张",
-    "note": "购自淘宝 Gogogo 户外，所购规格为卡其色。折叠式蛋槽泡沫防潮垫，展开尺寸、实重和 R 值待核。",
+    "note": "Gogogo 折叠蛋槽泡沫睡垫 · 卡其色。\n\n购自淘宝 Gogogo 户外，所购规格为卡其色。折叠式蛋槽泡沫防潮垫，展开尺寸、实重和 R 值待核。",
     "source": "https://item.taobao.com/item.htm?id=619044706462&skuId=4371598633466",
     "credit": "https://img.alicdn.com/imgextra/i4/2200539541802/O1CN01Wf4IMS1PBMJR3u7U5_!!2200539541802.jpg",
     "img": "图片/原图/gear-gogogo-folding-foam-pad.webp",
@@ -3948,10 +4558,10 @@ window.inventory = [
   {
     "id": "gear-baladeo-higonokami-bamboo",
     "cat": "行程用品",
-    "name": "Baladéo Higonokami 竹柄折叠口袋刀",
+    "name": "Baladéo Higonokami 竹柄折刀",
     "weight": "68",
     "qty": "1 把",
-    "note": "按与描述匹配的 Baladéo Higonokami（ECO000404）登记。品牌目录标重 68 g，折叠尺寸 11 × 3 × 1.5 cm，竹柄、钛涂层 420 不锈钢刀刃，附灰色 RPET 收纳套。实物型号及携带重量待核。",
+    "note": "Baladéo Higonokami 竹柄折叠口袋刀。\n\n按与描述匹配的 Baladéo Higonokami（ECO000404）登记。品牌目录标重 68 g，折叠尺寸 11 × 3 × 1.5 cm，竹柄、钛涂层 420 不锈钢刀刃，附灰色 RPET 收纳套。实物型号及携带重量待核。",
     "source": "https://www.proline.jetzt/files/uploads/produkte/pdf_kataloge/baladeo24.pdf#page=50",
     "credit": "https://www.xtreme.ge/en/shop/pocket-knife-higonokami-bamboo-380",
     "img": "图片/原图/gear-baladeo-higonokami-bamboo.webp",
@@ -3990,10 +4600,10 @@ window.inventory = [
   {
     "id": "gear-snowpeak-cs-370",
     "cat": "炊事与饮水",
-    "name": "Snow Peak BBQ Pitts 细嘴烧烤夹 · CS-370",
+    "name": "Snow Peak Pitts 烧烤夹",
     "weight": "70",
     "qty": "1 把",
-    "note": "日本官网规格全长 270 mm，重 70 g。黑氧化处理不锈钢，细尖便于夹取和翻动肉片、蔬菜。平放时夹尖离开桌面。",
+    "note": "Snow Peak BBQ Pitts 细嘴烧烤夹 · CS-370。\n\n日本官网规格全长 270 mm，重 70 g。黑氧化处理不锈钢，细尖便于夹取和翻动肉片、蔬菜。平放时夹尖离开桌面。",
     "source": "https://ec.snowpeak.co.jp/item/SNP0115A0054",
     "credit": "https://img.snowpeak.co.jp/img/item/SNP01/SNP0115A0054/SNP0115A0054_x_a099.jpg",
     "img": "图片/原图/gear-snowpeak-cs-370.jpg",
@@ -4018,24 +4628,33 @@ window.inventory = [
   {
     "id": "gear-thous-winds-tw2092-b",
     "cat": "照明与配件",
-    "name": "Thous Winds 千风多功能三脚桌面灯架 · TW2092-B",
+    "name": "Thous Winds 桌面灯架",
     "weight": "189",
     "qty": "1 套",
-    "note": "购自淘宝千风户外店。铝合金与不锈钢，标配六根杆和一根挂钩杆，可组装成桌面三脚架，也可用夹具固定在桌边。品牌标重 189 g，收纳约 19.7 × 3.75 cm，展开约 15 × 9.7 × 37.5 cm。 淘宝商品编号 658747601639。",
+    "note": "Thous Winds 千风多功能三脚桌面灯架 · TW2092-B。\n\n购自淘宝千风户外店。铝合金与不锈钢，标配六根杆和一根挂钩杆，可组装成桌面三脚架，也可用夹具固定在桌边。品牌标重 189 g，收纳约 19.7 × 3.75 cm，展开约 15 × 9.7 × 37.5 cm。 淘宝商品编号 658747601639。",
     "source": "https://www.thouswinds.com/products/thous-winds-embed-1-4-tripod-screw-goal-zero-stand-with-magnet-desktop-lantern-stand-for-exclusive-use-of-goal-zero",
     "credit": "https://img.alicdn.com/imgextra/i4/650769028/O1CN01S2QjXB2GYsYojDZJj_!!650769028.jpg",
     "img": "图片/原图/gear-thous-winds-tw2092-b.webp",
-    "thumb": "图片/缩略图/gear-thous-winds-tw2092-b.jpg",
+    "thumb": "图片/缩略图/gear-thous-winds-tw2092-b-tripod.jpg",
     "productType": "照明配件",
-    "caption": "商家商品图 · TW2092-B 多功能三脚桌面灯架"
+    "caption": "商家商品图 · TW2092-B 多功能三脚桌面灯架",
+    "thumbSource": "图片/原图/gear-thous-winds-tw2092-b-tripod.jpg",
+    "gallery": [
+      {
+        "img": "图片/原图/gear-thous-winds-tw2092-b-tripod.jpg",
+        "thumb": "图片/缩略图/gear-thous-winds-tw2092-b-tripod.jpg",
+        "caption": "三脚灯架展开，白底单品照",
+        "credit": "https://swag-gear-online.com/cdn/shop/products/TW2092-B_03_1400x.jpg?v=1759216635"
+      }
+    ]
   },
   {
     "id": "gear-curaprox-cs5460-travel",
     "cat": "行程用品",
-    "name": "Curaprox CS 5460 便携软毛牙刷 · 旅行款",
+    "name": "Curaprox CS 5460 旅行牙刷",
     "weight": "",
     "qty": "1 支",
-    "note": "购自天猫 CURAPROX 旗舰店。CS 5460 旅行牙刷为两段式，刷头与手柄可拆开收纳。官方配套收纳盒约 9.5 × 6 cm。配图为旅行套装的红色示例，实物配色和单支重量待核。",
+    "note": "Curaprox CS 5460 便携软毛牙刷 · 旅行款。\n\n购自天猫 CURAPROX 旗舰店。CS 5460 旅行牙刷为两段式，刷头与手柄可拆开收纳。官方配套收纳盒约 9.5 × 6 cm。配图为旅行套装的红色示例，实物配色和单支重量待核。",
     "source": "https://detail.tmall.com/item.htm?id=627831076110",
     "credit": "https://curaprox.com/toothbrushes/manual-toothbrushes/travel-set-red-p329",
     "img": "图片/原图/gear-curaprox-cs5460-travel.webp",
@@ -4046,10 +4665,10 @@ window.inventory = [
   {
     "id": "gear-marsace-ut-26",
     "cat": "数码与导航",
-    "name": "马小路 MARSACE UT-26 轻量反折碳纤维三脚架套装",
+    "name": "马小路 UT-26 三脚架套装",
     "weight": "1140",
     "qty": "1 套",
-    "note": "六节旋锁碳纤维脚管，标配 CB-30 球形云台。反折收纳长 29.7 cm，中轴收起时高 121 cm，升起中轴最高 145 cm。脚架与原配云台参考重约 1.14 kg，收纳包另计。\n\n可与 asimocrafts × 38explore a38grate 迷彩版（大 A 桌）搭配，作为桌面的三脚支撑。",
+    "note": "马小路 MARSACE UT-26 轻量反折碳纤维三脚架套装。\n\n六节旋锁碳纤维脚管，标配 CB-30 球形云台。反折收纳长 29.7 cm，中轴收起时高 121 cm，升起中轴最高 145 cm。脚架与原配云台参考重约 1.14 kg，收纳包另计。\n\n可与 asimocrafts × 38explore a38grate 迷彩版（大 A 桌）搭配，作为桌面的三脚支撑。",
     "source": "https://detail.youzan.com/show/goods?alias=36crhx48djmknh2&from_source=gbox_seo",
     "productType": "摄影配件",
     "gallery": [

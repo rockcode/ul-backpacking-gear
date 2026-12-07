@@ -1,4 +1,5 @@
 from collections import Counter
+from hashlib import sha256
 from html import escape
 from pathlib import Path
 import json
@@ -17,6 +18,8 @@ NOTES_DIR = SITE_DIR / "理念"
 WISHLIST_DIR = SITE_DIR / "想入"
 GAPS_FILE = ROOT / "装备缺口数据.json"
 GAPS_DIR = SITE_DIR / "装备缺口"
+TRIPS_DIR = SITE_DIR / "行程"
+COLLECTION_DIR = SITE_DIR / "collection"
 GENERATED_MARK = "data-generated-gear-site"
 
 
@@ -31,7 +34,9 @@ def safe_url(value):
 
 def weight_label(item):
     value = str(item.get("weight", "")).strip()
-    return f"{value} g" if value else "重量待补"
+    if not value:
+        return "重量待补"
+    return value if re.search(r"\d\s*(?:kg|g)\b", value) else f"{value} g"
 
 
 def weight_value(item):
@@ -50,6 +55,11 @@ def write_atomic(path, content):
     temporary.replace(path)
 
 
+def versioned_asset(filename, prefix=""):
+    version = sha256((TEMPLATE_DIR / filename).read_bytes()).hexdigest()[:10]
+    return f"{prefix}资源/{filename}?v={version}"
+
+
 def category_link(category, home_prefix=""):
     if not category:
         return f"{home_prefix}index.html#catalog"
@@ -62,25 +72,90 @@ def header(data, categories, home_prefix, old_prefix, notes_prefix, wishlist_pre
         f'<a href="{text(category_link(category, home_prefix))}" data-category-link="{text(category)}">{text(label)}</a>'
         for category, label in links
     )
-    channels = f'<a class="channel-link" href="{notes_prefix}index.html">理念</a><a class="channel-link" href="{wishlist_prefix}index.html">想入清单</a><a class="channel-link" href="{home_prefix}装备缺口/index.html">装备缺口清单</a>'
+    equipment = f'<details class="nav-group"><summary>装备库</summary><div class="nav-submenu">{navigation}<a href="{home_prefix}collection/index.html">Collection</a></div></details>'
+    planning = f"""<details class="nav-group"><summary>装备筹备</summary><div class="nav-submenu">
+    <a href="{wishlist_prefix}index.html">想入清单</a><a href="{home_prefix}装备缺口/index.html">装备缺口清单</a></div></details>"""
+    channels = f'{equipment}{planning}<a href="{home_prefix}行程/index.html">行程装备计划</a><a href="{notes_prefix}index.html">理念</a>'
     return f"""<div class="site-top"><div class="announcement">UL BACKPACKING · PERSONAL GEAR ARCHIVE</div>
 <header class="site-header">
   <a class="brand" href="{home_prefix}index.html" aria-label="GEAR System home"><strong>GEAR System</strong></a>
-  <nav class="category-nav" aria-label="装备分类">{channels}{navigation}</nav>
-  <div class="header-actions"><a href="{home_prefix}index.html#search" data-search-toggle>Search</a><a href="{old_prefix}山行装备库.html">维护旧版 ↗</a></div>
-  <details class="menu-toggle" id="site-menu"><summary aria-label="网站菜单" aria-controls="mobile-menu" aria-expanded="false"><span class="menu-open-label">Menu</span><span class="menu-close-label">Close</span></summary><div class="mobile-menu" id="mobile-menu"><div class="mobile-menu-inner"><nav class="mobile-category-nav" aria-label="移动端装备分类">{channels}{navigation}</nav><div class="mobile-menu-actions"><a href="{home_prefix}index.html#search" data-search-toggle>Search / 搜索装备</a><a href="{old_prefix}山行装备库.html">维护旧版 ↗</a></div></div></div></details>
+  <nav class="category-nav" aria-label="主导航">{channels}</nav>
+  <div class="header-actions"><a href="{home_prefix}index.html#search" data-search-toggle>搜索</a></div>
+  <details class="menu-toggle" id="site-menu"><summary aria-label="网站菜单" aria-controls="mobile-menu" aria-expanded="false"><span class="menu-open-label">Menu</span><span class="menu-close-label">Close</span></summary><div class="mobile-menu" id="mobile-menu"><div class="mobile-menu-inner"><nav class="mobile-category-nav" aria-label="移动端主导航">{channels}</nav><div class="mobile-menu-actions"><a href="{home_prefix}index.html#search" data-search-toggle>Search / 搜索装备</a><a href="{old_prefix}山行装备库.html">维护旧版 ↗</a></div></div></div></details>
 </header></div><script src="{home_prefix}资源/菜单.js" defer></script>"""
 
 
 def footer(data, home_prefix, old_prefix, notes_prefix, wishlist_prefix):
     return f"""<footer class="site-footer">
   <p>山行装备库<br>{len(data)} 件个人徒步与露营装备</p>
-  <nav aria-label="页脚导航"><a href="{home_prefix}index.html">全部装备</a><a href="{notes_prefix}index.html">理念频道</a><a href="{wishlist_prefix}index.html">想入清单</a><a href="{home_prefix}装备缺口/index.html">装备缺口清单</a><a href="{old_prefix}山行装备库.html">旧版与库存维护 ↗</a></nav>
+  <nav aria-label="页脚导航"><a href="{home_prefix}index.html">全部装备</a><a href="{home_prefix}行程/index.html">行程装备计划</a><a href="{notes_prefix}index.html">理念频道</a><a href="{wishlist_prefix}index.html">想入清单</a><a href="{home_prefix}装备缺口/index.html">装备缺口清单</a><a href="{old_prefix}山行装备库.html">旧版与库存维护 ↗</a></nav>
   <p class="footer-note">重量与参数以条目备注为准<br>照片用于识别款式，配色与年份以实物为准</p>
 </footer>"""
 
 
-def card(item, index, image_prefix, href_prefix):
+def collection_options(item):
+    if item.get("collectionVariants"):
+        return item["collectionVariants"]
+    parts = item.get("parts", [])
+    if parts and all(part.get("id") and part.get("qty") for part in parts):
+        return [
+            {**collection_options(part)[0], "id": part["id"], "label": part["name"],
+             "legacyBundle": True, "photo": part.get("photo")}
+            for part in parts
+        ]
+    quantity = re.match(r"^\s*(\d+)\s*(?:[个把只条张套支件枚顶双对根瓶块卷台副组床盏片]|$)", item.get("qty", ""))
+    raw_weight = str(item.get("weight", "")).strip()
+    match = re.fullmatch(r"(?:约\s*)?(\d+(?:\.\d+)?)\s*(kg|g)?(?:\s*（[^）]+）)?", raw_weight)
+    grams = float(match[1]) * (1000 if match[2] == "kg" else 1) if match else None
+    return [{"id": "", "label": "", "stock": int(quantity[1]) if quantity else None,
+             "weight": grams, "weightNote": raw_weight if match and match[2] else ""}]
+
+
+def collection_options_with_images(item, image_prefix=None):
+    options = collection_options(item)
+    if image_prefix is not None:
+        # A composite card image cannot serve as an individual option photo.
+        photos = {photo["img"]: photo["thumb"] for photo in item.get("gallery", [])}
+        if item.get("img"):
+            photos[item["img"]] = item["img"] if item.get("thumbSource") else item["thumb"]
+        options = [
+            {**option, "image": image_prefix + photos[option["photo"]]}
+            if option.get("photo") in photos else option
+            for option in options
+        ]
+    return options
+
+
+def collection_options_attr(item, image_prefix=None):
+    return text(json.dumps(collection_options_with_images(item, image_prefix), ensure_ascii=False, separators=(",", ":")))
+
+
+def collection_catalog(data):
+    items = [
+        {
+            "id": item["id"], "name": item["name"], "category": item["cat"],
+            "url": f'../装备/{item["id"]}.html',
+            "thumbnail": "../../" + item["thumb"] if item.get("thumb") else None,
+            "options": collection_options_with_images(item, "../../"),
+        }
+        for item in data
+    ]
+    return "window.gearCollectionCatalog = " + json.dumps(items, ensure_ascii=False, separators=(",", ":")) + ";\n"
+
+
+def collection_controls(item, image_prefix, *, detail=False):
+    name = text(item["name"])
+    style = "collection-detail-controls" if detail else "collection-card-controls"
+    label = "加入 Collection" if detail else "Collection"
+    options = '<div class="collection-detail-options" data-collection-inline aria-label="选择规格"></div>' if detail else ""
+    return f"""<div class="{style}" data-collection-id="{text(item['id'])}" data-collection-options="{collection_options_attr(item, image_prefix)}" hidden>
+  <span class="collection-check" aria-hidden="true" hidden>✓</span>
+  <button type="button" class="collection-add" aria-label="选入 Collection：{name}"><span class="collection-add-icon" aria-hidden="true">+</span><span class="collection-add-label">{label}</span></button>
+  {options}
+</div>"""
+
+
+def card(item, index, image_prefix, href_prefix, *, selectable=False, show_category=False):
     name = text(item["name"])
     href = f'{href_prefix}{item["id"]}.html'
     badge = '<span class="wish-badge">尚未拥有</span>' if item.get("owned") is False else ""
@@ -88,18 +163,46 @@ def card(item, index, image_prefix, href_prefix):
         photo = f'<span class="product-image"><img src="{text(image_prefix + item["thumb"])}" alt="{name} 产品照片" loading="lazy" decoding="async">{badge}</span>'
     else:
         photo = f'<span class="product-image"><span class="product-placeholder">PHOTO TO COME</span>{badge}</span>'
-    type_label = text(item["productType"]) + " · " if item.get("productType") else ""
+    label = item["cat"] if show_category else item.get("productType")
+    type_label = f"{text(label)} · " if label else ""
     search = " ".join(str(item.get(key, "")) for key in ("name", "cat", "productType", "note", "qty", "reason", "priority", "status"))
+    selection = ""
+    if selectable:
+        selection = collection_controls(item, image_prefix)
+        photo = f'<div class="collection-card-image"><a href="{text(href)}" aria-label="查看 {name} 详情">{photo}</a>{selection}</div>'
+        link_open = f'<a href="{text(href)}">'
+    else:
+        link_open = f'<a href="{text(href)}" aria-label="查看 {name} 详情">{photo}'
     return f"""<article class="product-card" data-product data-category="{text(item["cat"])}" data-name="{name}" data-search="{text(search)}" data-weight="{text(weight_value(item))}" data-order="{index}">
-  <a href="{text(href)}" aria-label="查看 {name} 详情">{photo}<div class="product-meta"><h3>{name}</h3><p>{type_label}{text(weight_label(item))}</p></div></a>
+  {photo if selectable else ""}{link_open}<div class="product-meta"><h3>{name}</h3><p>{type_label}{text(weight_label(item))}</p></div></a>
 </article>"""
+
+
+def collection_drawer(home_prefix):
+    return f"""<button class="collection-trigger" id="collection-trigger" type="button" aria-controls="gear-collection" aria-haspopup="dialog" hidden>Collection <span id="collection-count">0</span><span class="collection-trigger-weight" id="collection-trigger-weight">0 g</span></button>
+<dialog id="gear-collection" class="collection-drawer" aria-labelledby="collection-drawer-title">
+  <div class="collection-drawer-header"><h2 id="collection-drawer-title">Collection</h2><button type="button" id="collection-close" aria-label="关闭 Collection">×</button></div>
+  <p class="collection-summary" id="collection-summary" hidden></p>
+  <p id="collection-empty">还没有选入装备。</p>
+  <div id="collection-items"></div>
+  <div class="collection-drawer-actions">
+    <a class="collection-full-link" href="{home_prefix}collection/index.html">查看完整清单</a>
+    <a class="collection-trip-link" id="collection-trip-link" href="{home_prefix}行程/index.html?collection=1" hidden>带入行程计划</a>
+  </div>
+</dialog>
+<dialog id="collection-variant-dialog" class="collection-variant-dialog" aria-labelledby="collection-variant-title">
+  <div class="collection-drawer-header"><h2 id="collection-variant-title">选择规格</h2><button type="button" id="collection-variant-close" aria-label="取消选择规格">×</button></div>
+  <p id="collection-variant-product"></p>
+  <div id="collection-variant-options"></div>
+</dialog>
+<p id="collection-announcement" class="sr-only" role="status"></p>"""
 
 
 def index_page(data, categories, articles):
     groups = []
     for category in categories:
         entries = [(index, item) for index, item in enumerate(data) if item["cat"] == category]
-        cards = "\n".join(card(item, index, "../", "装备/") for index, item in entries)
+        cards = "\n".join(card(item, index, "../", "装备/", selectable=True) for index, item in entries)
         groups.append(f"""<section class="category-section" data-category-section data-category="{text(category)}">
   <header class="section-heading"><h2>{text(category)}</h2><span data-section-count>{len(entries):02d} ITEMS</span></header>
   <div class="product-grid" data-grid>{cards}</div>
@@ -108,7 +211,7 @@ def index_page(data, categories, articles):
         f'<option value="{text(category)}">{text(category)}</option>' for category in categories
     )
     return f"""<!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="个人轻量徒步与露营装备档案"><title>山行装备库 · Gear Archive</title><link rel="stylesheet" href="资源/样式.css"></head>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="个人轻量徒步与露营装备档案"><title>山行装备库 · Gear Archive</title><link rel="stylesheet" href="{versioned_asset('样式.css')}"></head>
 <body {GENERATED_MARK}>
 {header(data, categories, "", "../", "理念/", "想入/")}
 <main class="page">
@@ -122,13 +225,14 @@ def index_page(data, categories, articles):
   <section class="philosophy-banner"><div><p class="eyebrow">FIELD NOTES / 理念频道</p><h2>装备之外，<br>还有为什么。</h2></div><div><p>记录我的装备取舍与轻量化徒步方法，也从 Ray Jardine 的系统中重新理解重量、技能、安全与自然。</p><a class="text-button" href="理念/index.html">阅读 {len(articles)} 篇文章 →</a></div></section>
 </main>
 {footer(data, "", "../", "理念/", "想入/")}
-<script src="资源/目录.js"></script></body></html>"""
+{collection_drawer("")}
+<script src="资源/目录.js"></script><script src="{versioned_asset('装备选取.js')}"></script><script src="{versioned_asset('Collection.js')}"></script></body></html>"""
 
 
 def facts(item):
-    values = [("Weight", weight_label(item)), ("Quantity", item.get("qty") or "待补"), ("Category", item["cat"])]
+    values = [("重量", weight_label(item)), ("数量", item.get("qty") or "待补"), ("分类", item["cat"])]
     return '<dl class="product-facts">' + "".join(
-        f'<div><dt>({label})</dt><dd>{text(value)}</dd></div>' for label, value in values
+        f'<div><dt>{label}</dt><dd>{text(value)}</dd></div>' for label, value in values
     ) + "</dl>"
 
 
@@ -174,7 +278,7 @@ def product_photo(item):
     return f"""<div class="product-gallery" data-gallery>{main}{controls}{thumbnails}</div><p class="image-caption"><span>PRODUCT PHOTOS</span><span>缩略图与原图分离</span></p>"""
 
 
-def product_page(data, categories, index, item):
+def product_page(data, categories, index, item, catalog_version):
     previous = data[index - 1]
     following = data[(index + 1) % len(data)]
     related = [candidate for candidate in data if candidate["cat"] == item["cat"] and candidate["id"] != item["id"]][:4]
@@ -187,20 +291,22 @@ def product_page(data, categories, index, item):
     if item.get("img"):
         viewer = """<dialog class="photo-viewer" id="photo-viewer" aria-labelledby="viewer-name"><div class="viewer-header"><strong id="viewer-name"></strong><div class="viewer-actions"><button id="viewer-prev" type="button" hidden>← 上一张</button><button id="viewer-next" type="button" hidden>下一张 →</button><button id="viewer-close" type="button">关闭</button></div></div><img id="viewer-photo" alt=""><p class="viewer-meta" id="viewer-meta"></p></dialog><script src="../资源/详情.js"></script>"""
     return f"""<!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="{text(item['name'])} 装备参数与照片"><title>{text(item['name'])} · 山行装备库</title><link rel="stylesheet" href="../资源/样式.css"></head>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="{text(item['name'])} 装备参数与照片"><title>{text(item['name'])} · 山行装备库</title><link rel="stylesheet" href="{versioned_asset('样式.css', '../')}"></head>
 <body {GENERATED_MARK}>
 {header(data, categories, "../", "../../", "../理念/", "../想入/")}
 <main class="page">
-  <article class="product-detail">
+  <article class="product-detail" data-product data-name="{text(item['name'])}" data-category="{text(item['cat'])}">
     {facts(item)}
-    <section class="product-information"><p class="eyebrow">{text(item['cat'])} / GEAR ARCHIVE</p><h1>{text(item['name'])}</h1><div class="product-description"><p>{note}</p></div>{kit_parts(item)}{source_links(item)}</section>
+    <section class="product-information"><h1>{text(item['name'])}</h1><div class="product-description"><p>{note}</p></div>{collection_controls(item, "../../", detail=True)}{kit_parts(item)}{source_links(item)}</section>
     <div class="product-visual">{product_photo(item)}</div>
   </article>
   <nav class="product-pagination" aria-label="前后装备"><a href="{previous['id']}.html">← 上一件<span>{text(previous['name'])}</span></a><a href="{following['id']}.html">下一件 →<span>{text(following['name'])}</span></a></nav>
   {related_html}
 </main>
 {footer(data, "../", "../../", "../理念/", "../想入/")}
-{viewer}</body></html>"""
+{viewer}
+{collection_drawer("../")}
+<script src="../资源/Collection目录.js?v={catalog_version}"></script><script src="{versioned_asset('装备选取.js', '../')}"></script><script src="{versioned_asset('Collection.js', '../')}"></script></body></html>"""
 
 
 def notes_index_page(data, categories, articles):
@@ -210,7 +316,7 @@ def notes_index_page(data, categories, articles):
   <div class="note-summary"><p>{text(article['summary'])}</p><span class="text-button">阅读全文 · 约 {article['minutes']} 分钟 →</span></div>
 </a>""" for article in articles)
     return f"""<!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="我的装备理念与轻量化徒步笔记"><title>理念频道 · 山行装备库</title><link rel="stylesheet" href="../资源/样式.css"></head>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="我的装备理念与轻量化徒步笔记"><title>理念频道 · 山行装备库</title><link rel="stylesheet" href="{versioned_asset('样式.css', '../')}"></head>
 <body {GENERATED_MARK}>
 {header(data, categories, "../", "../../", "", "../想入/")}
 <main class="page notes-page">
@@ -227,7 +333,7 @@ def note_page(data, categories, articles, index, article):
     following = articles[(index + 1) % len(articles)]
     toc = "".join(f'<a href="#{anchor}">{text(title)}</a>' for anchor, title in article["headings"])
     return f"""<!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="{text(article['summary'])}"><title>{text(article['title'])} · 理念频道</title><link rel="stylesheet" href="../资源/样式.css"></head>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="{text(article['summary'])}"><title>{text(article['title'])} · 理念频道</title><link rel="stylesheet" href="{versioned_asset('样式.css', '../')}"></head>
 <body {GENERATED_MARK}>
 {header(data, categories, "../", "../../", "", "../想入/")}
 <main class="page article-page">
@@ -261,7 +367,7 @@ def wishlist_index_page(data, categories, wishlist):
         groups.append(f"""<section class="category-section" data-category-section data-category="{text(category)}"><header class="section-heading"><h2>{text(category)}</h2><span data-section-count>{len(entries):02d} ITEMS</span></header><div class="product-grid" data-grid>{cards}</div></section>""")
     options = '<option value="">全部分类</option>' + "".join(f'<option value="{text(category)}">{text(category)}</option>' for category in wish_categories)
     return f"""<!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="尚未拥有但推荐、计划后续购买的装备清单"><title>想入清单 · 山行装备库</title><link rel="stylesheet" href="../资源/样式.css"></head>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="尚未拥有但推荐、计划后续购买的装备清单"><title>想入清单 · 山行装备库</title><link rel="stylesheet" href="{versioned_asset('样式.css', '../')}"></head>
 <body {GENERATED_MARK}>
 {header(data, categories, "../", "../../", "../理念/", "")}
 <main class="page">
@@ -279,8 +385,8 @@ def wishlist_index_page(data, categories, wishlist):
 
 
 def wishlist_facts(item):
-    values = [("Status", item.get("status", "尚未拥有")), ("Priority", item.get("priority", "候选")), ("Weight", weight_label(item)), ("Category", item["cat"])]
-    return '<dl class="product-facts">' + "".join(f'<div><dt>({label})</dt><dd>{text(value)}</dd></div>' for label, value in values) + '</dl>'
+    values = [("状态", item.get("status", "尚未拥有")), ("优先级", item.get("priority", "候选")), ("重量", weight_label(item)), ("分类", item["cat"])]
+    return '<dl class="product-facts">' + "".join(f'<div><dt>{label}</dt><dd>{text(value)}</dd></div>' for label, value in values) + '</dl>'
 
 
 def wishlist_page(data, categories, wishlist, index, item):
@@ -295,13 +401,13 @@ def wishlist_page(data, categories, wishlist, index, item):
     if item.get("img"):
         viewer = """<dialog class="photo-viewer" id="photo-viewer" aria-labelledby="viewer-name"><div class="viewer-header"><strong id="viewer-name"></strong><div class="viewer-actions"><button id="viewer-prev" type="button" hidden>← 上一张</button><button id="viewer-next" type="button" hidden>下一张 →</button><button id="viewer-close" type="button">关闭</button></div></div><img id="viewer-photo" alt=""><p class="viewer-meta" id="viewer-meta"></p></dialog><script src="../资源/详情.js"></script>"""
     return f"""<!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="{text(item['name'])}：尚未拥有的推荐候选装备"><title>{text(item['name'])} · 想入清单</title><link rel="stylesheet" href="../资源/样式.css"></head>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="{text(item['name'])}：尚未拥有的推荐候选装备"><title>{text(item['name'])} · 想入清单</title><link rel="stylesheet" href="{versioned_asset('样式.css', '../')}"></head>
 <body {GENERATED_MARK}>
 {header(data, categories, "../", "../../", "../理念/", "")}
 <main class="page">
   <article class="product-detail">
     {wishlist_facts(item)}
-    <section class="product-information"><p class="eyebrow">NOT OWNED / FUTURE GEAR</p><h1>{text(item['name'])}</h1><div class="product-description"><p>{text(item.get('note'))}</p></div><section class="purchase-notes"><h2>为什么推荐</h2><p>{text(item.get('reason'))}</p><h2>购买前确认</h2><p>{text(item.get('consider'))}</p></section>{source_links(item)}</section>
+    <section class="product-information"><h1>{text(item['name'])}</h1><div class="product-description"><p>{text(item.get('note'))}</p></div><section class="purchase-notes"><h2>为什么推荐</h2><p>{text(item.get('reason'))}</p><h2>购买前确认</h2><p>{text(item.get('consider'))}</p></section>{source_links(item)}</section>
     <div class="product-visual">{product_photo(item)}</div>
   </article>
   <nav class="product-pagination" aria-label="前后候选"><a href="{previous['id']}.html">← 上一项<span>{text(previous['name'])}</span></a><a href="{following['id']}.html">下一项 →<span>{text(following['name'])}</span></a></nav>
@@ -330,7 +436,7 @@ def gaps_page(data, categories, gaps):
     items = "".join(f"<li>{text(gap.strip())}</li>" for gap in gaps)
     content = f'<ul aria-label="待补装备">{items}</ul>' if items else "<p>目前没有已记录的装备缺口。</p>"
     return f"""<!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>装备缺口清单 · 山行装备库</title><link rel="stylesheet" href="../资源/样式.css"></head>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>装备缺口清单 · 山行装备库</title><link rel="stylesheet" href="{versioned_asset('样式.css', '../')}"></head>
 <body {GENERATED_MARK}>
 {header(data, categories, "../", "../../", "../理念/", "../想入/")}
 <main class="page notes-page">
@@ -339,6 +445,82 @@ def gaps_page(data, categories, gaps):
   <div class="article-layout"><section class="article-body" aria-label="装备缺口">{content}</section></div>
 </main>
 {footer(data, "../", "../../", "../理念/", "../想入/")}
+</body></html>"""
+
+
+def collection_page(data, categories):
+    cards = "\n".join(
+        card(item, index, "../../", "../装备/", selectable=True, show_category=True)
+        for index, item in enumerate(data)
+    )
+    return f"""<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Collection · 山行装备库</title><link rel="stylesheet" href="{versioned_asset('样式.css', '../')}"></head>
+<body {GENERATED_MARK}>
+{header(data, categories, "../", "../../", "../理念/", "../想入/")}
+<main class="page collection-page" id="collection-page">
+  <header class="collection-page-header">
+    <div><h1>Collection</h1><p>已选 <span id="collection-count">0</span> 件装备</p><p class="collection-summary" id="collection-summary" hidden></p></div>
+    <div class="collection-page-actions">
+      <a id="collection-back" class="collection-full-link" href="../index.html#catalog">继续选装备</a>
+      <a class="collection-trip-link" id="collection-trip-link" href="../行程/index.html?collection=1" hidden>带入行程计划</a>
+    </div>
+  </header>
+  <p id="collection-empty">还没有选入装备。</p>
+  <section class="collection-weight-section" id="collection-weight-section" aria-labelledby="collection-weight-title" hidden><h2 id="collection-weight-title">重量分布</h2><div id="collection-weight-groups"></div></section>
+  <div id="collection-grid" hidden>{cards}</div>
+  <p id="collection-announcement" class="sr-only" role="status"></p>
+</main>
+{footer(data, "../", "../../", "../理念/", "../想入/")}
+<script src="{versioned_asset('装备选取.js', '../')}"></script><script src="{versioned_asset('Collection.js', '../')}"></script>
+</body></html>"""
+
+
+def trips_page(data, categories):
+    options = "".join(
+        f'<option value="{text(item["name"])}" data-gear-id="{text(item["id"])}" data-collection-options="{collection_options_attr(item)}"></option>'
+        for item in sorted(data, key=lambda item: item["name"].casefold())
+    )
+    return f"""<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>行程装备计划 · 山行装备库</title><link rel="stylesheet" href="{versioned_asset('样式.css', '../')}"></head>
+<body {GENERATED_MARK}>
+{header(data, categories, "../", "../../", "../理念/", "../想入/")}
+<main class="page trips-page">
+  <h1>行程装备计划</h1>
+  <p class="trip-storage-note">记录每次行程的装备与复盘。记录保存在当前浏览器，可导出 Markdown 放入装备库的「行程」文件夹。</p>
+  <div class="trip-layout">
+    <aside class="trip-sidebar" aria-label="历史行程">
+      <button type="button" id="trip-new">新建行程</button>
+      <h2>历史行程</h2>
+      <p id="trip-empty">还没有行程记录。</p>
+      <ul id="trip-list"></ul>
+    </aside>
+    <form id="trip-form">
+      <div class="trip-fields">
+        <label>行程名称<input name="title" required maxlength="120" placeholder="例如 周末林地露营"></label>
+        <label>出发日期<input type="date" name="date"></label>
+      </div>
+      <label>路线与行程条件<textarea name="conditions" rows="3" placeholder="地点、过夜数、天气、水源、补给与分工"></textarea></label>
+      <fieldset><legend>装备清单</legend>
+        <div class="trip-picker"><label>从装备库选取<input id="trip-gear" list="trip-gear-options" placeholder="输入装备名称"></label>
+        <datalist id="trip-gear-options">{options}</datalist><button id="trip-add-gear" type="button">加入清单</button></div>
+        <button class="trip-collection-import" id="trip-collection-import" type="button" hidden></button>
+        <label class="trip-list-field">本次装备<textarea name="gear" rows="6" placeholder="每行一件，可注明数量、携带人、重量或选择理由"></textarea></label>
+      </fieldset>
+      <label>医疗包 · 出发前逐项确认<textarea name="medical" rows="3" placeholder="每行一件，记录数量、有效期或包装状态"></textarea></label>
+      <label>经验与有效做法<textarea name="lessons" rows="3"></textarea></label>
+      <label>问题与下次调整<textarea name="issues" rows="3"></textarea></label>
+      <div class="trip-actions">
+        <button type="submit">保存行程</button>
+        <button type="button" id="trip-copy" disabled>复制为新行程</button>
+        <button type="button" id="trip-export" disabled>导出 Markdown</button>
+      </div>
+      <p id="trip-status" role="status"></p>
+    </form>
+  </div>
+</main>
+{footer(data, "../", "../../", "../理念/", "../想入/")}
+<script src="{versioned_asset('装备选取.js', '../')}" defer></script>
+<script src="{versioned_asset('行程.js', '../')}" defer></script>
 </body></html>"""
 
 
@@ -351,9 +533,14 @@ def generate_site(data, wishlist):
     if not isinstance(gaps, list) or any(not isinstance(gap, str) or not gap.strip() for gap in gaps):
         raise ValueError("装备缺口数据.json 必须是由非空品名组成的数组")
     write_atomic(GAPS_DIR / "index.html", gaps_page(data, categories, gaps))
+    write_atomic(TRIPS_DIR / "index.html", trips_page(data, categories))
+    write_atomic(COLLECTION_DIR / "index.html", collection_page(data, categories))
     write_atomic(SITE_DIR / "index.html", index_page(data, categories, articles))
-    for source, target in (("样式.css", "样式.css"), ("目录.js", "目录.js"), ("详情.js", "详情.js"), ("菜单.js", "菜单.js")):
-        write_atomic(ASSET_DIR / target, (TEMPLATE_DIR / source).read_text(encoding="utf-8"))
+    for name in ("样式.css", "目录.js", "详情.js", "菜单.js", "行程.js", "装备选取.js", "Collection.js"):
+        write_atomic(ASSET_DIR / name, (TEMPLATE_DIR / name).read_text(encoding="utf-8"))
+    catalog = collection_catalog(data)
+    catalog_version = sha256(catalog.encode("utf-8")).hexdigest()[:10]
+    write_atomic(ASSET_DIR / "Collection目录.js", catalog)
     PRODUCT_DIR.mkdir(parents=True, exist_ok=True)
     expected = {f'{item["id"]}.html' for item in data}
     for path in PRODUCT_DIR.glob("*.html"):
@@ -361,7 +548,7 @@ def generate_site(data, wishlist):
             path.unlink()
     counts = Counter()
     for index, item in enumerate(data):
-        write_atomic(PRODUCT_DIR / f'{item["id"]}.html', product_page(data, categories, index, item))
+        write_atomic(PRODUCT_DIR / f'{item["id"]}.html', product_page(data, categories, index, item, catalog_version))
         counts[item["cat"]] += 1
     generate_notes(data, categories, articles)
     generate_wishlist(data, categories, wishlist)

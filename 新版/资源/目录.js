@@ -111,6 +111,7 @@
     });
   }
   document.addEventListener('keydown', event => {
+    if (document.querySelector('dialog[open]')) return;
     const tag = document.activeElement?.tagName;
     if (event.key === '/' && !['INPUT', 'TEXTAREA', 'SELECT'].includes(tag)) {
       event.preventDefault();
