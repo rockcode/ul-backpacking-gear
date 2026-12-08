@@ -155,7 +155,7 @@ def collection_controls(item, image_prefix, *, detail=False):
 </div>"""
 
 
-def card(item, index, image_prefix, href_prefix, *, selectable=False, show_category=False):
+def card(item, index, image_prefix, href_prefix, *, selectable=False):
     name = text(item["name"])
     href = f'{href_prefix}{item["id"]}.html'
     badge = '<span class="wish-badge">尚未拥有</span>' if item.get("owned") is False else ""
@@ -163,8 +163,6 @@ def card(item, index, image_prefix, href_prefix, *, selectable=False, show_categ
         photo = f'<span class="product-image"><img src="{text(image_prefix + item["thumb"])}" alt="{name} 产品照片" loading="lazy" decoding="async">{badge}</span>'
     else:
         photo = f'<span class="product-image"><span class="product-placeholder">PHOTO TO COME</span>{badge}</span>'
-    label = item["cat"] if show_category else item.get("productType")
-    type_label = f"{text(label)} · " if label else ""
     search = " ".join(str(item.get(key, "")) for key in ("name", "cat", "productType", "note", "qty", "reason", "priority", "status"))
     selection = ""
     if selectable:
@@ -174,7 +172,7 @@ def card(item, index, image_prefix, href_prefix, *, selectable=False, show_categ
     else:
         link_open = f'<a href="{text(href)}" aria-label="查看 {name} 详情">{photo}'
     return f"""<article class="product-card" data-product data-category="{text(item["cat"])}" data-name="{name}" data-search="{text(search)}" data-weight="{text(weight_value(item))}" data-order="{index}">
-  {photo if selectable else ""}{link_open}<div class="product-meta"><h3>{name}</h3><p>{type_label}{text(weight_label(item))}</p></div></a>
+  {photo if selectable else ""}{link_open}<div class="product-meta"><h3>{name}</h3><p>{text(weight_label(item))}</p></div></a>
 </article>"""
 
 
@@ -450,7 +448,7 @@ def gaps_page(data, categories, gaps):
 
 def collection_page(data, categories):
     cards = "\n".join(
-        card(item, index, "../../", "../装备/", selectable=True, show_category=True)
+        card(item, index, "../../", "../装备/", selectable=True)
         for index, item in enumerate(data)
     )
     return f"""<!doctype html>
