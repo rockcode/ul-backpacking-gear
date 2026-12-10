@@ -111,12 +111,52 @@ window.inventory = [
     "name": "Gossamer Gear LT5",
     "weight": "278",
     "qty": "1 对",
-    "note": "三节碳纤维旋锁杖，收起 60 cm，最长 130 cm。重量按一对记录。",
+    "note": "超轻量三节碳纤维登山杖，EVA 泡棉握把、可调腕带、双旋锁与硬质合金杖尖。杖身带长度刻度和帐篷架设标记，可用于徒步支撑及登山杖帐篷搭建。\n\n收起长度 60 cm，最长 130 cm；上节 49.53 cm，中节 48.98 cm，下节 47.62 cm，上节／握把段直径 16.5 mm。\n\n厂标登山杖 139 g／支，本条目按一对 278 g 记录，不含杖托与橡胶杖尖套；官网附件标重分别为 7 g／只和 9 g／只，一对全部安装为 310 g。橡胶杖尖套随附。",
     "source": "https://www.gossamergear.com/products/lt5-three-piece-carbon-trekking-poles-pair",
     "credit": "https://www.gossamergear.com/products/lt5-three-piece-carbon-trekking-poles-pair",
     "img": "图片/原图/gear-004.jpg",
-    "thumb": "图片/缩略图/gear-004.jpg",
-    "productType": "登山杖"
+    "thumb": "图片/缩略图/gear-004-card.jpg",
+    "productType": "登山杖",
+    "thumbSource": "图片/原图/gear-004-card.jpg",
+    "caption": "完全展开的 LT5 登山杖（一对）",
+    "gallery": [
+      {
+        "img": "图片/原图/gear-004-collapsed.jpg",
+        "thumb": "图片/缩略图/gear-004-collapsed.jpg",
+        "caption": "完全收起状态，收纳长度 60 cm",
+        "credit": "https://cdn.shopify.com/s/files/1/1300/6549/files/TREKKING_POLES_COMPACT_d12e58cb-5933-41d3-8e82-4302f37104b0.jpg?v=1756409281"
+      },
+      {
+        "img": "图片/原图/gear-004-tent-scale.jpg",
+        "thumb": "图片/缩略图/gear-004-tent-scale.jpg",
+        "caption": "杖身长度刻度与帐篷架设标记",
+        "credit": "https://cdn.shopify.com/s/files/1/1300/6549/files/TREKKING_POLES_3_TENT_DETAIL.jpg?v=1756409281"
+      },
+      {
+        "img": "图片/原图/gear-004-sections.jpg",
+        "thumb": "图片/缩略图/gear-004-sections.jpg",
+        "caption": "三节杖身、旋锁与握把腕带结构",
+        "credit": "https://cdn.shopify.com/s/files/1/1300/6549/files/TREKKING_POLES_3_PIECE.jpg?v=1754658559"
+      },
+      {
+        "img": "图片/原图/gear-004-grip.jpg",
+        "thumb": "图片/缩略图/gear-004-grip.jpg",
+        "caption": "EVA 泡棉握把与腕带的实际握持",
+        "credit": "https://cdn.shopify.com/s/files/1/1300/6549/files/lt5-2.png?v=1754658559"
+      },
+      {
+        "img": "图片/原图/gear-004-adjustment.jpg",
+        "thumb": "图片/缩略图/gear-004-adjustment.jpg",
+        "caption": "按杖身刻度调节使用长度",
+        "credit": "https://cdn.shopify.com/s/files/1/1300/6549/files/lt5-1.png?v=1754658559"
+      },
+      {
+        "img": "图片/原图/gear-004-hiking.jpg",
+        "thumb": "图片/缩略图/gear-004-hiking.jpg",
+        "caption": "山地徒步中的双杖支撑场景",
+        "credit": "https://cdn.shopify.com/s/files/1/1300/6549/files/lt5-4.png?v=1754658559"
+      }
+    ]
   },
   {
     "id": "gear-4b9b222d-6108-4d9e-a7dc-041bce484a38",
@@ -2488,26 +2528,68 @@ window.inventory = [
     "id": "gear-snowpeak-sct-111",
     "cat": "炊事与饮水",
     "productType": "餐具",
-    "name": "Snow Peak 和武器 L 筷子 · 红色收纳袋",
-    "weight": "41",
-    "qty": "1 套",
-    "note": "型号 SCT-111。两节拆装，使用长 225 mm，收纳长约 122 mm。握柄为不锈钢，筷尖为竹，接头与端盖用黄铜和橡胶，红色收纳袋为聚丙烯。官方标称筷子约 27 g、收纳袋约 14 g，合计约 41 g。",
+    "name": "Snow Peak 和武器 筷子 · L／M LF",
+    "weight": "37–41",
+    "qty": "L、M LF 各 1 套",
+    "note": "L 款 SCT-111：红色收纳袋，使用长 225 mm，收纳长 122 mm。筷子约 27 g、收纳袋约 14 g，整套约 41 g。\n\nLINE FRIENDS 联名 M LF 款 SCT-110LF：2018 年发售，象牙白收纳袋。使用尺寸约 8 × 8 × 205 mm，收纳长 113 mm；收纳袋约 38 × 143（高）mm，整套 37 g。\n\n两款均为两节拆装，竹制筷尖可收进不锈钢握柄；接头与端盖为黄铜和橡胶，收纳袋为聚丙烯。",
     "source": "https://ec.snowpeak.co.jp/item/SNP0109A0030",
     "credit": "https://img.snowpeak.co.jp/img/item/SNP01/SNP0109A0030/SNP0109A0030_x_c101.jpg",
     "img": "图片/原图/gear-snowpeak-sct-111.jpg",
     "thumb": "图片/缩略图/gear-snowpeak-sct-111.jpg",
+    "caption": "L 款 SCT-111 · 红色收纳袋",
     "gallery": [
       {
         "img": "图片/原图/gear-snowpeak-sct-111-view-611075d346.jpg",
         "credit": "https://img.snowpeak.co.jp/img/item/SNP01/SNP0109A0030/SNP0109A0030_x_a001.jpg",
-        "caption": "红色收纳袋",
+        "caption": "L 款红色收纳袋",
         "thumb": "图片/缩略图/gear-snowpeak-sct-111-view-611075d346.jpg"
       },
       {
         "img": "图片/原图/gear-snowpeak-sct-111-view-662cb51bd6.jpg",
         "credit": "https://img.snowpeak.co.jp/img/item/SNP01/SNP0109A0030/SNP0109A0030_x_a008.jpg",
-        "caption": "竹制筷尖与金属握柄的连接处",
+        "caption": "L 款竹制筷尖与金属握柄的连接处",
         "thumb": "图片/缩略图/gear-snowpeak-sct-111-view-662cb51bd6.jpg"
+      },
+      {
+        "img": "图片/原图/gear-snowpeak-sct-110lf.jpg",
+        "credit": "https://www.snowpeak.co.jp/legacy/news/img/info_201811_line_7.jpg",
+        "caption": "M LF 款 SCT-110LF · LINE FRIENDS 象牙白收纳袋",
+        "thumb": "图片/缩略图/gear-snowpeak-sct-110lf.jpg"
+      },
+      {
+        "img": "图片/原图/gear-snowpeak-sct-110lf-disassembled.jpg",
+        "credit": "https://focacciatomeetyou.com/wp-content/uploads/2019/06/20190525-P5252357.jpg",
+        "caption": "M LF 款竹制筷尖、不锈钢握柄与端盖拆解状态",
+        "thumb": "图片/缩略图/gear-snowpeak-sct-110lf-disassembled.jpg"
+      },
+      {
+        "img": "图片/原图/gear-snowpeak-sct-110lf-collapsed.jpg",
+        "credit": "https://focacciatomeetyou.com/wp-content/uploads/2019/06/20190525-P5252361.jpg",
+        "caption": "M LF 款筷尖收进握柄并装上端盖后的状态",
+        "thumb": "图片/缩略图/gear-snowpeak-sct-110lf-collapsed.jpg"
+      },
+      {
+        "img": "图片/原图/gear-snowpeak-sct-110lf-case.jpg",
+        "credit": "https://focacciatomeetyou.com/wp-content/uploads/2019/06/20190525-P5252364.jpg",
+        "caption": "M LF 款折叠筷子装入象牙白收纳袋的状态",
+        "thumb": "图片/缩略图/gear-snowpeak-sct-110lf-case.jpg"
+      }
+    ],
+    "collectionVariants": [
+      {
+        "id": "l-sct-111",
+        "label": "L · SCT-111 · 红色袋",
+        "stock": 1,
+        "weight": 41,
+        "photo": "图片/原图/gear-snowpeak-sct-111.jpg"
+      },
+      {
+        "id": "m-lf-sct-110lf",
+        "label": "M LF · SCT-110LF · LINE 白色袋",
+        "stock": 1,
+        "weight": 37,
+        "photo": "图片/原图/gear-snowpeak-sct-110lf.jpg",
+        "legacyId": "gear-snowpeak-sct-110lf"
       }
     ]
   },
@@ -4044,19 +4126,6 @@ window.inventory = [
     ]
   },
   {
-    "id": "gear-051",
-    "cat": "行程用品",
-    "name": "收纳袋",
-    "weight": "50",
-    "qty": "1 组",
-    "note": "多个袋合计，数量未记。",
-    "source": "",
-    "credit": "",
-    "img": "",
-    "thumb": "",
-    "productType": "收纳袋"
-  },
-  {
     "id": "gear-8b1ad6a5-81a4-44d1-b51a-551d6a7081d2",
     "name": "Ziploc 密保诺密封袋",
     "cat": "行程用品",
@@ -4141,19 +4210,6 @@ window.inventory = [
     "weight": "120",
     "qty": "1 组",
     "note": "护照、银行卡和现金，原行程合计。",
-    "source": "",
-    "credit": "",
-    "img": "",
-    "thumb": "",
-    "productType": "随身物品"
-  },
-  {
-    "id": "gear-050",
-    "cat": "行程用品",
-    "name": "小熊公仔",
-    "weight": "20",
-    "qty": "1 个",
-    "note": "个人偏好携带。",
     "source": "",
     "credit": "",
     "img": "",
@@ -4683,5 +4739,132 @@ window.inventory = [
     "thumb": "图片/缩略图/gear-marsace-ut-26.jpg",
     "caption": "UT-26 三脚架与原配球形云台",
     "credit": "https://tkfoto.com.sg/cdn/shop/files/538b522ccd6a02c9a2e32aa9b7e032eb.png?v=1722950333"
+  },
+  {
+    "id": "gear-uniflame-682999",
+    "name": "UNIFLAME 单人柴火炉",
+    "cat": "炊事与饮水",
+    "productType": "柴火炉／烤架",
+    "qty": "1 台",
+    "weight": "1100",
+    "note": "No.682999，不锈钢单人柴火炉／烤架，可用于焚火及炭火料理。烤网高度可按火候和料理调节。\n\n官网标称重量约 1.1 kg，使用尺寸约 20.5 × 18 × 18.5（高）cm，收纳尺寸约 13.5 × 21 × 6.5（厚）cm，分散耐荷重约 10 kg。附抽绳收纳袋。ユニセラ鉄板等配件另售。",
+    "source": "https://www.uniflame.co.jp/product/682999",
+    "gallery": [
+      {
+        "img": "图片/原图/gear-uniflame-682999-folded.jpg",
+        "credit": "https://www.uniflame.co.jp/wordpress/wp-content/uploads/2019/04/190129_0009.jpg",
+        "caption": "炉体与烤网折叠后的收纳状态",
+        "thumb": "图片/缩略图/gear-uniflame-682999-folded.jpg"
+      },
+      {
+        "img": "图片/原图/gear-uniflame-682999-case.jpg",
+        "credit": "https://www.uniflame.co.jp/wordpress/wp-content/uploads/2019/04/201207_0015.jpg",
+        "caption": "附带的 UNIFLAME 抽绳收纳袋",
+        "thumb": "图片/缩略图/gear-uniflame-682999-case.jpg"
+      },
+      {
+        "img": "图片/原图/gear-uniflame-682999-cooking.jpg",
+        "credit": "https://www.uniflame.co.jp/wordpress/wp-content/uploads/2019/04/191215_0119.jpg",
+        "caption": "炉体烧柴并搭配吊锅使用（锅具不包含）",
+        "thumb": "图片/缩略图/gear-uniflame-682999-cooking.jpg"
+      },
+      {
+        "img": "图片/原图/gear-uniflame-682999-griddle.jpg",
+        "credit": "https://www.uniflame.co.jp/wordpress/wp-content/uploads/2019/04/190129_0008.jpg",
+        "caption": "搭配另售 UNIFLAME ユニセラ鉄板的状态",
+        "thumb": "图片/缩略图/gear-uniflame-682999-griddle.jpg"
+      }
+    ],
+    "img": "图片/原图/gear-uniflame-682999.jpg",
+    "credit": "https://www.uniflame.co.jp/wordpress/wp-content/uploads/2019/04/190524_0019.jpg",
+    "caption": "炉体展开，展示背部与烤网",
+    "thumb": "图片/缩略图/gear-uniflame-682999-card.jpg",
+    "thumbSource": "图片/原图/gear-uniflame-682999-card.jpg"
+  },
+  {
+    "id": "gear-uniflame-665381",
+    "name": "UNIFLAME 单人铁板 250",
+    "cat": "炊事与饮水",
+    "productType": "铁板／烤网",
+    "qty": "1 套",
+    "weight": "1450",
+    "note": "No.665381，2023 年生产结束。4.5 mm 厚黑皮铁板，配可拆卸、可动式不锈钢保温烤网，带防脱锁止。边缘金属框减少食材滚落，两侧沟槽减少汁水外流。\n\n官网标称重量约 1.45 kg，使用尺寸约 25 × 14.7 × 6（高）cm，收纳尺寸约 25 × 14.7 × 3（高）cm。ウェ～ブ焼網ハンドル另售。",
+    "source": "https://www.uniflame.co.jp/product/665381",
+    "gallery": [
+      {
+        "img": "图片/原图/gear-uniflame-665381-plate.jpg",
+        "credit": "https://www.uniflame.co.jp/wordpress/wp-content/uploads/2020/12/210115_0002.jpg",
+        "caption": "取下烤网后的 4.5 mm 厚铁板",
+        "thumb": "图片/缩略图/gear-uniflame-665381-plate.jpg"
+      },
+      {
+        "img": "图片/原图/gear-uniflame-665381-lock.jpg",
+        "credit": "https://www.uniflame.co.jp/wordpress/wp-content/uploads/2020/12/210520_0003_kakou2022.jpg",
+        "caption": "烤网支架与防脱锁止结构",
+        "thumb": "图片/缩略图/gear-uniflame-665381-lock.jpg"
+      },
+      {
+        "img": "图片/原图/gear-uniflame-665381-cooking.jpg",
+        "credit": "https://www.uniflame.co.jp/wordpress/wp-content/uploads/2020/12/201129_0144.jpg",
+        "caption": "铁板煎烤与烤网保温食物的使用状态",
+        "thumb": "图片/缩略图/gear-uniflame-665381-cooking.jpg"
+      },
+      {
+        "img": "图片/原图/gear-uniflame-665381-edge.jpg",
+        "credit": "https://www.uniflame.co.jp/wordpress/wp-content/uploads/2020/12/7566c771413cf09336bef61da5fc7842.jpg",
+        "caption": "铁板边缘、提孔与两侧沟槽细节",
+        "thumb": "图片/缩略图/gear-uniflame-665381-edge.jpg"
+      },
+      {
+        "img": "图片/原图/gear-uniflame-665381-handle.jpg",
+        "credit": "https://www.uniflame.co.jp/wordpress/wp-content/uploads/2020/12/220125_0004.jpg",
+        "caption": "使用另售 ウェ～ブ焼網ハンドル 提起铁板",
+        "thumb": "图片/缩略图/gear-uniflame-665381-handle.jpg"
+      }
+    ],
+    "img": "图片/原图/gear-uniflame-665381.jpg",
+    "credit": "https://www.uniflame.co.jp/wordpress/wp-content/uploads/2020/12/210520_0001_SQ.jpg",
+    "caption": "铁板与可动式保温烤网",
+    "thumb": "图片/缩略图/gear-uniflame-665381.jpg"
+  },
+  {
+    "id": "gear-uniflame-660249",
+    "name": "UNIFLAME fan5DX 复合金属套锅",
+    "cat": "炊事与饮水",
+    "productType": "套锅",
+    "qty": "1 套",
+    "weight": "3500",
+    "note": "No.660249，适合 4–5 人，支持 IH。米饭锅与煎锅采用四层复合金属和不粘涂层；套装含米饭锅、煎锅、大锅、单柄锅、网篮、盖子和收纳袋。大锅盖可兼用于煎锅，煎锅木柄可拆卸。\n\n官网标称整套重量约 3.5 kg，收纳尺寸约直径 23 × 19.5（高）cm。米饭锅容量约 3.2 L，适正炊饭量 2–5 合；大锅约 5.5 L，单柄锅约 2 L。木制旋钮和手柄不适用于餐具清洗烘干机。另售 山ケトル900 可一并收纳。",
+    "source": "https://www.uniflame.co.jp/product/660249",
+    "gallery": [
+      {
+        "img": "图片/原图/gear-uniflame-660249-stacked.jpg",
+        "credit": "https://www.uniflame.co.jp/wordpress/wp-content/uploads/2024/02/0c8c111fe417e45b7c072646a190a116.jpg",
+        "caption": "锅具、网篮与盖子的套叠收纳剖面",
+        "thumb": "图片/缩略图/gear-uniflame-660249-stacked.jpg"
+      },
+      {
+        "img": "图片/原图/gear-uniflame-660249-top.jpg",
+        "credit": "https://www.uniflame.co.jp/wordpress/wp-content/uploads/2023/11/UF660249_img01_24.jpg",
+        "caption": "全套锅具堆叠后的俯视状态",
+        "thumb": "图片/缩略图/gear-uniflame-660249-top.jpg"
+      },
+      {
+        "img": "图片/原图/gear-uniflame-660249-case.jpg",
+        "credit": "https://www.uniflame.co.jp/wordpress/wp-content/uploads/2024/02/3b7a70b0d58654fe08f9826ab2c6cf58.jpg",
+        "caption": "附带的 UNIFLAME 抽绳收纳袋",
+        "thumb": "图片/缩略图/gear-uniflame-660249-case.jpg"
+      },
+      {
+        "img": "图片/原图/gear-uniflame-660249-cooking.jpg",
+        "credit": "https://www.uniflame.co.jp/wordpress/wp-content/uploads/2023/11/UF660249_img08_24.jpg",
+        "caption": "大锅、米饭锅与煎锅同时料理的使用状态",
+        "thumb": "图片/缩略图/gear-uniflame-660249-cooking.jpg"
+      }
+    ],
+    "img": "图片/原图/gear-uniflame-660249.jpg",
+    "credit": "https://www.uniflame.co.jp/wordpress/wp-content/uploads/2024/02/h-UF660249_sq01_24.jpg",
+    "caption": "米饭锅、煎锅、大锅、单柄锅与网篮全套",
+    "thumb": "图片/缩略图/gear-uniflame-660249.jpg"
   }
 ];

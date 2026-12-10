@@ -145,13 +145,10 @@
   clip-path: inset(50%);
   white-space: nowrap;
 }
-.product-card {
-  padding: 12px;
-  border: 1px solid #d8d9d3;
-  background: var(--surface);
+.product-card .product-meta {
+  padding: 16px 0 0;
+  border-top: 1px solid #d8d9d3;
 }
-.product-card:hover { border-color: #aaaba5; }
-.product-card .product-meta { padding: 16px 2px 2px; }
 .collection-card-image { position: relative; }
 .collection-card-image > a { display: block; }
 .collection-card-controls { position: absolute; inset: 0; pointer-events: none; }
